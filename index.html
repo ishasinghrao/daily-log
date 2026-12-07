@@ -537,7 +537,8 @@ let cur=todayKey();
 let days={};
 let settings={start:6,end:23};
 let sb=null,me=null;
-const LSK=()=>'dailylog.cache.'+(me?me.id:'anon');
+const LSK=()=>'dailylog.c3.'+(me?me.id:'anon');
+try{for(const k of Object.keys(localStorage))if(/^dailylog\.cache\./.test(k))localStorage.removeItem(k)}catch(e){}
 
 const clean=v=>{
   const o=v&&typeof v==='object'?v:{};
@@ -567,7 +568,7 @@ async function write(k){
   const now=new Date().toISOString();
   const r=k==='settings'
     ?await sb.from('settings').upsert({user_id:me.id,data:body(k),updated_at:now})
-    :await sb.from('days').upsert({user_id:me.id,day:k,data:body(k),updated_at:now},{onConflict:'user_id,day'});
+    :await sb.from('diary').upsert({user_id:me.id,day:k,data:body(k),updated_at:now},{onConflict:'user_id,day'});
   if(r.error)throw r.error;
 }
 let retryT;
@@ -593,7 +594,7 @@ async function pull(){
   try{
     const fresh={};
     for(let from=0;;from+=1000){
-      const r=await sb.from('days').select('day,data').eq('user_id',me.id).order('day').range(from,from+999);
+      const r=await sb.from('diary').select('day,data').eq('user_id',me.id).order('day').range(from,from+999);
       if(r.error)throw r.error;
       for(const row of r.data)fresh[row.day]=clean(row.data);
       if(r.data.length<1000)break;
@@ -949,11 +950,8 @@ async function openCompare(uid){
   $('#cmpName').textContent=nameOf(uid);$('#themT').textContent=nameOf(uid);
   $('#pThem').innerHTML='<p class="none">Loading their log…</p>';renderCompare();
   try{
-    for(let from=0;;from+=1000){
-      const r=await sb.from('days').select('day,data').eq('user_id',uid).order('day').range(from,from+999);
-      if(r.error)throw r.error;for(const row of r.data)cdays[row.day]=clean(row.data);
-      if(r.data.length<1000)break;
-    }
+    const r=await sb.rpc('friend_days',{friend:uid});
+    if(r.error)throw r.error;for(const row of r.data||[])cdays[row.day]=clean(row.data);
   }catch(e){$('#pThem').innerHTML='<p class="none">Couldn’t load their log. They may have removed you as a friend.</p>';return}
   renderCompare();$('#cClose').focus();
 }

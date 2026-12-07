@@ -144,10 +144,6 @@ create policy "friends: accept" on public.friendships for update to authenticate
   with check (addressee = auth.uid() and status = 'accepted');
 create policy "friends: remove" on public.friendships for delete to authenticated using (auth.uid() in (requester, addressee));
 
--- Accepted friends may READ each other's days (never change them)
-drop policy if exists "friends can read days" on public.days;
-create policy "friends can read days" on public.days for select to authenticated
-  using (public.are_friends(auth.uid(), user_id));
 
 revoke all on public.profiles, public.friendships from anon;
 grant select, insert, update on public.profiles to authenticated;
@@ -156,3 +152,49 @@ revoke all on function public.send_friend_request(text) from public, anon;
 grant execute on function public.send_friend_request(text) to authenticated;
 revoke all on function public.are_friends(uuid, uuid) from public, anon;
 grant execute on function public.are_friends(uuid, uuid) to authenticated;
+
+-- =====================================================================
+-- V3: diaries live in "diary". Friends' days are only available through
+-- friend_days(), which checks the friendship. The old "days" table is
+-- frozen so outdated open copies of the page can't read or write anything.
+-- =====================================================================
+create table if not exists public.diary (
+  user_id    uuid        not null references auth.users(id) on delete cascade default auth.uid(),
+  day        date        not null,
+  data       jsonb       not null default '{}'::jsonb,
+  updated_at timestamptz not null default now(),
+  primary key (user_id, day)
+);
+alter table public.diary enable row level security;
+drop policy if exists "own diary: read"   on public.diary;
+drop policy if exists "own diary: add"    on public.diary;
+drop policy if exists "own diary: change" on public.diary;
+drop policy if exists "own diary: remove" on public.diary;
+create policy "own diary: read"   on public.diary for select to authenticated using (auth.uid() = user_id);
+create policy "own diary: add"    on public.diary for insert to authenticated with check (auth.uid() = user_id);
+create policy "own diary: change" on public.diary for update to authenticated using (auth.uid() = user_id) with check (auth.uid() = user_id);
+create policy "own diary: remove" on public.diary for delete to authenticated using (auth.uid() = user_id);
+revoke all on public.diary from anon;
+grant select, insert, update, delete on public.diary to authenticated;
+
+-- carry over existing entries (only once; later runs skip rows already there)
+insert into public.diary (user_id, day, data, updated_at)
+  select user_id, day, data, updated_at from public.days
+  on conflict (user_id, day) do nothing;
+
+-- the only way to read a friend's days: checks the friendship is ACCEPTED
+create or replace function public.friend_days(friend uuid)
+returns table (day date, data jsonb)
+language sql stable security definer set search_path = public as $$
+  select d.day, d.data from public.diary d
+  where d.user_id = friend and public.are_friends(auth.uid(), friend)
+  order by d.day
+$$;
+revoke all on function public.friend_days(uuid) from public, anon;
+grant execute on function public.friend_days(uuid) to authenticated;
+
+-- freeze the old table
+drop policy if exists "friends can read days" on public.days;
+revoke insert, update, delete on public.days from authenticated;
+
+notify pgrst, 'reload schema';
