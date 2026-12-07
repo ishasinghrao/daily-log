@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-07T07:52Z",
+ "updated": "2026-12-07T07:53Z",
  "modes": {
   "yc": [
-   {
-    "t": "AI",
-    "src": "Forbes",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GR2ZzalBXeDhqVHJ5Mm9LQVNyQU5OZDBDMmFaT3Q1ekZPVzRHNXdZeGtmbTk2aXN1R0dIc29GWk94RXhjZzFjMGFTZmdPS3hRd0tUSw?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "t": "Forbes 30 Under 30 Hall of Shame: From Sam Bankman-Fried, Martin Shkreli to Meade Lewis — Check list",
-    "src": "Livemint",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNFMzR0lOMzYwTzVkVXlMSmMtUmw3YmdYUnoxMDN6RVpJbVNtRmVfOHNaQndvbzd0bkFDOXl3ekp6TWI3aUdMSkdkS2JtLU9ZVVhIb0hfcDU2S3p4MDhwVWE1ZFplYUQxb2ZQaTFFbHU4ZnlNdVh4VlRYNUNkUEo0bkdOb1EyVjlLajRkXzI5U0drZFN3R1RBbnNoQVlLUGRVLUNZR0tIUGV6TXd2SnBRUmlyOG5TWDZKQ1J1SWZBYmFfZkJNTmFIVFV3NTJBYjJFYlZhYXlSa3hwbDZjZ3BydzQySi1uR2I0ckZkMS1uRdIB9AFBVV95cUxNU05weEpaR2k3VXhhSmtaUDQtc0hTcVY5RTVhUGRWdzZ6cTkzWkFrNEVjLVNzeENlUktQWjMzOHRvT21yMVlyZWtyWUd6UHAzSG5NR0had05lbDhVek0xUUJwX3lwSzY1a2ZOVHdydGFHVUx4cTRsQTV4alBvVjBlN2dsQ3Yyb3RVeVdVanhJRmktUlNxSVJDUVd5Zk1SZ1kxVGZlckhncjFjaWZYQm9lNmJrWVZjOW9jY3lIYmtyUHJ3UlppaHFFNXVOZk1iS0x3TDR0Rmg0R0g1LUl0WnRON3JZQW9XcTNsT1FlcWxSampKaHd0?oc=5",
-    "date": "2026-11-30"
-   },
    {
     "t": "Techstars Founders Named to the Forbes 30 Under 30 Class of 2027",
     "src": "Techstars",
@@ -33,21 +21,33 @@
     "date": "2026-12-05"
    },
    {
-    "t": "Madhuri Dixit’s son Ryan Nene’s AI startup gets Y Combinator backing | Trending",
-    "src": "Hindustan Times",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelgyY29zQWJOYnFzai1CYzZwZnZyT1RHUUg3YV9BQ3d1M1pYeVlsZEwyZmVYUzdBTzRTQ1BMd01tby1ieDhScE00X2M0cWZVUjR5REhRZUhGdDFfaDVuNzdPTUpYTl9fb1cwd284YVhjd1dMZDA1eHpHU0paMnRRSDRDTUJaUWF1MTRVRXgxSU50QmhGMzQ4WXl0ZGdHLS1rMTUyRENXdVJEMFN5UWpfNXRmTVd4QWIwWGJiM2c5M3ktdEpnVVRhTNIBzgFBVV95cUxQZkV5azJXMUQ3N0wwVzl2aHpqNTI0a2FxVHZtLWJ0NDBidXZTbDh3YUFwS3Rmc3V4X19HdmtHODVqTGxDU2JJR0pqbmZDdjNFT05MRE5LdXZ4UzVMem1wd01obDlrN3dCblFyN2E0UXg2SmJmZ0N2X0gzSmRzZDhQVmo5UXdqYW1oOFRVNHQ3NHhrRC1Gd2RPVXU1ZnV3dElxNi1heUpqTk9jMTluR0g0dHp4T0JtMV9HZWE0NVR5b3FBdFlIOG9lYVhVb19GZw?oc=5",
-    "date": "2026-12-05"
+    "t": "Supabase Now Deploys Most of the World’s New Databases｜Y Combinator Startup Podcast",
+    "src": "finance.biggo.com",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIWDVOQ0FrM1dvdldBUnJDLWl6ZHpJbUFTeHIxNDRWYkhOQmRKMG5qWmV4ZXRXUmZHWDlaYXdGS2RJeUMwc0ZnS29iSjlraXNIcGw1WTFmeXl5WDZSdWJ3?oc=5",
+    "date": "2026-12-01"
    },
    {
-    "t": "Who Is Ryan Nene? Madhuri Dixit's 21-Year-Old Son Bags Y Combinator Backing For AI Venture",
-    "src": "NDTV Profit",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmFuVGNiQnI3NzFOd2U2T1IwQ3QtU3MyQ2ljeWNXMnZaLWZXcWR4R2xXSC1DSElBSC1aQWJCeDJGS183d2xZQ1lYdDhIZ3c4TnlESkVuWVllQ2dtX0Y3N2ticGZuYl9xWDRjVlNFaV91UEozbG1YUTNYUUVmOGk3WXIxbnloRk1wbFpmSTlsNHFfbFdCdlNZazFPWnM3cnd2TDI5endUOFMzQjI2ZkVzbDRqYnNxT0xHczVaUndpdjZ4azJYRHJzMnRIRjBNX29kLXZr?oc=5",
-    "date": "2026-12-05"
+    "t": "Madhuri Dixit's 21-year-old son Ryan Nene chose the world of tech instead of Bollywood ; now he has enter",
+    "src": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPUWdFS0F4eWo3Zkhua3J0ODlSLUZMbEdMcUFySHZZaDc5SnM2bjYxV1JvZGJ4Yko3VDFUNnYyTHVHbTRzMHV0d0RCNHY2QmlLNnRfTkRUZl9YTGtoamVBMGV2WFNZR2F3bjlKNkpKTmNRUExtbFpYWlFGdTJXUDBVXzJNblVXYmZnMDJWR1BpdWdjVXNNSTB6Z3dBd3VHWjEwZ1E4czN3ZFp1d2dpOHlrR2gwY0FjSHp1TENRdVBFaWxTeXBIVS1Na1dCZWtleHV3SmlmMktnR2d3cmpNS1lvbi0wQXh6dF9CN191TklPVU50QjN2LTZzU0twenF6bFNMZ3JPc3NnZmNsNVZNMkhOdXJpZnBjTGxHSzcwaElBWG1WcDJhaVN2RC1BYUthQ05ta3J0NWJkRlNqZDJhQzlFWUtNM0w1T29sN21SeE1vQUhUSlkyM3I4Y3h6a2FUM2pYU1F3ZTI0eFFhMi1mNE9EQ2RkY1VMeDJ1d3lvU3NzVkLSAYADQVVfeXFMT1FnRUtBeHlqN2ZIbmtydDg5Ui1GTGxHTHFBckh2WWg3OUpzNm42MVdSb2RieGJKN1QxVDZ2Mkx1R200czB1dHdEQjR2NkJpSzZ0X05EVGZfWExraGplQTBldlhTWUdhd245SjZKSk5jUVBMbWxaWFpRRnUyV1AwVV8yTW5VV2JmZzAyVkdQaXVnY1VzTUkwemd3QXd1R1oxMGdROHMzd2RadXdnaTh5a0doMGNBY0h6dUxDUXVQRWlsU3lwSFUtTWtXQmVrZXh1d0ppZjJLZ0dnd3JqTUtZb24tMEF4enRfQjdfdU5JT1VOdEIzdi02c1NLcHpxemxTTGdyT3NzZ2ZjbDVWTTJITnVyaWZwY0xsR0s3MGhJQVhtVnAyYWlTdkQtQWFLYUNObWtydDViZEZTamQyYUM5RVlLTTNMNU9vbDdtUnhNb0FIVEpZMjNyOGN4emthVDNqWFNRd2UyNHhRYTItZjRPRENkZGNVTHgydXd5b1Nzc1ZC?oc=5",
+    "date": "2026-12-06"
    },
    {
     "t": "Trace Finance Co-Founder and CEO Bernardo Brites Named to Forbes 30 Under 30 2027 in Finance",
     "src": "Business Wire",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd1UwbW1UMkNHbXpwbm1zY2gxVTYwUHNyRlZKTGFZYmlDRVR4YmlxbzhTM040SUN6OXdtemwydDk5MElwZVNfV00xT3lkeFBVTDdUWW42U1FuQVIwYktZLWtnSnlKWWhyTU1IZHVfUEViS0JIVlNLMThmTG5EZWNNdjU2b296RTUyQzlmS3RIRk5VVzYzRUFYRkxzOWhjWGVQQ1BHVThwdmM1ZThrQmM3ckdOMzlMejdvR0EtN016RzY3Ym9DN2s0QjV6YmZxeXoyN2ZPVWthbHNPb1YzX1oxLW9Qcw?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "t": "Madhuri Dixit’s 21-year-old son trades Bollywood for Silicon Valley with major AI breakthrough",
+    "src": "IndulgExpress",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQXRqYW42SGg2UUQ0UnNLaHpDbFk3T05kWkFsMXF0SGJwUjhLb1NQQzMxSWZrSWNCWjEyV2tQRTVEU3lmTENFa1NzT3ZJZXlmRTVFTzVMa1hqUWFEaWQ0UUFWSEhNS2dURUFHTHExYl81OElFVXVXTUZYRm5rSHhuaTl4NWRiNUwtTF94NkRweXRFYXJGX1dORGFaRXBrb0xWWUdQWld5azc4c1FtSHVmR1NIaUVSZU1aRUJ3al9UemVObnF5aU43UWozcTZBRjM1UUdWWkRtV1NPZDRVZzVBeFFHN2RmOTVVclFWMNIB-gFBVV95cUxQTlhhQl9kVy10WU5kSldLbVFzVWF1OEVmM3ZfWVVqdWhVS0VNMHNhYlFHdW9HRWdBak5Wdngtd1dwVmZxMG9FWW5TX0w4VlNIbl9yMnNpSTdlN0hQM0VCWW1yajRkYW1GSllBZXZSeWFya3dTMGx0aDhpQW1TdzM3bXpWaXlheGJ4WGlaakZ1Rm92b3ZYaXh3RS1paDlqbkdPbnYzckMwZ09pOWt4RS1lUThGWnBPMHA2NFhEcnk2NVVmMjI5UjhYaFVSckFlMU9pLWNnQllOOXQ3Z0lHZzY3bFNqRGZVcmR6T0ZneEllR05yNlFld0lZbTF3?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Madhuri Dixit's 21-year-old son wins Y Combinator backing for maiden AI startup",
+    "src": "India Today",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0NZVl82ZGw3MDBHQkpiSFZLdTlDRVJEQ0pCaF8yN3h3RGtFT2hkRE9hOXUyOFpmekozeVA0dkVqVmV5VG41bXZWLWF0OGJ3ajJyaHdRM2RSMjA2X1RxMUZ3RzRpdVh1TE5oaGttTU80eDRfbk80al9DLTl0eWpiekNScnphQ3paWUplVUN6RC1WMXQweTZnVzlLOU9yel9VWGpkVWpsTy14RGhoT21xRGlrUVNJX1VzbTNCU2p0LVFNdVg2N0pEWVRES1lRb0tDZGFwdXFxR2pFYVl2LUHSAeMBQVVfeXFMUGF3NEN1MWRyMm5id3ZGdzh5UHJSUUw3Y2dnT2FDTTc0QUJuRGhpWFh0UjJFXzhVWktkc3ZicUFPczJSbGs1UFF0LXNxbXRQQzZraUlNczFVYzNPWGlOb2RTYS1SY3hxZlZGdkdkdm0zRHJLeG9pNGFPY2tPWmpKWW4wRmpTRG1GREEwa1c0SlgyaFhHSDVOT2pDRWwwbHQzamZaTkphbTBLLU4tSkx0cUMydEg3cVVlNTlERTRoLVBoam9sN2x3TnQ0VHhUb0FGMFZQTF9pSjV0RDJKVWZHOERXb2c?oc=5",
     "date": "2026-12-04"
    }
   ],
@@ -103,28 +103,10 @@
   ],
   "doc": [
    {
-    "t": "Heart surgeon linked to seven patient deaths sacked by NHS",
-    "src": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0weU90RnU1SzhSaTY2U1ZfYTg2NHJaOVVRRE95N0JtZFhuSHNyeUJRMExvcVJjNkFvbWdzRWZzbGZCa1FrVEpUb00yak1GU18zVW1FVzhpTEhYT1k?oc=5",
-    "date": "2026-12-05"
-   },
-   {
-    "t": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
-    "src": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHVvTDBha1lQbGRHVGVmOVBRTjdHa29hdWcwdWZKeC1Cb1FJV0JUTUF5dW5EME1GMmlhRFNpUU1kX1dscUdHUjA5VUNzRDF6NUhDTUFNSERKeGVYN1dtWGZOSU01OE9ab1lzOFVFMGhGQnBreW5fa1otNm9uVzNhbUNMQy1LN1loTTRhVU93NVFxdjB5T0NHdmdjN2VCMnNNVDd6WVFhaFQ5MXJ3ZWZvdHdFVHBNMS1KOUVQT3NzRlA?oc=5",
-    "date": "2026-12-05"
-   },
-   {
     "t": "Doctors’ association opposes proposed public plaza near Omandurar government hospital",
     "src": "The New Indian Express",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZng1SGN1MzgzSUxpSzVobVJHYUNJSk50Y3pUU0pMVzg3OXQ0VUtXSlMwUXdBWHJxcTNSUEdfYUZjTXRhN1NLdTZiMlZuU3JJU0FuWUhuRkFzVzJXQlRWV0Npb0JxaVJ5dFA1NXBiVWk0UGxacXVCREhudF9MbkpEOW5wN0hGLXRYX2VDSEF4eFhxWm0xZ2lham5Xd2k1eDBFWjRJOUZBSDZrUHVSc3QxejdhU3hmM0lzRi1LU1h0VjBzZzkybjFId2NQRnRvYWhrS0xwTjhmVHF4RHN60gHqAUFVX3lxTFBsRjRINzU0cmhnRDlzWDFzSmdyMzZDb0MzTFRLQVpIeFFTc0JMVjE0bjZlYVRqeXZMOW9RTlp3Y0w2cEpGWF9mYjBZakVwQjFrci1TRlZ2a0NaTHYtWG1NeEpVU1lqN3FVcUJ1THdBekE2aUlNZktaTGxSQmFVQWczNFVzUzBWd0ViT285OGduUk1KQVROcXBTYzF2V0wxdktzWlBvS1NzWDQzNFhJUU1neTFYUWpGcnR6MVk2bWRWS3RuanNUMUIyb0lIa3JmNmZnN0hOU1ZrSW5OSTItZmN1SUhJTDVGZHZxZw?oc=5",
     "date": "2026-12-07"
-   },
-   {
-    "t": "Pioneering French cardiac surgeon Alain Carpentier dies at 93",
-    "src": "France 24",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3BlRFBvcmxsTFRmT2JMZ1lvcHYwTHlLc1YtWW8wTWpfWHpZZG9oQnhuNFdTM0ZQZWhoSDhzU0oxNTdhdkI3WDdJaXVMd2xIRXJUMm04VlJLZDBWMlIxX0tSbXNVNVN5WTZVVDNNaDF2ZmF5V0pJeENtZnU3anpIemlLcldLRnFsLUphRW5rN3BmTlVoY3pfRDRYVmJSWTZHa1dseHNCMTU?oc=5",
-    "date": "2026-12-02"
    },
    {
     "t": "Gujarat to Recruit 3,000 Doctors for Government Hospitals and Health Centres",
@@ -149,6 +131,24 @@
     "src": "KFF Health News",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM094Z1h3VWFzWkpQWDE2VkM4dS03ekxkazZlOUxiS0JiZW1ZVmRlQWpTWVdfMGxMY2swWHZtU2wxWTBHQ25BRGxocVB6VWw5VWlUU3c2RjhBLU03UU12aEtvTERKczFEN0hUVnRCbG5RcDhtVFVJQ21OcmRzT2x3WVljZC1halBQT2lUSE1qUHVZNS1Rc3lMblN2d3k?oc=5",
     "date": "2026-12-02"
+   },
+   {
+    "t": "GMC Doda doctors call off strike after FIR lodged against AAP MLA",
+    "src": "The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNG9yQWExOS01OG5iMFU5Z1lfVHFCSzd6NHJsSm51UEVRT2U0ZTBOSXY4Z0pRdWJBREF1V1BRT2gzMmJKa1lsdXlqZUdkTlFTRTFOeExWXzAwMVhCMUJnR1NwNUJjX0hUMk1pZjE1OEtlV0xCZVVVWHZVX0xxQk1RT3VXb01LdTNKZU5CTU5QQ3gyd2d5a2Z0Z2NSd0dGNVE3bUN1WmZtQnA0NHpFSW5hVlRVX1BLN19fU19ZQUstakR1NDQxOHc1THUtLUwxNW1XU1NDejlMYXU4UdIB4AFBVV95cUxQbG9XT2ZPU250a3JndFZTUWdiZjFmQ2tUdGgwbTFIalJpeksyX3pBVWtTSEdGdTJHd3ZyYUFvMVBkVFpLem9qc285Mm5kVFVwU1RsV081RlRDTmdkMVB2TEZyaWQ0b1EwcGkzNi12bDdUSFJwbXEzZ1kteEV1am9NRFNlRlViZGk1cEl4c3N1Vm9vWEhaanFXYnk2Z2k4aVoxNFVHTkE1MmFSMVA4bTJHSVFZb1pGYU1sZ1psRDNDbmhsM1dUZ0FkWXVobi04bmZoQ1pyZ2RwQUt3cFJzM05uaQ?oc=5",
+    "date": "2026-12-03"
+   },
+   {
+    "t": "Indian doctors take UK govt to court after it changes NHS training rules",
+    "src": "Firstpost",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2NnNl84enN3SGJQS2djeWlfbnpUc0xmMXlTMVlibUk2RkhZWnlvLWh5b18yanQ3N1lZRzdfYVViU003ZVdoWlFxQ3U2UEFMRGlxZ0Q3aGVuNWNaRlM0V2p5dTdDLXpFVlNwUkFCSVZRbXFwQzF5dXA4N2gtY0d1b0lsMFlsUHFWYzkwcXdwcEE0d0hwVWdhaHg1bWw4NzNaTzVUV3BsemFGajhjQ0dQQ3cxOGxUTTllTFHSAb8BQVVfeXFMUE5iMXFMLTlzb2tBUWM3Z201NXZDa2JtRHAxenBGQ1A4VDg2ZWdVOWlkZk1ZQnV4Z3BSN3NPaFpNYzdjTFBENy1QMXdSNlFzS3Rfc2dCTGxOMGpacEU2VzZYbWx1QmY4am5wYzFfc0JpQzhuME9TYWZ0cUE2dGxoUnF3MnJiRDlLMDQ4ODlLZllaYjlDTWpadnc0VUpGYjQ4UXh5c0M4OEtqREg0YnJEX28xV0RnWHNpSDdja0pnQUU?oc=5",
+    "date": "2026-12-06"
+   },
+   {
+    "t": "Brief Simulation-Based Ultrasound-Guided Peripheral Intravenous Cannulation Training for Foundation Doctors: An Educational Evaluation With Delayed Practical As",
+    "src": "Cureus",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNRmFEOXc0SlF6VnlJS2stSUlqd2djT0xZcWwxWlBrbkp6Nldxbm1tcHRuNV93YktOM3BFcktzWDhZR20tTWZJMF9mVzFOdjl1eDR0eThvM0tFc3p3TkNNaVNFNEZGYWxXMGNOMVlPNVY0RUxCOHpZX0kwUndidTVjbGxhT1RzeF8yOHFJOUY2RnRZUXo1M0k1Z0cyTTlLS3J3R1JEZFY5MllCMjhqc2U0dnRIOGlUV1hLSEdGTVRzd004SE81ZkhTdE95S1VsQ2haVllfVm0zcFpxNEh6MmppdzNIbDZYbFBRT0l4dDRjRHRuN1h2NENvcUp0T2hQN3NEZy1wLWZZOFRHSm1xQUdsbHp1a2JnS0c3dHFLbmtuUE9HekI0Mkp4WXFkazVNOW8?oc=5",
+    "date": "2026-12-06"
    }
   ],
   "eng": [
@@ -165,6 +165,12 @@
     "date": "2026-12-02"
    },
    {
+    "t": "Deepinder Goyal unveils Ether after Zomato engineers build it in secret",
+    "src": "YourStory.com",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHJhb3h6ZGtkZDhJYk00Wk5uODhwTzFibDR3NFM3SlVOLWhjSFU1dkVmZG5GN1VHUnM0Rk00c2stN0ZpOWVCNU9UY0pXci1EZWI5eVBLR2VlWm1RRXowOHF6aEFKd0xWNEd5THVqMkRuMzZJbzFNZXB3S183NU84TTl5WXoyeVI5eHUwZnpLajVYN2N2Wk8wTWxVU1RFNHRaSUhwWA?oc=5",
+    "date": "2026-12-03"
+   },
+   {
     "t": "Open Source Dependency Best Practices",
     "src": "IBM",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wNHhJajVJT1d3TjhqZVlKdDVjR2k3X2Q2R0M5VDJJZ21YNXVnM2tSX3JlbTF5bmhaV2h1bnJWTjBzcndWNU9DbEZLUTlyeWo3WmhDZFVydjVXVzR6c3F3N0haZ2pUOE9Q?oc=5",
@@ -175,12 +181,6 @@
     "src": "CNBC",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnItV1lkZTN3QWlOcVNjLV9KWGtCM2ZRdm0tbjl6azBScUhqajRHWlZCbGtRaDdQQTZkelFub3c4a05zX3duQUVLLVNUd0NfWjk3MVJSRjVSYzRpOFpzU3V1NmdtdlJFQVdLLThaMWVFUENoUVNEYjNHV3RMSzRYRW4xZ3o4MEpEUGVtc2VQdnBZNEHSAZgBQVVfeXFMT3N1U0xFeGNWT1R3Rm1aMnpERmxyT0tjUnctd19RLURWZm1pcjJPNVlSbVBybS1DQ3lmclBIWVMzRmN6VDVwWDBIcHN3LWxMTXlNSGRCWG00UldtNVk4RlNkMUEzUHdPQ3lKZ01aOU1TbTQ1RGoyZGhVaElIUU10QnVXTDlaSm5qdlVHa0ZOREQyUnB2c2Vab1g?oc=5",
     "date": "2026-12-05"
-   },
-   {
-    "t": "Deepinder Goyal unveils Ether after Zomato engineers build it in secret",
-    "src": "YourStory.com",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHJhb3h6ZGtkZDhJYk00Wk5uODhwTzFibDR3NFM3SlVOLWhjSFU1dkVmZG5GN1VHUnM0Rk00c2stN0ZpOWVCNU9UY0pXci1EZWI5eVBLR2VlWm1RRXowOHF6aEFKd0xWNEd5THVqMkRuMzZJbzFNZXB3S183NU84TTl5WXoyeVI5eHUwZnpLajVYN2N2Wk8wTWxVU1RFNHRaSUhwWA?oc=5",
-    "date": "2026-12-03"
    },
    {
     "t": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
@@ -195,10 +195,10 @@
     "date": "2026-12-01"
    },
    {
-    "t": "AI Can Make the Recommendation. Engineers Must Own the Decision",
-    "src": "Bisinfotech",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0NYNndaWmIzT1RqRkJIeTVIbkM3NlVDMXRIMXN1cW9JQVBKZzhXQzlrOTZjTnpPNEVjLUV2RlBKWUV2bmhGZEZUOU4wdzNjOXd3X1dLdVVfVVNZSnQyN2xjcWFZOGZhTW9uWXhuUFQzWkdMVzVVQWRmNEgzSy1fdE9hNkdPd2R3ZUtLcWhJYTQ4QV84b2c?oc=5",
-    "date": "2026-12-04"
+    "t": "Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India",
+    "src": "Analytics India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUXFxeFhVdGlCalNSM0g0bHpkMmd6eFZFUlpBU1RqVGxSYllwUms0cU1vNks3NlpXZ3hxYW52Rm9XckpGMjFlUTJxNmd3VEJpY0Z1VVM4akxZbVVaN3VudjhhelhqczhGdlhEWjhKWWE1X0l4dEdOWFdpQ0xEZFlJQnpqLVZiMFVKMG1BUm93a2I1OFB2Z2N5Y0ZNZXFJQURjcXN6NjY0dXJSeE1mcjFvdEN4TlMtREgwQ09LeHJOVQ?oc=5",
+    "date": "2026-12-03"
    }
   ],
   "goo": [
@@ -221,12 +221,6 @@
     "date": "2026-12-03"
    },
    {
-    "t": "Google DeepMind Releases AI-Generated Lean Formalizations Of Nearly 28,000 Math And Computer Science Papers",
-    "src": "OfficeChai",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVRqTmhwakhFdktIX1h5X2NkYllYR0ZiOE1hbXJZMndnUHhpLVRfWS02d2dXaERUNFlkVThVcnhOZTA2Ry1HMTdIVXlLWlBTdnVzZlpOU0ZqVGlpd01hSm9DYnhQTEFuNFNfNnpySFBQbmUxX3RYSHUza2hzaFYyaWl2a2RXV2czb3lXdXpKQ2lWcE1JN21ySk5INlFPY1FWdnRfNnk0VVhlTkp4TGI4RFBERGlhU0NqTVpDS19FZnZ5Unc4WGhYbTZ2cjY5UQ?oc=5",
-    "date": "2026-12-05"
-   },
-   {
     "t": "Google CEO Sundar Pichai says that since launching Gemini 4, Google AI Ultra paid subs have more than dou",
     "src": "The Times of India",
     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOWnNUYUltdGVNTlFGVmg0bldqOVRKRVVfSmo4Z2ZUSmE3cUJZUXdhb3Vydk5MVWRZbnBzR1JoOHFWM1ZMV1BnRk52OXM0UnU2bWl6eU5wbEp0cmlNaFhsZ1pEQm10VUtXSUVINWZkT2g4TUVTdG5xSEdoY0Z4d2x5MlhEV01OdE9BeTNMREJmWDViRjVkYjBRUHRfLXE1YnJwWVphYy1CMnFHZDJzTy1WSUpGbkVnMEhUY1U5ZFdEajNUd3d4NTl3cWg2S0NwRU56V0pUT0NvWTRsZWJ6a3hHeV94eGFXRTZZdnpuVFFYV3loRDA0LUxOY00tOTZzd1pvQWxDQnFJbDQxQUJYQlVhTTM4TjlLemhqenRMR2ZpZk9hN2hpV052WXpMUnRDbUhRQVJ3dXNpODItS0Z2Q2pidmRkRndVRmd4eUR0Z3B5ZEliQmtkRUFjUjktVVV2Um9IU1ZGemNtU1hPSzQ30gHyAkFVX3lxTE52NmdERDZ6TEJTc1phcmdURnhBSHBsTzZvWlU3alo1YWxGc3ZyVmVaQU1lSDhKN1ZhY2pheTBfeTdwOFhhUFJSTWJWTVNmVkdKWVBOcW1xYzdTY2V1MlV5R2xRMGFTajRyNTFRTjJnUVBiTDdldUVCRDRkUmpqQkRlWUlhMVhSRXUyMl9kaWRneXo5MjFGUVpKcHN6X1IydlZmQ2tuZ19CR0dHSTN6TXQyRzAtR05RcXYxVE9IMGlIN2NoZDlIMWVqdUVxLVJOUjM2VGxKeEh3R2lRRy01akI4TTJrOUR2a0lfbXpzUnZsWjJ0QkRuWENrWVdaR1FMQ1hJZUxORVlHZFFWMlg1M09TbndET3dPbmJsNG4xWXZ0QzNSeHUwSDhUd185eE9FYWp4dmt4M3VmZ2l0RmwzbzRyZV9zOERMdWpJVnlfMlp4Q3BHZW5qZHdFOXdDTXNYV1IyX2J3Y19UUDhIY0xuOS12cWc?oc=5",
@@ -239,16 +233,22 @@
     "date": "2026-11-30"
    },
    {
-    "t": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-    "src": "MarkTechPost",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5",
-    "date": "2026-12-02"
-   },
-   {
     "t": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research",
     "src": "SiliconANGLE",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXdwcXAtMHdYQUh3SHhWbTA0RkFGakI0Z3U0VlVWMXN6SWNDcXZYb2l0NnhBS1pkWEVhSlQxQWt0VU1ZcV9qWGNNU2t2cG1hSEt5TThGZ2JoUEFOY2dESkdnQUpWVVpwcDRSMW9KVklKYXVuUW9XVGc3d25VTTdDWXlGdHNJdnBLWFRzMGlVUXRjQVV5Sm5CMEh1VzlEZ3EwLXM2Z0ExRUxoMDZGdU5rTURqMTRDZnpCQzkzbTluYjBqN2VpamM3RQ?oc=5",
     "date": "2026-12-01"
+   },
+   {
+    "t": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "src": "Google for Developers Blog",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZnM1aGxaNEswZjcxZ0ZtRDJOb21Kb0oxLVN2Z25adnNWSHhDZEZQeHdNV2VSeEpRcVZzQU1pOTZNTTBTV2piM01PSG13QVJaRy1ZMmZpZkQ2WEktOXJtQkRDSF9fb18tQTFfeDBCMVZPa1dHN1BJOFJvREFPQlV2QXVNelVESHdjQmc?oc=5",
+    "date": "2026-12-03"
+   },
+   {
+    "t": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+    "src": "MarkTechPost",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5",
+    "date": "2026-12-02"
    }
   ]
  }
