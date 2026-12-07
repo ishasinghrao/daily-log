@@ -190,6 +190,8 @@ ul.tasks{list-style:none;margin:0;padding:0}
 #addRule{min-width:0;min-height:44px;border:2px solid var(--ink);border-radius:10px;background:var(--sheet);padding:0 8px;font-size:15px;font-weight:600;cursor:pointer}
 .rep{display:inline-block;margin-left:6px;padding:0 7px;border-radius:99px;background:var(--tl);color:var(--acc,var(--violet));font-size:12px;font-weight:700;white-space:nowrap;text-decoration:none!important;vertical-align:1px}
 .done .rep{opacity:.7}
+.remind{display:flex;align-items:center;gap:10px;margin-top:14px;font-weight:600;cursor:pointer}
+.remind input{width:22px;height:22px;accent-color:var(--acc,var(--violet))}
 .duein{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--mute)}
 .duein input{min-height:44px;border:2px solid var(--ink);border-radius:10px;background:var(--sheet);padding:0 6px;font-size:15px}
 [data-flat] .duein input{border-width:1px;border-color:var(--line);border-radius:var(--r)}
@@ -221,7 +223,7 @@ ul.tasks{list-style:none;margin:0;padding:0}
       <form class="add" id="addForm"><input id="addInput" placeholder="Add a task…" aria-label="New task" autocomplete="off"><select id="addRule" aria-label="How often"><option value="once">Just today</option><option value="daily">Every day</option><option value="weekdays">Weekdays (Mon–Fri)</option><option value="weekly">Every week</option></select><label class="duein" title="Optional: should be done by this time">by <input type="time" id="addDue" aria-label="Done by (optional)"></label><button>Add</button></form>
       <details id="recBox" hidden><summary>↻ Repeating tasks (<span id="recN">0</span>)</summary><ul class="tasks" id="recList"></ul></details>
       <ul class="tasks scrolly" id="todo"></ul>
-      <p class="hint">Double-click a task to edit it.</p>
+      <p class="hint">Double-click a task to edit it. <span id="remindHint" hidden>Tasks with a time get an email reminder 15 minutes before.</span></p>
     </section>
     <section class="sheet" aria-labelledby="dTitle">
       <h2 id="dTitle">Made the Cut</h2>
@@ -371,8 +373,9 @@ button[disabled]{opacity:.4;cursor:default}
   <div class="fwrap">
     <div class="bookbar"><h2 id="friendsT">Friends</h2><button id="fClose">Close</button></div>
     <div class="card">
-      <h3>Your name</h3>
+      <h3>Your profile</h3>
       <form class="row" id="nameForm"><input id="myName" maxlength="40" placeholder="How friends see you" aria-label="Your display name"><button>Save</button></form>
+      <label class="remind" id="remindRow" hidden><input type="checkbox" id="remindOn"> Email me 15 minutes before a task’s “by” time</label>
     </div>
     <div class="card">
       <h3>Add a friend</h3>
@@ -1052,6 +1055,21 @@ async function ensureProfile(){
   myProfile=r.data;
   if(!myProfile||myProfile.email!==(me.email||'').toLowerCase()){await sb.from('profiles').upsert({user_id:me.id,email:(me.email||'').toLowerCase()});myProfile={...(myProfile||{}),email:(me.email||'').toLowerCase()}}
   $('#myName').value=(myProfile&&myProfile.display_name)||'';
+  /* reminders: save this device's time zone and read the on/off switch (needs reminders.sql; ignored if not set up) */
+  try{
+    const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const q=await sb.from('profiles').select('tz,remind').eq('user_id',me.id).maybeSingle();
+    if(!q.error&&q.data){
+      remindOn=q.data.remind!==false;remindReady=true;
+      if(tz&&q.data.tz!==tz)await sb.from('profiles').update({tz}).eq('user_id',me.id);
+    }
+  }catch(e){}
+  showRemind();
+}
+let remindOn=true,remindReady=false;
+function showRemind(){
+  $('#remindRow').hidden=!remindReady;$('#remindOn').checked=remindOn;
+  $('#remindHint').hidden=!(remindReady&&remindOn);
 }
 async function loadFriends(){
   if(!me)return;
@@ -1076,6 +1094,11 @@ function renderFriends(){
 }
 $('#friendsBtn').addEventListener('click',()=>{$('#friends').hidden=false;fmsg('');loadFriends();$('#fClose').focus()});
 $('#fClose').addEventListener('click',()=>{$('#friends').hidden=true;$('#friendsBtn').focus()});
+$('#remindOn').addEventListener('change',async e=>{
+  const v=e.target.checked;const r=await sb.from('profiles').update({remind:v}).eq('user_id',me.id);
+  if(r.error){e.target.checked=!v;toast('Couldn’t save that setting');return}
+  remindOn=v;showRemind();toast(v?'Email reminders on':'Email reminders off');
+});
 $('#nameForm').addEventListener('submit',async e=>{
   e.preventDefault();const v=$('#myName').value.trim().slice(0,40);
   const r=await sb.from('profiles').upsert({user_id:me.id,email:(me.email||'').toLowerCase(),display_name:v||null});

@@ -67,6 +67,18 @@ Click **Friends** to send a request by email. Once the other person **accepts**,
 The scrolling banner shows people who inspire you **and** the latest headlines for the current mode's field (startups, women leaders, medicine, engineering, Google).
 A free GitHub Action (`.github/workflows/news.yml`) fetches them once a day from Google News and saves `news.json`. To refresh straight away, open the **Actions** tab → **Refresh news banner** → **Run workflow**. To change the topics, edit `QUERIES` in `scripts/fetch_news.py`.
 
+## Email reminders (15 minutes before a task's time)
+
+Tasks with a "by" time can email their owner 15 minutes before. It uses **Brevo** (free: 300 emails/day) and a job inside Supabase that checks every minute.
+
+1. Sign up free at **brevo.com**.
+2. **Add a sender:** Brevo → *Senders, Domains & Dedicated IPs* → **Senders** → **Add a sender**. Use your own email and confirm the code Brevo sends you.
+3. **Create an API key:** Brevo → *SMTP & API* → **API Keys** → **Generate a new API key**. Copy it (starts with `xkeysib-`).
+4. Open `reminders.sql`, replace `PASTE_YOUR_BREVO_API_KEY` and `PASTE_YOUR_VERIFIED_SENDER_EMAIL`, then paste the whole file into Supabase → **SQL Editor** → **Run**. Do this in Supabase only and keep the key private.
+5. Each person can turn reminders on/off under **Friends → Your profile**. Their time zone is picked up automatically when they open the site.
+
+**Bonus, fixes "email rate limit exceeded":** Brevo → *SMTP & API* → **SMTP** tab → generate an SMTP key. In Supabase → **Authentication → Emails → SMTP Settings**, turn on custom SMTP: host `smtp-relay.brevo.com`, port `587`, username = your Brevo SMTP login, password = the SMTP key, sender = your verified email. Then raise the limit under **Authentication → Rate Limits**.
+
 ## Good to know
 
 - **Email confirmation:** by default Supabase asks new users to confirm their email. Supabase's built-in email sender only sends a few emails per hour, which is fine for a handful of friends. To let people start straight away, turn off **Confirm email** under **Authentication → Sign In / Providers → Email**. For many users, connect your own email service under **Authentication → Emails → SMTP settings**.
