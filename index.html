@@ -776,27 +776,58 @@ function confetti(x,y){
     p.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${Math.cos(a)*v}px,${Math.sin(a)*v+80}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:900+Math.random()*400,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>p.remove();
   }
 }
-const PEOPLE=[
-  ['Kavya Krishna','Forbes 30 Under 30 · Society of Women Coders'],
-  ['Varun Vummadi','co-founder, Giga'],
-  ['Esha Manideep Dinne','co-founder, Giga'],
-  ['Alexandr Wang','Scale AI · YC · Forbes 30 Under 30'],
-  ['Aadit Palicha & Kaivalya Vohra','Zepto · YC'],
-  ['Harshil Mathur & Shashank Kumar','Razorpay · YC'],
-  ['Patrick & John Collison','Stripe · YC'],
-  ['Brian Chesky','Airbnb · YC']
-];
-const ticker=star=>{const one=PEOPLE.map(([n,w])=>`<span class="who">${esc(n)}</span> <span class="what">${esc(w)}</span>`).join(`<b>${star}</b>`);return `WHO INSPIRES ME<b>${star}</b>${one}<b>${star}</b>WHO INSPIRES ME<b>${star}</b>${one}`};
+const PEOPLE={
+  yc:['FOUNDERS WHO INSPIRE ME',[
+    ['Kavya Krishna','Forbes 30 Under 30 · Society of Women Coders'],
+    ['Varun Vummadi & Esha Manideep Dinne','co-founders, Giga'],
+    ['Alexandr Wang','Scale AI · YC · Forbes 30 Under 30'],
+    ['Aadit Palicha & Kaivalya Vohra','Zepto · YC'],
+    ['Harshil Mathur & Shashank Kumar','Razorpay · YC'],
+    ['Patrick & John Collison','Stripe · YC'],
+    ['Brian Chesky','Airbnb · YC']]],
+  fem:['WOMEN WHO INSPIRE ME',[
+    ['Kavya Krishna','Society of Women Coders · Forbes 30 Under 30'],
+    ['Falguni Nayar','founder, Nykaa'],
+    ['Melanie Perkins','co-founder, Canva'],
+    ['Whitney Wolfe Herd','founder, Bumble'],
+    ['Reshma Saujani','founder, Girls Who Code'],
+    ['Radhika Gupta','Edelweiss Mutual Fund'],
+    ['Kalpana Chawla','astronaut & aerospace engineer']]],
+  doc:['DOCTORS WHO INSPIRE ME',[
+    ['Dr. Devi Shetty','cardiac surgeon · founder, Narayana Health'],
+    ['Dr. Anandibai Joshi','one of India’s first women doctors'],
+    ['Dr. Gagandeep Kang','virologist · rotavirus vaccine research'],
+    ['Dr. Soumya Swaminathan','paediatrician · former WHO Chief Scientist'],
+    ['Dr. Atul Gawande','surgeon & author, The Checklist Manifesto'],
+    ['Dr. Paul Farmer','co-founder, Partners In Health'],
+    ['Dr. Virginia Apgar','creator of the Apgar newborn score']]],
+  eng:['ENGINEERS WHO INSPIRE ME',[
+    ['Margaret Hamilton','led Apollo flight software'],
+    ['Linus Torvalds','creator of Linux & Git'],
+    ['Grace Hopper','pioneer of programming languages'],
+    ['Dr. A.P.J. Abdul Kalam','aerospace scientist'],
+    ['Guido van Rossum','creator of Python'],
+    ['Varun Vummadi','co-founder, Giga'],
+    ['Alexandr Wang','Scale AI']]],
+  goo:['GOOGLERS WHO INSPIRE ME',[
+    ['Larry Page & Sergey Brin','co-founders of Google'],
+    ['Sundar Pichai','CEO, Google & Alphabet'],
+    ['Demis Hassabis','co-founder, DeepMind'],
+    ['Jeff Dean','co-creator of MapReduce & TensorFlow'],
+    ['Susan Wojcicki','early Googler · former YouTube CEO'],
+    ['Marissa Mayer','Google employee #20']]]
+};
+const ticker=(star,mode)=>{const [title,list]=PEOPLE[mode];const one=list.map(([n,w])=>`<span class="who">${esc(n)}</span> <span class="what">${esc(w)}</span>`).join(`<b>${star}</b>`);return `${title}<b>${star}</b>${one}<b>${star}</b>${title}<b>${star}</b>${one}`};
 const LOOK={
-  yc:{name:'YC',mast:ticker('▲'),kick:n=>'Daily standup · Day '+n,tag:'What did you ship today?',l1:'tasks shipped',l2:'hours logged',l3:'left in backlog',h:'Hourly log <em>where the time went</em>',t:'Todo',d:'Shipped',n:'Notes',w:'Weekly progress',sc:['Today’s progress','Day progress'],
+  yc:{name:'YC',mast:ticker('▲','yc'),kick:n=>'Daily standup · Day '+n,tag:'What did you ship today?',l1:'tasks shipped',l2:'hours logged',l3:'left in backlog',h:'Hourly log <em>where the time went</em>',t:'Todo',d:'Shipped',n:'Notes',w:'Weekly progress',sc:['Today’s progress','Day progress'],
     q:(a,b)=>a+b===0?'No tasks yet. What will you ship?':b===0?'All shipped. Great day.':a===0?'Pick the smallest task and ship it.':a>=b?'Past halfway. Keep shipping.':'Momentum is everything.',all:'Everything shipped today. Nice work!',conf:['var(--acc)','#ff8533','#ffb380','#1a1a1a','#828282']},
-  fem:{name:'Feminine',mast:ticker('♡'),kick:n=>'Dear diary · Day '+n,tag:'Soft heart, big dreams, done list.',l1:'little wins',l2:'hours of magic',l3:'still blooming',h:'My hours <em>a gentle timeline</em>',t:'To do, lovely',d:'Done & dusted',n:'Journal',w:'This week’s glow',sc:['Today’s glow','The day’s glow'],
+  fem:{name:'Feminine',mast:ticker('♡','fem'),kick:n=>'Dear diary · Day '+n,tag:'Soft heart, big dreams, done list.',l1:'little wins',l2:'hours of magic',l3:'still blooming',h:'My hours <em>a gentle timeline</em>',t:'To do, lovely',d:'Done & dusted',n:'Journal',w:'This week’s glow',sc:['Today’s glow','The day’s glow'],
     q:(a,b)=>a+b===0?'A fresh page, just for you.':b===0?'Everything done. You’re glowing!':a===0?'One small step, then tea.':a>=b?'Over halfway. So proud of you!':'Blooming, one task at a time.',all:'Every task done. You’re glowing today!',conf:['#e75a8c','#f7a8c4','#b07cc6','#ffd6e2','#f4c27a']},
-  doc:{name:'Doctor',mast:ticker('✚'),kick:n=>'Shift report · Day '+n,tag:'Vital signs of a productive day.',l1:'tasks treated',l2:'hours charted',l3:'cases pending',h:'Shift log <em>hour by hour</em>',t:'On rounds',d:'Discharged',n:'Clinical notes',w:'Weekly vitals',sc:['Today’s vitals','The day’s vitals'],
+  doc:{name:'Doctor',mast:ticker('✚','doc'),kick:n=>'Shift report · Day '+n,tag:'Vital signs of a productive day.',l1:'tasks treated',l2:'hours charted',l3:'cases pending',h:'Shift log <em>hour by hour</em>',t:'On rounds',d:'Discharged',n:'Clinical notes',w:'Weekly vitals',sc:['Today’s vitals','The day’s vitals'],
     q:(a,b)=>a+b===0?'No cases yet. Quiet shift?':b===0?'All cases closed. Stable and thriving.':a===0?'Triage: start with the quickest win.':a>=b?'Past halfway. Vitals looking strong.':'Steady progress. Keep monitoring.',all:'All cases discharged. Excellent shift!',conf:['#0e8a8a','#2f6fde','#7cc8c8','#d64545','#9fb7c4']},
-  eng:{name:'Engineer',mast:ticker('//'),kick:n=>'sprint_day('+n+') · build passing',tag:'$ git commit -m "shipped today"',l1:'tasks merged',l2:'hours logged',l3:'open issues',h:'Commit log <em>hour by hour</em>',t:'Backlog',d:'Merged',n:'dev_notes.md',w:'Weekly throughput',sc:['Today’s build','Build status'],
+  eng:{name:'Engineer',mast:ticker('//','eng'),kick:n=>'sprint_day('+n+') · build passing',tag:'$ git commit -m "shipped today"',l1:'tasks merged',l2:'hours logged',l3:'open issues',h:'Commit log <em>hour by hour</em>',t:'Backlog',d:'Merged',n:'dev_notes.md',w:'Weekly throughput',sc:['Today’s build','Build status'],
     q:(a,b)=>a+b===0?'Empty backlog. Time to plan.':b===0?'All green. Zero open issues.':a===0?'Ship the smallest PR first.':a>=b?'Over 50%. Tests passing.':'Compiling progress…',all:'All tasks merged. Build is green!',conf:['#3fb950','#58a6ff','#d29922','#f778ba','#e6edf3']},
-  goo:{name:'Google',mast:ticker('●'),kick:n=>'Your day · Day '+n,tag:'I’m feeling productive.',l1:'tasks done',l2:'hours logged',l3:'still to do',h:'Hourly log <em>your timeline</em>',t:'Tasks',d:'Completed',n:'Notes',w:'This week',sc:['Today’s progress','Day progress'],
+  goo:{name:'Google',mast:ticker('●','goo'),kick:n=>'Your day · Day '+n,tag:'I’m feeling productive.',l1:'tasks done',l2:'hours logged',l3:'still to do',h:'Hourly log <em>your timeline</em>',t:'Tasks',d:'Completed',n:'Notes',w:'This week',sc:['Today’s progress','Day progress'],
     q:(a,b)=>a+b===0?'Search your mind: what’s first?':b===0?'All done. Great search result!':a===0?'Start with one quick task.':a>=b?'More than halfway there!':'Loading progress…',all:'All tasks completed. Nicely done!',conf:['#4285F4','#EA4335','#FBBC05','#34A853','#4285F4']}
 };
 const look=()=>LOOK[document.documentElement.dataset.style]||LOOK.yc;
