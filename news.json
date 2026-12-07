@@ -1,0 +1,255 @@
+{
+ "updated": "2026-12-07T07:52Z",
+ "modes": {
+  "yc": [
+   {
+    "t": "AI",
+    "src": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GR2ZzalBXeDhqVHJ5Mm9LQVNyQU5OZDBDMmFaT3Q1ekZPVzRHNXdZeGtmbTk2aXN1R0dIc29GWk94RXhjZzFjMGFTZmdPS3hRd0tUSw?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "t": "Forbes 30 Under 30 Hall of Shame: From Sam Bankman-Fried, Martin Shkreli to Meade Lewis — Check list",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNFMzR0lOMzYwTzVkVXlMSmMtUmw3YmdYUnoxMDN6RVpJbVNtRmVfOHNaQndvbzd0bkFDOXl3ekp6TWI3aUdMSkdkS2JtLU9ZVVhIb0hfcDU2S3p4MDhwVWE1ZFplYUQxb2ZQaTFFbHU4ZnlNdVh4VlRYNUNkUEo0bkdOb1EyVjlLajRkXzI5U0drZFN3R1RBbnNoQVlLUGRVLUNZR0tIUGV6TXd2SnBRUmlyOG5TWDZKQ1J1SWZBYmFfZkJNTmFIVFV3NTJBYjJFYlZhYXlSa3hwbDZjZ3BydzQySi1uR2I0ckZkMS1uRdIB9AFBVV95cUxNU05weEpaR2k3VXhhSmtaUDQtc0hTcVY5RTVhUGRWdzZ6cTkzWkFrNEVjLVNzeENlUktQWjMzOHRvT21yMVlyZWtyWUd6UHAzSG5NR0had05lbDhVek0xUUJwX3lwSzY1a2ZOVHdydGFHVUx4cTRsQTV4alBvVjBlN2dsQ3Yyb3RVeVdVanhJRmktUlNxSVJDUVd5Zk1SZ1kxVGZlckhncjFjaWZYQm9lNmJrWVZjOW9jY3lIYmtyUHJ3UlppaHFFNXVOZk1iS0x3TDR0Rmg0R0g1LUl0WnRON3JZQW9XcTNsT1FlcWxSampKaHd0?oc=5",
+    "date": "2026-11-30"
+   },
+   {
+    "t": "Techstars Founders Named to the Forbes 30 Under 30 Class of 2027",
+    "src": "Techstars",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSHI1aVR6cTAwUmc0UHhmdFZyMV9KZEVFSWxXSnVBZ3NxSXdpWWx6eG1GbUZoR2lodUlIcWNrZG9DWXNyZWNMbG44RFBmZUZzSXcyVy1ZX0xlbDFEOWhfaG1Qc1ZrMjdvaEJVb1RBcHBXWHA3b2hpLVhsZ0NUQy1aVjNza040UEFsX04tbTRCTmhRTUJKQWdCRWxjVU5mLW8yS3JfWg?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "t": "Madhuri Dixit's son joins Y Combinator with video-AI startup Interlatent",
+    "src": "Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkJsZXdkcXFtcF9sQjZTWEN5eUJZLVo4ekVsQ2RuOWVXODlPRkJIT29FX3JSZTItUlhCTFRCTXhEZVVCTWwwY05DLS1kNjNSUkJNX0hfRDdHbU90bVlOd194djZFZnJUbjVDOV9vYllwQnVIY2lERVUzNERxVGxybC1YRmxnVS01SjJOdmdZbFhFRTRQTEp2U2d4eEVFLWQxN0VNOHplOE90UQ?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "t": "Madhuri Dixit’s Son Ryan Nene Secures Y Combinator Backing For AI Startup Interlatent",
+    "src": "BW Disrupt",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmw4eDRwdk9MTElJQUY0Q2lwczF4c05kdWJiMjdabHdFa21WUFNfdlUwZnRGdEhpZjQ1eVpUb2I1aVBpczNpcVp4MTNqelBMclBKTGdEN3RoQW1FTWFvZXlSbmhQZEdldW5oY2lVMWhpaGhyc2U3Yzk1aS1XR1E5TmtmVHdPc3pFM3F6SGdraVZkbVFPOFpwNGQxYzFRdmc5M0FJaGFkaENoNDZObVZYR0lqTWhSOUpQWDFJZHVmZ0syUUhI?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Madhuri Dixit’s son Ryan Nene’s AI startup gets Y Combinator backing | Trending",
+    "src": "Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelgyY29zQWJOYnFzai1CYzZwZnZyT1RHUUg3YV9BQ3d1M1pYeVlsZEwyZmVYUzdBTzRTQ1BMd01tby1ieDhScE00X2M0cWZVUjR5REhRZUhGdDFfaDVuNzdPTUpYTl9fb1cwd284YVhjd1dMZDA1eHpHU0paMnRRSDRDTUJaUWF1MTRVRXgxSU50QmhGMzQ4WXl0ZGdHLS1rMTUyRENXdVJEMFN5UWpfNXRmTVd4QWIwWGJiM2c5M3ktdEpnVVRhTNIBzgFBVV95cUxQZkV5azJXMUQ3N0wwVzl2aHpqNTI0a2FxVHZtLWJ0NDBidXZTbDh3YUFwS3Rmc3V4X19HdmtHODVqTGxDU2JJR0pqbmZDdjNFT05MRE5LdXZ4UzVMem1wd01obDlrN3dCblFyN2E0UXg2SmJmZ0N2X0gzSmRzZDhQVmo5UXdqYW1oOFRVNHQ3NHhrRC1Gd2RPVXU1ZnV3dElxNi1heUpqTk9jMTluR0g0dHp4T0JtMV9HZWE0NVR5b3FBdFlIOG9lYVhVb19GZw?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Who Is Ryan Nene? Madhuri Dixit's 21-Year-Old Son Bags Y Combinator Backing For AI Venture",
+    "src": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmFuVGNiQnI3NzFOd2U2T1IwQ3QtU3MyQ2ljeWNXMnZaLWZXcWR4R2xXSC1DSElBSC1aQWJCeDJGS183d2xZQ1lYdDhIZ3c4TnlESkVuWVllQ2dtX0Y3N2ticGZuYl9xWDRjVlNFaV91UEozbG1YUTNYUUVmOGk3WXIxbnloRk1wbFpmSTlsNHFfbFdCdlNZazFPWnM3cnd2TDI5endUOFMzQjI2ZkVzbDRqYnNxT0xHczVaUndpdjZ4azJYRHJzMnRIRjBNX29kLXZr?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Trace Finance Co-Founder and CEO Bernardo Brites Named to Forbes 30 Under 30 2027 in Finance",
+    "src": "Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd1UwbW1UMkNHbXpwbm1zY2gxVTYwUHNyRlZKTGFZYmlDRVR4YmlxbzhTM040SUN6OXdtemwydDk5MElwZVNfV00xT3lkeFBVTDdUWW42U1FuQVIwYktZLWtnSnlKWWhyTU1IZHVfUEViS0JIVlNLMThmTG5EZWNNdjU2b296RTUyQzlmS3RIRk5VVzYzRUFYRkxzOWhjWGVQQ1BHVThwdmM1ZThrQmM3ckdOMzlMejdvR0EtN016RzY3Ym9DN2s0QjV6YmZxeXoyN2ZPVWthbHNPb1YzX1oxLW9Qcw?oc=5",
+    "date": "2026-12-04"
+   }
+  ],
+  "fem": [
+   {
+    "t": "These women founders are making digital spaces safer for women",
+    "src": "YourStory.com",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnhzak15cmN4ZEh4QXliZnJ0UzgyTnVBTHpIRU1IcHJlYS1lVjlvYjR4eWZzNGNpbGZmbmFDcmFGVlBESUN1NFhEdW1ka08wMS03X3JaaWp4YUlwZTd1Tnd3cUpjaTFnV3E0enZfOEVuQzRTUVpjMVZENElwSjluMWVfQ2FiUmFyQ0NwN1FYbEtabzc1Q1E?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "t": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+    "src": "The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd25iOUpvVWdGVk9BMnpPRWdhT0RHYy1YZUlGcXlxTExSTjZlWmQtZkVtR1B0X1Z2N05yclFybnNLMXFJaXBqQlRhOE9LV25saUJJODBoaHpCRVI0WkFFdWlybVdjRkJHeWFEMU5SMFZreWJDcVlZMl9yaEJsbXJrUjNlY2EyTlAwemg0b1czb3A2Z28ycFhmMTBMdFYxZFBvYTRTR0VNeU4tX256eVhtbkdKM0pmdHAwNHJhQ1FsQkRDLTBxcEhKUGF4QnFYU3dUVElqZ0RR0gHcAUFVX3lxTFBBTHRncGp6TlVVNVZwZkFBLXUxUkF3MzZYZ2E4dEY2R2ZlOEltcDF3aEFQYzhPb1FtR2N5OEluc2tvVXFSUk5ZZ053OWZtdVVoN3ZMSDRnZFBadW9Rb2xDZG1zSFBQbmVMSlpuY09RTHpyQ2psV01JY2ZRelAya1NlNGQxNGV4ZkxzdjI2azcwbGRvQ2p2VTlJYzZFNVpMY3A0Z3RMTUNoTmo0eHVLeGRUODdUakpBRjBHeExHbVJNV1k4ZHRVRjNSNmVQdnU4WmMxZmRDWlhVNjR3N08?oc=5",
+    "date": "2026-12-06"
+   },
+   {
+    "t": "Logic Pursuits Certified as Best Firm for Women in Tech",
+    "src": "Analytics India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWwyNnFiX2U1UEdDZGdQOEVKd281cnJsN3JJVXlkeXhOVUN2QkJGNy1kVDlmQThVY3UzbzZ2SDI0c1lxVllFcFotM2xnd1F2Q3JMa1haMEQ0SUI3aGxVd1FHeEVYb090VXVKdVg5TlNxWTJTNkhZcGxJcFFRaTRJM0VOdDdWck5HNmNKSDZWTXRxZlJtWVFFUTdZVVpmTmVw?oc=5",
+    "date": "2026-12-01"
+   },
+   {
+    "t": "Bulandshahr: Smriti Irani encourages women entrepreneurs through lessons on funding, skill development, mentorship",
+    "src": "ANI News",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNTNBa3JkMGRCMW5QMG1TT19fb1dQNEpoNHdvaHR5SkZUVklyZnVnU0Z4V2hlaFRpMVZpLWV2MmJLeWNOc0d1TnN4cndmNUp3WVlKN19VXzFnVC1sZlFZdy1fc3pabTltbzA3OGVkZUJfQUMyaDhia1o5UXRuQTNwd1pJaHppb2kteDRhbVVwS3BPekpBb3FHOG5CQmNLeGtMWXBlQVdHamdCVFdobGoxWGFpWjJJcGlXUURQajgtQjR1dlZmbkEwbk1hR09YZHp1djcxOFdPQURiYzVjdzZTa2VCdFNCT3g2eVYzR1RXN0JTNF9ZVkNyWUhqV1pRZnFUckczcGlB?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "'We Want To Encourage More Women Entrepreneurs': Miranda House Principal",
+    "src": "BW Education",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXdKVHRRYWgzdkEzN0JGbVgwenhaaERyTWV3bHRFNW8tSFg2ZENfRDVpOGNyY29hMXFUeFR3OFFpdkEzbHdYSzQ1UXRfbG1PUTh5TlVrUTR4a19INDhhSENUNjlyTDNiTzV3ZnpNOUx3NzFRN1JnanlGczdpYnJ5U2IyT05pLVBBeEo2YnVkZlBCdW5sbmIzQS12T0I4VGtQU0RkTDNVTWZCVmV2YjctalpB?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "t": "Asomi Saras Mela 2026-27 brings women entrepreneurs from 27 states to Guwahati",
+    "src": "India Today NE",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdl9Day11T1JUeTFEVnRXbzNEclQ2OXZNd1JYU3VvbDBlTS1yS3R3bmpkaGhLWm1jTi04ZHNyWFlma0tTVE1oZmVEYWJCM3c1SGdlNWlraXJVTUNnVG5vd2VGMVRSU2xxc2F2X0FtdVZxM2g5NlBsQjI2QlVUMFpTREVQb1JvQkdMakFtZTZmbkRXRXVYUGZBbW40WDU2SU5GQ2V4LVhXbjVDNWMyY0U2SEdOdWJkblk0MDBBbnVncjZtRURTVDJBXzRrN25zVWFkc1dz0gHYAUFVX3lxTE1nNzVETmprU09oZkxVV2xyN2NGQndaeml2TlhEQi0xN29xLVVOOHRMNkNuMXRxbE51SHpYUV85ZHd0QTJ1NkNzcHpoV3NxMERYZWRjbnVVWFVJYmtYYXZoVVFoZVZ1MzB2cDRrOElUY1R0WndwWklIRnhwZDRiOTJvV0QxN3Z5OVhVMmhhclhkZzB0MTlfUThMd21pUllNQXJ1ZEtfc3VKRVpaQkVrUmpaNnpSU2lvaEZocEdDTV93eXRhVkNkeUd5V3V3VG9NdW9OVkVqZ2I4RA?oc=5",
+    "date": "2026-12-01"
+   },
+   {
+    "t": "BRS women leaders celebrate passage of Women’s Reservation, Delimitation Bills",
+    "src": "Telangana Today",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeThZMXo5ajFMZG1vbWV6ZTdLZ3B3cUp1cm5lYURFVzNxYm5FT1JWUFZhTkVJTnVJZWFrSFRXTi1BcGRvYTNpZkQxWDhLSzlfUF96dHc2S3llOFFSQjRJajJ3eFd0M1BkSVprSGRsd3FUTE9mb295X1hPSnpOakhQa3lDOWFlV3FsNlBJaG1sTnUwdF9RLTJ2cGEwZ25OUFphaFhMX1NR?oc=5",
+    "date": "2026-12-03"
+   },
+   {
+    "t": "How women entrepreneurs are debunking the parable of the ‘self-made’ man",
+    "src": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGJFWE13UUx2N0ZuN2pmdXlOTm0tSlJiMGZScURrVTRpS0c0Zlo4SGZDOU5QRWpOMnIwZE9pN1M2QVBUaExNSWpEbTRHd0FMM1hVN3I2TGYyNV9NTC1TNDhCdVVKWjB1OTJpQ2lHRncxTmxvSlZZRjVuOU9jbXJhTEtGOVlaQkxoRW4zaFhleDZLTEJoRHk1YUNSV3hITlJsTHlwUWlKdUNEZkRsQ2dsYlNWT2NFNnQwQWdESGFiU1PSAcYBQVVfeXFMTzNGWDVrZW5fM29TTnh3WW1SS09QUXV5XzNROU1rVHFNd0VJOTB1MGNfZDJDMkZtT2VDQkROUVFWbm90TTZsS0NsRHE5YkZTNkRzQV80bGR3MGxjdFVRUVpuaGhLTEVZX3h2M0kzbkxCTkNxc095aG14dmJDVmNkZW1iZXVqVlNtSWtNakRNUFJKZlpLRWE5TnBXQVpPQXpEa0s3RXVJZ2tqOWFldm52M0ZLWlkwaHU2aGVpcnFfZDRrdG00MmxR?oc=5",
+    "date": "2026-12-03"
+   }
+  ],
+  "doc": [
+   {
+    "t": "Heart surgeon linked to seven patient deaths sacked by NHS",
+    "src": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0weU90RnU1SzhSaTY2U1ZfYTg2NHJaOVVRRE95N0JtZFhuSHNyeUJRMExvcVJjNkFvbWdzRWZzbGZCa1FrVEpUb00yak1GU18zVW1FVzhpTEhYT1k?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
+    "src": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHVvTDBha1lQbGRHVGVmOVBRTjdHa29hdWcwdWZKeC1Cb1FJV0JUTUF5dW5EME1GMmlhRFNpUU1kX1dscUdHUjA5VUNzRDF6NUhDTUFNSERKeGVYN1dtWGZOSU01OE9ab1lzOFVFMGhGQnBreW5fa1otNm9uVzNhbUNMQy1LN1loTTRhVU93NVFxdjB5T0NHdmdjN2VCMnNNVDd6WVFhaFQ5MXJ3ZWZvdHdFVHBNMS1KOUVQT3NzRlA?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Doctors’ association opposes proposed public plaza near Omandurar government hospital",
+    "src": "The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZng1SGN1MzgzSUxpSzVobVJHYUNJSk50Y3pUU0pMVzg3OXQ0VUtXSlMwUXdBWHJxcTNSUEdfYUZjTXRhN1NLdTZiMlZuU3JJU0FuWUhuRkFzVzJXQlRWV0Npb0JxaVJ5dFA1NXBiVWk0UGxacXVCREhudF9MbkpEOW5wN0hGLXRYX2VDSEF4eFhxWm0xZ2lham5Xd2k1eDBFWjRJOUZBSDZrUHVSc3QxejdhU3hmM0lzRi1LU1h0VjBzZzkybjFId2NQRnRvYWhrS0xwTjhmVHF4RHN60gHqAUFVX3lxTFBsRjRINzU0cmhnRDlzWDFzSmdyMzZDb0MzTFRLQVpIeFFTc0JMVjE0bjZlYVRqeXZMOW9RTlp3Y0w2cEpGWF9mYjBZakVwQjFrci1TRlZ2a0NaTHYtWG1NeEpVU1lqN3FVcUJ1THdBekE2aUlNZktaTGxSQmFVQWczNFVzUzBWd0ViT285OGduUk1KQVROcXBTYzF2V0wxdktzWlBvS1NzWDQzNFhJUU1neTFYUWpGcnR6MVk2bWRWS3RuanNUMUIyb0lIa3JmNmZnN0hOU1ZrSW5OSTItZmN1SUhJTDVGZHZxZw?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "t": "Pioneering French cardiac surgeon Alain Carpentier dies at 93",
+    "src": "France 24",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3BlRFBvcmxsTFRmT2JMZ1lvcHYwTHlLc1YtWW8wTWpfWHpZZG9oQnhuNFdTM0ZQZWhoSDhzU0oxNTdhdkI3WDdJaXVMd2xIRXJUMm04VlJLZDBWMlIxX0tSbXNVNVN5WTZVVDNNaDF2ZmF5V0pJeENtZnU3anpIemlLcldLRnFsLUphRW5rN3BmTlVoY3pfRDRYVmJSWTZHa1dseHNCMTU?oc=5",
+    "date": "2026-12-02"
+   },
+   {
+    "t": "Gujarat to Recruit 3,000 Doctors for Government Hospitals and Health Centres",
+    "src": "Medical Dialogues",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkFYWG9OQXdSSjZnZGk1OXBLRU9UVlJDRXJucjllaEJUOG9VWEpoVUlGcDY4eGJCWlBmVENmRkVFaVQ2QldxRUU3QUVBOTJ1NnpUeHRVZTdCNlNMZTI5UGlnZmdRQWIxQjNqNFZ5Z2trM2I3QUhwT0Y1VVU0R0hIUkduRFhfRmxianlHcHpaM19TQVE2Skt1Vl9Ka3NOQjdCbDlZN2t3bFhvZnd0YjY4RDNzYVFkeWJ0bzdZbV95Qi1WS3pkZk1aXzlKWmc4MGPSAc8BQVVfeXFMUFJBWFhvTkF3Uko2Z2RpNTlwS0VPVFZSQ0VybnI5ZWhCVDhvVVhKaFVJRnA2OHhiQlpQZlRDZkZFRWlUNkJXcUVFN0FFQTkydTZ6VHh0VWU3QjZTTGUyOVBpZ2ZnUUFiMUIzajRWeWdrazNiN0FIcE9GNVVVNEdISFJHbkRYX0ZsYmp5R3B6WjNfU0FRNkpLdVZfSmtzTkI3Qmw5WTdrd2xYb2Z3dGI2OEQzc2FRZHlidG83WW1feUItVkt6ZGZNWl85SlpnODBj?oc=5",
+    "date": "2026-12-06"
+   },
+   {
+    "t": "Body representing Indian doctors in UK launches legal proceedings against UK govt over speciality trainin",
+    "src": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNc3NnanJaZ0NGOGR3UnBTeURTeDhqMTE3eUwySjRxNjlONmRZM3dHbUdkMVdwMDlheGhEZGFFeVNiZ0RlNFFjSW9GYWJIVlNMS1FfMk8zekRLc083c3RRcC1SQ05DV2N0VUN2dG9lbHRSWG9ERVcyZGxkY0NLcTRSREczdFFBZUFZZ0pZU1VvOTk1V25WZE1fYVdNSHMyZEgxOUk2QVN3WFRPY0VhYS1uaEVFdmxyQUdsOVEwSHFSUzYzczlTMzdzUmtuMEQ3bWp6RmtfbGh5TkpRVWh5cFFLSDJxeG5OMVFGOFNfSC04LTJlMGFKekxPNjZ3LUxZb1YxRzRJT3dXbnRBUS16ZUE3NNIBlgJBVV95cUxPZy1iUXpuSXpLT2xObXlKbUh6d1lkYnBoN2xHTV9GS3NqQVozaUE5ZnNyWUFEVktZcHFpaExMb2RHSmNVUTFkaHB1czkyOEl2NzcxYXRnSHctTXdMSVhfZDdWTUVoMWdkdDV5cVlrNzNNSFZjWkNHcktsdnlGSjNzTS16YjVyZUdXd2JpYkRWSWVSTFB5czc3VU9RVUd5Y25oUzh1dzNaeE1tRm5MWWk3ak5ETGN3TmF4U1NWcHl0S2lSZFZ3d1htRl8yQ0FCelpvWF8zWlZmRU9OdUJGbU1NLUhiRUNyT2pLSmhid3FZZlZUN3ZKTG1zYUpCX1I2Y0FpSXZPWllKVTdqSmZ1RkdRcHlFalIxdw?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "t": "AI could be working alongside doctors across Europe by 2030",
+    "src": "EU Perspectives",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQREVRYVg5TmxEUFZXdzBabHJ6MzlxbDVvNHJnWEVSaDB4TjZPWHVacUk3cEhSb1ljNFk3Q3ZHNWhRTTZHTzdYa21NM2FvSW1kZnc4ZW93MGxHUms4cU9ueDFxbGdfMjJzME9fS3lCODlfSFl3MnRGeVlsYks5RGVrUVB0cEdFMEgtX0ctZnhGeS04VW8xVTV1cVBn?oc=5",
+    "date": "2026-12-06"
+   },
+   {
+    "t": "Many IVF Clinics Set Age Limits. Doctors and Policymakers Are Pushing Back.",
+    "src": "KFF Health News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM094Z1h3VWFzWkpQWDE2VkM4dS03ekxkazZlOUxiS0JiZW1ZVmRlQWpTWVdfMGxMY2swWHZtU2wxWTBHQ25BRGxocVB6VWw5VWlUU3c2RjhBLU03UU12aEtvTERKczFEN0hUVnRCbG5RcDhtVFVJQ21OcmRzT2x3WVljZC1halBQT2lUSE1qUHVZNS1Rc3lMblN2d3k?oc=5",
+    "date": "2026-12-02"
+   }
+  ],
+  "eng": [
+   {
+    "t": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+    "src": "MarkTechPost",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFVBcGxPak5KUzNYQ0hEdWZ0aGZJUmpRbzZUelFmNU9RNTBJXzdZc184SE00ODhKSjR3X0pZQTB2dk1wQnZ4eUxhYlVOelkxNEtkWm9qcG1fN2FEVHJQSFA2NXV2WUdSVm5zSWpxN1VoWm5iVTNSVzk3OFl2ME5NZWhjQ3RxbkhKaGlQSkE1RzlZYm8yTEJXZnhTYjM4WXR2TUpr0gGjAUFVX3lxTE9EVUFwbE9qTkpTM1hDSER1ZnRoZklSalFvNlR6UWY1T1E1MElfN1lzXzhITTQ4OEpKNHdfSllBMHZ2TXBCdnh5TGFiVU56WTE0S2Rab2pwbV83YURUclBIUDY1dXZZR1JWbnNJanE3VWhabmJVM1JXOTc4WXYwTk1laGNDdHFuSEpoaVBKQTVHOVlibzJMQldmeFNiMzhZdHZNSms?oc=5",
+    "date": "2026-12-01"
+   },
+   {
+    "t": "Deepinder Goyal opens Ether, AI platform built by 'rogue' Zomato engineers",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT1RMdkNwUGVRYmZOWENqWHg2NzVZZ3hndi1UVWdtckJ2ZVI5OFNuUDZES0hHcmtSaTVTdXR2Zk1vWDFTNW1nNmo2elZYeFp3OGg0eFpaenJMVEdfbndkQmQ0cG1LZF9qTnowV0NrVUxOUGJGNnk5Y1dsemdPa2RqNUk5dVJoSVJlUmxkakU3OWptUFZIb25kc2J0ZWU5UTJDRGo5M3dwUExFeWpnMzYyM0F5NGRHUFRjU1VLYjFjcE9pNmI2NHk4MXVlRllHWU1OUWIzcW1BZ3ltM29pRnBmVGRXeWxmdDRBbVFpcWpYREFyd9IB9wFBVV95cUxPUC00SEJ0VTJncE5fZmlrUDRmdk5vTklSRFYzTlJ5alVHeng5UnIyVzBQM0xxTTVZQlVVYmJUc0prM184SHVRZGF4SmpTQnFleGd0WkdlWGRWSnJGVHJQVlF2Uy1KMXZBMXl1MjA1TTVfMHByT3FTWWI4Ym1tS0c1TUpwZk9JNE5sVEpXY2sxejNpdDRLb255TlZHWVhDR0lIb3hnZmUxampZU1ZncnpRMUNoRGo5UXBjM3pIN1FsZ0JrZVNuOVZycmtwMDhiMF9QcHRpRUFHQXY2MEZYQngwUkRoenJTaUhYZHN0MTF5NnpULVZyV2VF?oc=5",
+    "date": "2026-12-02"
+   },
+   {
+    "t": "Open Source Dependency Best Practices",
+    "src": "IBM",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wNHhJajVJT1d3TjhqZVlKdDVjR2k3X2Q2R0M5VDJJZ21YNXVnM2tSX3JlbTF5bmhaV2h1bnJWTjBzcndWNU9DbEZLUTlyeWo3WmhDZFVydjVXVzR6c3F3N0haZ2pUOE9Q?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "t": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+    "src": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnItV1lkZTN3QWlOcVNjLV9KWGtCM2ZRdm0tbjl6azBScUhqajRHWlZCbGtRaDdQQTZkelFub3c4a05zX3duQUVLLVNUd0NfWjk3MVJSRjVSYzRpOFpzU3V1NmdtdlJFQVdLLThaMWVFUENoUVNEYjNHV3RMSzRYRW4xZ3o4MEpEUGVtc2VQdnBZNEHSAZgBQVVfeXFMT3N1U0xFeGNWT1R3Rm1aMnpERmxyT0tjUnctd19RLURWZm1pcjJPNVlSbVBybS1DQ3lmclBIWVMzRmN6VDVwWDBIcHN3LWxMTXlNSGRCWG00UldtNVk4RlNkMUEzUHdPQ3lKZ01aOU1TbTQ1RGoyZGhVaElIUU10QnVXTDlaSm5qdlVHa0ZOREQyUnB2c2Vab1g?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Deepinder Goyal unveils Ether after Zomato engineers build it in secret",
+    "src": "YourStory.com",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHJhb3h6ZGtkZDhJYk00Wk5uODhwTzFibDR3NFM3SlVOLWhjSFU1dkVmZG5GN1VHUnM0Rk00c2stN0ZpOWVCNU9UY0pXci1EZWI5eVBLR2VlWm1RRXowOHF6aEFKd0xWNEd5THVqMkRuMzZJbzFNZXB3S183NU84TTl5WXoyeVI5eHUwZnpLajVYN2N2Wk8wTWxVU1RFNHRaSUhwWA?oc=5",
+    "date": "2026-12-03"
+   },
+   {
+    "t": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+    "src": "KDnuggets",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNem0zNV84WmhTVDNKbjItOW4yX0RweUlRTjNDdUplbDhOSXo4al9oaEQzVTc3WGxqM1NEaHlQVmJzTElabFNvcVJxUF9Ma1BWVTRWOTlCVVd6eEpfWGluOVBPc3o5M0hEZjlKM0RsbklpM0xiN251Mk04S0NYN3R1SHYzMWdzMTRMQ3BkSExIWUpoR3h3QWpJbDU1WHdKbFRuaUg4OHJR?oc=5",
+    "date": "2026-12-03"
+   },
+   {
+    "t": "Anthropic underscores the need for open source AI",
+    "src": "InfoWorld",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUFfOU1UMVhudXVPa0I4Q0NxbnZKY1NDX01weWpjU2cxLU9ZeWx3VWp0b18zSjdkNmpqQ05lbE9JVEdSeEI3dkJPd1JqVGtWRUdwM0tybGRSSVdpLXFadEhjTW1GREtWUXpsRVFlZmRSSHNKU2VzWVZsOS1UREFvZ1VaWTJqcEg3ZjVSby12UTZYZzJOLXBLSFBzdko?oc=5",
+    "date": "2026-12-01"
+   },
+   {
+    "t": "AI Can Make the Recommendation. Engineers Must Own the Decision",
+    "src": "Bisinfotech",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0NYNndaWmIzT1RqRkJIeTVIbkM3NlVDMXRIMXN1cW9JQVBKZzhXQzlrOTZjTnpPNEVjLUV2RlBKWUV2bmhGZEZUOU4wdzNjOXd3X1dLdVVfVVNZSnQyN2xjcWFZOGZhTW9uWXhuUFQzWkdMVzVVQWRmNEgzSy1fdE9hNkdPd2R3ZUtLcWhJYTQ4QV84b2c?oc=5",
+    "date": "2026-12-04"
+   }
+  ],
+  "goo": [
+   {
+    "t": "Google Antigravity: Agentic Scientific Literature Workflows",
+    "src": "Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDdWWkRmamYxbmtfYTZHSC1uVkwzYmZHMk1iMURsS1VZc2lFcGZUU1d5bWpwRE9sOUEzMWcxZG11YUk0N3hobGFlUHB2RWQwTzhEdlJSMXJCTnZzM2JhVWJwUWRYaXVkMExNUExvQjN4U00xeTMwQXFuaFNvZ3lHOXU4Y3V1YUFkYVFBQ0NfVWF0UGwtaXFpaFFqaWJRQ3B3akE?oc=5",
+    "date": "2026-12-01"
+   },
+   {
+    "t": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+    "src": "Google Cloud",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1RnQ29MUE5JOXBpTnhUWmdNNkpHMjR6d0hBQ0dsYU00Rk9UT2F4YmhVOUN6ZDJXVFlIenZIRFhKMjJwMWwtNE95SWpNWkNteVZwVWEwTWJtNnRvRUFRLU14b0l2NEpWRWVZWTJDbDNidjVYenZlTlo0SW4yU0NuNkdYVWRLX3RQRmt3bFhkaE1POUxkaGJmVnhHT29UZWlEdW04cHJlSklmRVJyR0JYeXdEUVZnbUllVHNvOU1xbDZYRUp0N21lZkJmUUUyQm8?oc=5",
+    "date": "2026-12-02"
+   },
+   {
+    "t": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "src": "Google Research",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5",
+    "date": "2026-12-03"
+   },
+   {
+    "t": "Google DeepMind Releases AI-Generated Lean Formalizations Of Nearly 28,000 Math And Computer Science Papers",
+    "src": "OfficeChai",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVRqTmhwakhFdktIX1h5X2NkYllYR0ZiOE1hbXJZMndnUHhpLVRfWS02d2dXaERUNFlkVThVcnhOZTA2Ry1HMTdIVXlLWlBTdnVzZlpOU0ZqVGlpd01hSm9DYnhQTEFuNFNfNnpySFBQbmUxX3RYSHUza2hzaFYyaWl2a2RXV2czb3lXdXpKQ2lWcE1JN21ySk5INlFPY1FWdnRfNnk0VVhlTkp4TGI4RFBERGlhU0NqTVpDS19FZnZ5Unc4WGhYbTZ2cjY5UQ?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Google CEO Sundar Pichai says that since launching Gemini 4, Google AI Ultra paid subs have more than dou",
+    "src": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOWnNUYUltdGVNTlFGVmg0bldqOVRKRVVfSmo4Z2ZUSmE3cUJZUXdhb3Vydk5MVWRZbnBzR1JoOHFWM1ZMV1BnRk52OXM0UnU2bWl6eU5wbEp0cmlNaFhsZ1pEQm10VUtXSUVINWZkT2g4TUVTdG5xSEdoY0Z4d2x5MlhEV01OdE9BeTNMREJmWDViRjVkYjBRUHRfLXE1YnJwWVphYy1CMnFHZDJzTy1WSUpGbkVnMEhUY1U5ZFdEajNUd3d4NTl3cWg2S0NwRU56V0pUT0NvWTRsZWJ6a3hHeV94eGFXRTZZdnpuVFFYV3loRDA0LUxOY00tOTZzd1pvQWxDQnFJbDQxQUJYQlVhTTM4TjlLemhqenRMR2ZpZk9hN2hpV052WXpMUnRDbUhRQVJ3dXNpODItS0Z2Q2pidmRkRndVRmd4eUR0Z3B5ZEliQmtkRUFjUjktVVV2Um9IU1ZGemNtU1hPSzQ30gHyAkFVX3lxTE52NmdERDZ6TEJTc1phcmdURnhBSHBsTzZvWlU3alo1YWxGc3ZyVmVaQU1lSDhKN1ZhY2pheTBfeTdwOFhhUFJSTWJWTVNmVkdKWVBOcW1xYzdTY2V1MlV5R2xRMGFTajRyNTFRTjJnUVBiTDdldUVCRDRkUmpqQkRlWUlhMVhSRXUyMl9kaWRneXo5MjFGUVpKcHN6X1IydlZmQ2tuZ19CR0dHSTN6TXQyRzAtR05RcXYxVE9IMGlIN2NoZDlIMWVqdUVxLVJOUjM2VGxKeEh3R2lRRy01akI4TTJrOUR2a0lfbXpzUnZsWjJ0QkRuWENrWVdaR1FMQ1hJZUxORVlHZFFWMlg1M09TbndET3dPbmJsNG4xWXZ0QzNSeHUwSDhUd185eE9FYWp4dmt4M3VmZ2l0RmwzbzRyZV9zOERMdWpJVnlfMlp4Q3BHZW5qZHdFOXdDTXNYV1IyX2J3Y19UUDhIY0xuOS12cWc?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Google’s New Documentation Shows How AI Search Ranks Web Pages",
+    "src": "Search Engine Journal",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3JJTFVJclR1YVZyeFdEUmhNNm9waTNrZEtMa2NMUHk2eTFlUDZrbkZPNF9RTnlHLWdaZXBid0xNOUxFTUxzSXZwbDFqcXNJM0VQU2NsWkYyS003aVVzUF9PZ3VFbzFkSXl2QW1Nb0MyZFAyWDBiMDVOTlFobUZiNFVyMThLX1lXNkpHUHBuVUdweElVOXFlV01uSEszTlBEREVoR3Z6ZDM?oc=5",
+    "date": "2026-11-30"
+   },
+   {
+    "t": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+    "src": "MarkTechPost",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5",
+    "date": "2026-12-02"
+   },
+   {
+    "t": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research",
+    "src": "SiliconANGLE",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXdwcXAtMHdYQUh3SHhWbTA0RkFGakI0Z3U0VlVWMXN6SWNDcXZYb2l0NnhBS1pkWEVhSlQxQWt0VU1ZcV9qWGNNU2t2cG1hSEt5TThGZ2JoUEFOY2dESkdnQUpWVVpwcDRSMW9KVklKYXVuUW9XVGc3d25VTTdDWXlGdHNJdnBLWFRzMGlVUXRjQVV5Sm5CMEh1VzlEZ3EwLXM2Z0ExRUxoMDZGdU5rTURqMTRDZnpCQzkzbTluYjBqN2VpamM3RQ?oc=5",
+    "date": "2026-12-01"
+   }
+  ]
+ }
+}
