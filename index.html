@@ -14,9 +14,9 @@ window.DAILYLOG_CONFIG={
 /* ==================================================================== */
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
-<script>try{if(localStorage.getItem("dailylog.style")==="yc")document.documentElement.dataset.style="yc"}catch(e){}</script>
+<script>(function(){var r=document.documentElement,m="yc";try{var s=localStorage.getItem("dailylog.style");if(/^(yc|fem|doc|eng|goo)$/.test(s))m=s}catch(e){}r.dataset.style=m;r.dataset.flat=""})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;0,6..96,800;1,6..96,600&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@600&family=IBM+Plex+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Nunito:wght@400;600;700&family=Roboto:wght@400;500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: playful and ambitious — a young achiever's magazine, with stickers.
    IDEA: a magazine cover + feature spread: your day is the cover story.
@@ -44,6 +44,21 @@ button:hover{border-color:var(--mute)}
 .mast{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;font-size:14px;font-weight:700;padding:9px 0}
 .mast div{display:inline-block;padding-left:100%;animation:tick 38s linear infinite}
 .mast b{color:var(--sun);margin:0 16px}
+.mast{position:relative;width:100%;max-width:100vw;contain:paint}
+.mast div{will-change:transform}
+@media(max-width:600px){
+  .mast{font-size:12px;padding:7px 0}
+  .mast b{margin:0 10px}
+  .top{gap:12px}
+  .top .nav{flex-wrap:nowrap;overflow-x:auto;width:calc(100% + 14px);margin-right:-14px;padding:2px 14px 10px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .top .nav::-webkit-scrollbar{display:none}
+  .top .nav>*{flex:none}
+  .top .nav button,.top .nav input[type=date]{min-height:40px;font-size:14px;padding:0 12px}
+  .top .nav .arrow{width:40px;padding:0}
+  .stats .stat{transform:none}
+  .stat .big{font-size:30px}
+  .stat small{font-size:13px}
+}
 .mast .what{font-weight:400;opacity:.75}
 @keyframes tick{to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion:reduce){.mast div{padding-left:16px}}
@@ -96,7 +111,7 @@ button:hover{border-color:var(--mute)}
       <button class="arrow" id="next" aria-label="Next day">›</button>
       <input type="date" id="picker" aria-label="Pick a date">
       <button id="copyBtn">Copy day</button>
-      <button id="styleBtn" aria-label="Switch look">YC mode</button>
+      <select id="lookSel" aria-label="Theme"><option value="yc">YC mode</option><option value="fem">Feminine mode</option><option value="doc">Doctor mode</option><option value="eng">Engineer mode</option><option value="goo">Google mode</option></select>
       <button id="diaryBtn">Open diary</button>
       <button id="friendsBtn">Friends <span id="badge" hidden></span></button>
       <button id="outBtn" title="Sign out">Sign out</button>
@@ -239,12 +254,12 @@ ul.tasks{list-style:none;margin:0;padding:0}
 .turns{display:flex;gap:8px}
 button[disabled]{opacity:.4;cursor:default}
 .page .none{font:600 24px var(--hand);color:var(--mute)}
-[data-style=yc] :is(.card,.page,.toc){border-width:1px;border-color:var(--line);box-shadow:0 8px 24px #0000000f}
-[data-style=yc] .page::before{background:#ff6600}
-[data-style=yc] .tabs button[aria-pressed=true]{background:#ff6600;color:#fff}
-[data-style=yc] .primary{background:#ff6600}
-[data-style=yc] .field input{border-width:1px;border-color:var(--line)}
-[data-style=yc] .page .nt{font:15px/34px Verdana,sans-serif}
+[data-flat] :is(.card,.page,.toc){border-width:1px;border-color:var(--line);box-shadow:0 8px 24px #0000000f}
+[data-flat] .page::before{background:var(--acc)}
+[data-flat] .tabs button[aria-pressed=true]{background:var(--acc);color:#fff}
+[data-flat] .primary{background:var(--acc)}
+[data-flat] .field input{border-width:1px;border-color:var(--line)}
+[data-flat] .page .nt{font:15px/34px var(--body)}
 </style>
 
 <section class="overlay" id="auth" aria-labelledby="authT">
@@ -317,10 +332,10 @@ button[disabled]{opacity:.4;cursor:default}
 .week i{display:block;background:var(--violet);border-radius:4px 4px 2px 2px;min-height:3px}
 .week.them i{background:var(--pink)}
 .wk{font-size:13px;color:var(--mute);margin:0 0 4px;font-weight:700}
-[data-style=yc] :is(.score div,.row input){border-width:1px;border-color:var(--line)}
-[data-style=yc] .people .go{background:#ff6600;color:#fff}
-[data-style=yc] .week i{background:#ff6600}[data-style=yc] .week.them i{background:var(--ink)}
-[data-style=yc] #badge{background:#ff6600}
+[data-flat] :is(.score div,.row input){border-width:1px;border-color:var(--line)}
+[data-flat] .people .go{background:var(--acc);color:#fff}
+[data-flat] .week i{background:var(--acc)}[data-flat] .week.them i{background:var(--ink)}
+[data-flat] #badge{background:var(--acc)}
 </style>
 
 <section class="overlay" id="friends" hidden aria-labelledby="friendsT">
@@ -403,54 +418,104 @@ button:not([disabled]):active{transform:translate(3px,3px);box-shadow:0 0 0 var(
 .hour.now::after{top:4px}
 @media(max-width:860px){#hours{max-height:70vh}}
 #toast button{background:transparent;box-shadow:none;color:var(--sun);border:0;font-weight:600}
-/* ---- YC look ---- */
-html[data-style=yc]{--bg:light-dark(#f6f6ef,#1b1b17);--ink:light-dark(#1a1a1a,#ececdf);--sheet:light-dark(#fff,#24241f);--line:light-dark(#e2e2d6,#3a3a33);--mute:light-dark(#757569,#a3a395);--pink:#ff6600;--violet:#ff6600;--orange:#ff6600;--teal:#ff6600;--sun:#ff6600;--pinkbg:light-dark(#fff1e6,#3a2512);--tl:light-dark(#fff4eb,#2f2418);--tp:light-dark(#fff4eb,#2f2418);--ts:light-dark(#fff4eb,#2f2418);--display:Verdana,Geneva,Tahoma,sans-serif;--hand:Verdana,Geneva,Tahoma,sans-serif;--shadow:none;--lift:0 8px 22px #ff660026;--pdone:#ff6600;--pplan:light-dark(#dcdcd0,#4a4a42)}
-[data-style=yc] body{font-family:Verdana,Geneva,Tahoma,sans-serif;font-size:15px}
-[data-style=yc] .mast{background:#ff6600;color:#000}
-[data-style=yc] .mast b{color:#fff}
-[data-style=yc] h1,[data-style=yc] h2,[data-style=yc] .big,[data-style=yc] .pie h3,[data-style=yc] .hour label,[data-style=yc] .disc b{font-weight:700;letter-spacing:-.02em}
-[data-style=yc] #dateTitle{font-size:clamp(32px,5.2vw,54px)}
-[data-style=yc] #dateTitle em{font-style:normal;color:#ff6600}
-[data-style=yc] .tag{transform:none;font-size:16px;font-weight:400;color:var(--mute)}
-[data-style=yc] .kicker{color:#ff6600}
-[data-style=yc] :is(.stat,.pie,.sheet,button,.add input,#notes,.nav input[type=date],.range select,.tasks .txt input){border-width:1px;border-color:var(--line);box-shadow:none;border-radius:8px}
-[data-style=yc] :is(.disc,.disc b,.key i){border:0}
-[data-style=yc] .key i{border-radius:2px}
-[data-style=yc] .stat{transform:none}
-[data-style=yc] .stat:nth-child(1){background:#ff6600;color:#fff;border-color:#ff6600}
-[data-style=yc] .stat:nth-child(1) small{color:#fff}
-[data-style=yc] .stat:nth-child(2){background:var(--ink);color:var(--bg);border-color:var(--ink)}
-[data-style=yc] .stat:nth-child(2) small{color:var(--bg)}
-[data-style=yc] .stat:nth-child(3){background:var(--sheet);color:var(--ink)}
-[data-style=yc] .stat:nth-child(3) .big{color:#ff6600}
-[data-style=yc] .stat:nth-child(3) small{color:var(--mute)}
-[data-style=yc] .stat small{font-weight:400}
-[data-style=yc] :is(.stat,.pie,.sheet):hover{transform:translateY(-4px);box-shadow:var(--lift);border-color:#ff6600}
-[data-style=yc] :is(.stat,.pie):active{transform:translateY(-1px) scale(.99);box-shadow:none}
-[data-style=yc] .sheet:focus-within{transform:none;box-shadow:var(--lift);border-color:#ff6600}
-[data-style=yc] .pie:hover .disc{transform:scale(1.06)}
-[data-style=yc] button:not([disabled]):hover{transform:translateY(-1px);box-shadow:0 4px 12px #ff66002e;border-color:#ff6600;color:#ff6600}
-[data-style=yc] button:not([disabled]):active{transform:translateY(1px);box-shadow:none}
-[data-style=yc] .strip button:hover{color:inherit;box-shadow:none}
-[data-style=yc] .add button{background:#ff6600;color:#fff;border-color:#ff6600}
-[data-style=yc] .add button:hover{color:#fff!important;background:#e65c00}
-[data-style=yc] .strip .bar.has{background:#ff6600}
-[data-style=yc] .strip button.sel .bar{background:var(--ink)}
-[data-style=yc] .strip button.sel span{color:var(--ink)}
-[data-style=yc] :is(#tTitle,#dTitle,#nTitle){color:var(--ink)}
-[data-style=yc] .sheet h2{font-size:24px}
-[data-style=yc] .sheet h2 em{font-size:14px;font-style:normal;font-weight:400}
-[data-style=yc] .hour label{font-size:18px}
-[data-style=yc] .hour.now{box-shadow:inset 0 0 0 1px #ff6600}
-[data-style=yc] .hour.now::after{content:"now";border:0;transform:none;background:#ff6600}
-[data-style=yc] .tasks li:not(.empty):hover{transform:translateX(3px);background:var(--tl)}
-[data-style=yc] .tasks input[type=checkbox]{border:1.5px solid var(--mute);border-radius:4px}
-[data-style=yc] .tasks input[type=checkbox]:checked{background:#ff6600;border-color:#ff6600}
-[data-style=yc] .done .txt{text-decoration-color:#ff6600;text-decoration-thickness:1px}
-[data-style=yc] #notes{font:15px/1.6 Verdana,Geneva,sans-serif}
-[data-style=yc] :is(.hint,.pie .hand){font:13px Verdana,Geneva,sans-serif;color:var(--mute)}
-[data-style=yc] .add input:focus,[data-style=yc] #notes:focus{box-shadow:0 0 0 3px #ff660033;border-color:#ff6600}
-[data-style=yc] :focus-visible{outline-color:#ff6600}
+/* ===== THEMES: one clean shared layout, five palettes ===== */
+/* YC is the default palette; each mode below overrides colours, fonts and corners */
+html[data-flat]{--bg:light-dark(#f6f6ef,#1b1b17);--ink:light-dark(#1a1a1a,#ececdf);--sheet:light-dark(#fff,#24241f);--line:light-dark(#e2e2d6,#3a3a33);--mute:light-dark(#757569,#a3a395);
+  --acc:#f60;--acc-d:#e65c00;--acc-soft:rgba(255,102,0,.18);--on-acc:#fff;--acc2:var(--acc);
+  --pinkbg:light-dark(#fff1e6,#3a2512);--tl:light-dark(#fff4eb,#2f2418);--tp:light-dark(#fff4eb,#2f2418);--ts:light-dark(#fff4eb,#2f2418);
+  --body:Verdana,Geneva,Tahoma,sans-serif;--display:var(--body);--hand:var(--body);--r:8px;--shadow:none;--lift:0 8px 22px var(--acc-soft);
+  --mastbg:var(--acc);--mastink:#000;--mastb:#fff;--t2bg:var(--ink);--t2ink:var(--bg);--t3bg:var(--sheet);--t3num:var(--acc);
+  --pdone:var(--acc);--pplan:light-dark(#dcdcd0,#4a4a42);--em:var(--acc);--emstyle:normal;
+  --pink:var(--acc);--violet:var(--acc);--orange:var(--acc);--teal:var(--acc);--sun:var(--acc)}
+html[data-style="fem"]{--bg:light-dark(#fff6f8,#22151c);--ink:light-dark(#4a2a3a,#f8e8ef);--sheet:light-dark(#fff,#2d1c25);--line:light-dark(#f6dbe4,#4a3040);--mute:light-dark(#9a7386,#c9a6b7);
+  --acc:#e2588a;--acc-d:#c9466f;--acc-soft:#e2588a33;--acc2:#b07cc6;
+  --pinkbg:light-dark(#fff0f5,#3a2030);--tl:light-dark(#fdf0f6,#33202b);--tp:light-dark(#fbeefb,#30213a);--ts:light-dark(#fdf0f6,#33202b);
+  --body:"Nunito",system-ui,sans-serif;--display:"Cormorant Garamond",Georgia,serif;--hand:"Dancing Script",cursive;--r:22px;
+  --mastbg:light-dark(#f7c9d9,#4a2236);--mastink:var(--ink);--mastb:#e2588a;--t2bg:#b07cc6;--t2ink:#fff;--t3bg:light-dark(#fdeef3,#3a2030);--t3num:#e2588a;
+  --pplan:light-dark(#f6d3e0,#4a3040);--em:#e2588a;--emstyle:italic}
+html[data-style="doc"]{--bg:light-dark(#f2f7f9,#0f1d24);--ink:light-dark(#0f2a3a,#e3f0f5);--sheet:light-dark(#fff,#16272f);--line:light-dark(#d7e6ec,#26404b);--mute:light-dark(#5b7584,#97b2bf);
+  --acc:#0d8484;--acc-d:#0a6f6f;--acc-soft:#0d848433;--acc2:#2f6fde;
+  --pinkbg:light-dark(#e6f5f5,#173336);--tl:light-dark(#eef6f9,#1a2f38);--tp:light-dark(#e6f5f5,#173336);--ts:light-dark(#eef6f9,#1a2f38);
+  --body:"IBM Plex Sans",system-ui,sans-serif;--display:var(--body);--hand:var(--body);--r:12px;
+  --mastbg:#0d8484;--mastink:#fff;--mastb:#bfeaea;--t2bg:#2f6fde;--t2ink:#fff;--t3bg:var(--sheet);--t3num:#d64545;
+  --pplan:light-dark(#d4e4ea,#26404b);--em:#0d8484}
+html[data-style="eng"]{color-scheme:dark;--bg:#0d1117;--ink:#e6edf3;--sheet:#161b22;--line:#30363d;--mute:#8b949e;
+  --acc:#2ea043;--acc-d:#238636;--acc-soft:#2ea04340;--acc2:#58a6ff;
+  --pinkbg:#12261a;--tl:#1c2129;--tp:#12261a;--ts:#1c2129;
+  --body:"Inter","DM Sans",system-ui,sans-serif;--display:"JetBrains Mono",ui-monospace,monospace;--hand:"JetBrains Mono",ui-monospace,monospace;--r:6px;
+  --mastbg:#161b22;--mastink:#3fb950;--mastb:#58a6ff;--t2bg:#1f6feb;--t2ink:#fff;--t3bg:#161b22;--t3num:#d29922;
+  --pplan:#30363d;--em:#58a6ff}
+html[data-style="goo"]{--bg:light-dark(#fff,#202124);--ink:light-dark(#202124,#e8eaed);--sheet:light-dark(#fff,#2b2c30);--line:light-dark(#e3e6ea,#3c4043);--mute:light-dark(#5f6368,#9aa0a6);
+  --acc:#1a73e8;--acc-d:#1765cc;--acc-soft:#1a73e833;--acc2:#34a853;
+  --pinkbg:light-dark(#e8f0fe,#1e2a3d);--tl:light-dark(#f1f3f4,#303134);--tp:light-dark(#e8f0fe,#1e2a3d);--ts:light-dark(#f1f3f4,#303134);
+  --body:"Roboto",Arial,sans-serif;--display:var(--body);--hand:var(--body);--r:20px;
+  --mastbg:light-dark(#f1f3f4,#303134);--mastink:var(--ink);--mastb:#4285f4;--t2bg:#ea4335;--t2ink:#fff;--t3bg:#fbbc05;--t3num:#202124;
+  --pplan:light-dark(#e8eaed,#3c4043);--em:#1a73e8}
+[data-flat] body{font-family:var(--body);font-size:15px}
+[data-flat] .mast{background:var(--mastbg);color:var(--mastink)}
+[data-flat] .mast b{color:var(--mastb)}
+[data-style="goo"] .mast b:nth-of-type(4n+2){color:#ea4335}[data-style="goo"] .mast b:nth-of-type(4n+3){color:#fbbc05}[data-style="goo"] .mast b:nth-of-type(4n){color:#34a853}
+[data-flat] h1,[data-flat] h2,[data-flat] .big,[data-flat] .pie h3,[data-flat] .hour label,[data-flat] .disc b{font-weight:700;letter-spacing:-.02em}
+[data-style="fem"] :is(h1,h2,.big,.pie h3,.disc b){font-weight:700;letter-spacing:0}
+[data-flat] #dateTitle{font-size:clamp(32px,5.2vw,54px)}
+[data-style="fem"] #dateTitle{font-size:clamp(38px,6vw,62px)}
+[data-flat] #dateTitle em{font-style:var(--emstyle);color:var(--em)}
+[data-flat] .tag{transform:none;font-size:16px;font-weight:400;color:var(--mute)}
+[data-style="fem"] .tag{font:600 26px var(--hand);color:var(--acc2)}
+[data-style="eng"] .tag{font:500 14px var(--display);color:var(--acc)}
+[data-flat] .kicker{color:var(--acc)}
+[data-style="eng"] .kicker{font-family:var(--display);font-size:13px}
+[data-flat] :is(.stat,.pie,.sheet,button,select,.add input,#notes,.nav input[type=date],.range select,.tasks .txt input){border-width:1px;border-color:var(--line);box-shadow:none;border-radius:var(--r)}
+[data-flat] :is(.disc,.disc b,.key i){border:0}
+[data-flat] .key i{border-radius:2px}
+[data-flat] .stat{transform:none}
+[data-flat] .stat:nth-child(1){background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+[data-flat] .stat:nth-child(1) small{color:var(--on-acc)}
+[data-flat] .stat:nth-child(2){background:var(--t2bg);color:var(--t2ink);border-color:var(--t2bg)}
+[data-flat] .stat:nth-child(2) small{color:var(--t2ink)}
+[data-flat] .stat:nth-child(3){background:var(--t3bg);color:var(--ink)}
+[data-flat] .stat:nth-child(3) .big{color:var(--t3num)}
+[data-flat] .stat:nth-child(3) small{color:var(--mute)}
+[data-style="goo"] .stat:nth-child(3){border-color:#fbbc05}[data-style="goo"] .stat:nth-child(3) small{color:#3c4043}
+[data-flat] .stat small{font-weight:400}
+[data-flat] :is(.stat,.pie,.sheet):hover{transform:translateY(-4px);box-shadow:var(--lift);border-color:var(--acc)}
+[data-flat] :is(.stat,.pie):active{transform:translateY(-1px) scale(.99);box-shadow:none}
+[data-flat] .sheet:focus-within{transform:none;box-shadow:var(--lift);border-color:var(--acc)}
+[data-flat] .pie:hover .disc{transform:scale(1.06)}
+[data-flat] button:not([disabled]):hover,[data-flat] select:hover{transform:translateY(-1px);box-shadow:0 4px 12px var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+[data-flat] button:not([disabled]):active{transform:translateY(1px);box-shadow:none}
+[data-flat] .strip button:hover{color:inherit;box-shadow:none}
+[data-flat] .add button{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+[data-flat] .add button:hover{color:var(--on-acc)!important;background:var(--acc-d)}
+[data-flat] .strip .bar.has{background:var(--acc)}
+[data-flat] .strip button.sel .bar{background:var(--acc2)}
+[data-style="yc"] .strip button.sel .bar{background:var(--ink)}
+[data-flat] .strip button.sel span{color:var(--ink)}
+[data-flat] :is(#tTitle,#dTitle,#nTitle){color:var(--ink)}
+[data-style="fem"] #dTitle,[data-style="doc"] #dTitle,[data-style="goo"] #dTitle,[data-style="eng"] #dTitle{color:var(--acc2)}
+[data-flat] .sheet h2{font-size:24px}
+[data-style="fem"] .sheet h2{font-size:30px}
+[data-style="eng"] .sheet h2{font-size:20px}
+[data-flat] .sheet h2 em{font-size:14px;font-style:normal;font-weight:400;font-family:var(--body)}
+[data-flat] .hour label{font-size:18px}
+[data-flat] .hour.now{box-shadow:inset 0 0 0 1px var(--acc)}
+[data-flat] .hour.now::after{content:"now";border:0;transform:none;background:var(--acc);color:var(--on-acc)}
+[data-flat] .tasks li:not(.empty):hover{transform:translateX(3px);background:var(--tl)}
+[data-flat] .tasks input[type=checkbox]{border:1.5px solid var(--mute);border-radius:4px}
+[data-style="fem"] .tasks input[type=checkbox],[data-style="goo"] .tasks input[type=checkbox]{border-radius:50%}
+[data-flat] .tasks input[type=checkbox]:checked{background:var(--acc);border-color:var(--acc)}
+[data-flat] .done .txt{text-decoration-color:var(--acc);text-decoration-thickness:1px}
+[data-flat] #notes{font:15px/1.6 var(--body)}
+[data-style="fem"] #notes{font:600 21px/1.4 var(--hand)}
+[data-style="eng"] #notes{font:500 14px/1.6 var(--display)}
+[data-flat] :is(.hint,.pie .hand){font:13px var(--body);color:var(--mute)}
+[data-style="fem"] .pie .hand{font:600 20px var(--hand);color:var(--acc2)}
+[data-flat] .add input:focus,[data-flat] #notes:focus{box-shadow:0 0 0 3px var(--acc-soft);border-color:var(--acc)}
+[data-flat] :focus-visible{outline-color:var(--acc)}
+#lookSel{min-height:44px;border:2px solid var(--ink);background:var(--sheet);border-radius:12px;padding:0 10px;font-weight:700;cursor:pointer;font-size:15px}
+@media(max-width:600px){.top .nav #lookSel{min-height:40px;font-size:14px}}
+[data-style="eng"] .stat .big,[data-style="eng"] .hour label,[data-style="eng"] .disc b{font-family:var(--display);letter-spacing:-.03em}
+[data-style="eng"] .hour textarea{font-family:var(--display);font-size:14px}
 </style>
 <div id="toast" role="status" hidden><span id="toastMsg"></span><button id="toastBtn">Undo</button></div>
 
@@ -484,14 +549,18 @@ const day=k=>days[k]||(days[k]={todos:[],hours:{},notes:''});
 const hasData=d=>d&&(d.todos.length||Object.keys(d.hours).length||d.notes.trim());
 
 /* ---- local cache (per account, for fast start and offline) ---- */
-function loadLocal(){days={};try{const s=JSON.parse(localStorage.getItem(LSK())||'null');if(s){for(const[k,v]of Object.entries(s.days||{}))if(isDay(k))days[k]=clean(v);if(s.settings)settings=fixRange(s.settings)}}catch(e){}}
-function saveLocal(){if(!me)return;try{localStorage.setItem(LSK(),JSON.stringify({days,settings}))}catch(e){}}
+const dirty=new Set();
+function loadLocal(){days={};dirty.clear();try{const s=JSON.parse(localStorage.getItem(LSK())||'null');
+  /* caches from older versions may hold a friend's days: ignore them */
+  if(s&&s.v===2&&s.uid===me.id){for(const[k,v]of Object.entries(s.days||{}))if(isDay(k))days[k]=clean(v);if(s.settings)settings=fixRange(s.settings);for(const k of s.dirty||[])if(isDay(k)||k==='settings')dirty.add(k)}
+  else localStorage.removeItem(LSK())}catch(e){}}
+function saveLocal(){if(!me)return;try{localStorage.setItem(LSK(),JSON.stringify({v:2,uid:me.id,days,settings,dirty:[...dirty]}))}catch(e){}}
 function fixRange(s){let a=Math.max(0,Math.min(23,+s.start|0)),b=Math.max(0,Math.min(23,+s.end|0));if(b<a)[a,b]=[b,a];return{start:a,end:b}}
 
 /* ---- saving to Supabase ---- */
 const status=t=>{$('#status').textContent=t};
 const queue=new Set();let busy=false;const timers={};
-function persist(k){saveLocal();if(!me)return;queue.add(k);flush()}
+function persist(k){if(!me)return;dirty.add(k);saveLocal();queue.add(k);flush()}
 function later(k,ms=600){clearTimeout(timers[k]);status('Typing…');timers[k]=setTimeout(()=>{delete timers[k];persist(k)},ms)}
 const body=k=>JSON.parse(JSON.stringify(k==='settings'?settings:day(k)));
 async function write(k){
@@ -507,15 +576,15 @@ async function flush(){
   const k=queue.values().next().value;
   if(k===undefined){status('All changes saved to your account');return}
   queue.delete(k);busy=true;status('Saving…');
-  try{await write(k)}
+  try{await write(k);dirty.delete(k);saveLocal()}
   catch(e){
-    try{await new Promise(r=>setTimeout(r,900));await write(k)}
+    try{await new Promise(r=>setTimeout(r,900));await write(k);dirty.delete(k);saveLocal()}
     catch(e2){queue.add(k);busy=false;status('Offline — changes are kept on this device and will sync when you’re back');clearTimeout(retryT);retryT=setTimeout(flush,20000);return}
   }
   busy=false;flush();
 }
 addEventListener('online',()=>flush());
-const pending=k=>queue.has(k)||!!timers[k];
+const pending=k=>queue.has(k)||!!timers[k]||dirty.has(k);
 
 /* ---- loading from Supabase ---- */
 let loading=false;
@@ -531,8 +600,9 @@ async function pull(){
     }
     const st=await sb.from('settings').select('data').eq('user_id',me.id).maybeSingle();
     for(const k of Object.keys(days))if(pending(k))fresh[k]=days[k];
-    /* days only on this device (written offline) get uploaded */
-    for(const k of Object.keys(days))if(!fresh[k]&&hasData(days[k])){fresh[k]=days[k];queue.add(k)}
+    /* only days YOU changed here while offline get uploaded */
+    for(const k of dirty)if(k!=='settings'&&days[k]){fresh[k]=days[k];queue.add(k)}
+    if(dirty.has('settings'))queue.add('settings');
     if(st.data&&st.data.data&&!pending('settings'))settings=fixRange(st.data.data);
     days=fresh;saveLocal();
     const a=document.activeElement;
@@ -551,7 +621,7 @@ function renderHead(){
   const em=document.createElement('em');em.textContent=d.toLocaleDateString(undefined,{day:'numeric',month:'long'});h1.appendChild(em);
   const diff=Math.round((parse(cur)-parse(t))/864e5);
   const doy=Math.round((d-new Date(d.getFullYear(),0,1))/864e5)+1;
-  $('#kicker').textContent=(document.documentElement.dataset.style==='yc'?'Daily standup · Day '+doy+' · ':'The Daily List · Issue No. '+doy+' · ')+(diff===0?'Today':diff===-1?'Yesterday':diff===1?'Tomorrow':d.getFullYear());
+  $('#kicker').textContent=look().kick(doy)+' · '+(diff===0?'Today':diff===-1?'Yesterday':diff===1?'Tomorrow':d.getFullYear());
   $('#todayBtn').disabled=cur===t;
   $('#picker').value=cur;
 }
@@ -572,9 +642,9 @@ function renderStats(){
   pie('pDay',count([cur]));
   const wk=[];for(let i=6;i>=0;i--)wk.push(shift(cur,-i));
   pie('pWeek',count(wk));
-  const yc=document.documentElement.dataset.style==='yc';
-  $('#pDayT').textContent=yc?(cur===todayKey()?'Today’s progress':'Day progress'):(cur===todayKey()?'Today’s score':'The day’s score');
-  const [a,b]=count([cur]),q=yc?(a+b===0?'No tasks yet. What will you ship?':b===0?'All shipped. Great day.':a===0?'Pick the smallest task and ship it.':a>=b?'Past halfway. Keep shipping.':'Momentum is everything.'):(a+b===0?'Fresh page. Big plans?':b===0?'Every task done. Cover-worthy!':a===0?'Warm-up time. First win incoming.':a>=b?'More than halfway. Keep going!':'Building momentum.');
+  const L=look();
+  $('#pDayT').textContent=L.sc[cur===todayKey()?0:1];
+  const [a,b]=count([cur]),q=L.q(a,b);
   $('#pDayQ').textContent=q;
 }
 function pie(id,[done,plan]){
@@ -666,7 +736,7 @@ function onList(e){
   const d=day(cur),x=d.todos.find(t=>t.id===li.dataset.id);if(!x)return;
   if(e.target.matches('input[type=checkbox]')){
     x.done=e.target.checked;x.at=x.done?clock(new Date()):'';
-    if(x.done){const r=e.target.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2);if(!d.todos.some(t=>!t.done&&!t.moved))toast(document.documentElement.dataset.style==='yc'?'Everything shipped today. Nice work!':'Every task done. That’s cover-worthy!')}
+    if(x.done){const r=e.target.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2);if(!d.todos.some(t=>!t.done&&!t.moved))toast(look().all)}
     renderTasks();renderStats();persist(cur);
   }else if(e.target.closest('.del')){
     const i=d.todos.indexOf(x),k=cur;d.todos.splice(i,1);renderTasks();renderStats();persist(k);
@@ -697,7 +767,7 @@ $('#copyBtn').addEventListener('click',async()=>{
 
 function confetti(x,y){
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  const cs=document.documentElement.dataset.style==='yc'?['#ff6600','#ff8533','#ffb380','#1a1a1a','#828282']:['#ffc800','#2f54eb','#ff5a4e','#14b37a','#111'];
+  const cs=look().conf;
   for(let i=0;i<22;i++){
     const p=document.createElement('i');p.className='confetti';p.style.left=x+'px';p.style.top=y+'px';p.style.background=cs[i%cs.length];
     document.body.appendChild(p);
@@ -717,19 +787,29 @@ const PEOPLE=[
 ];
 const ticker=star=>{const one=PEOPLE.map(([n,w])=>`<span class="who">${esc(n)}</span> <span class="what">${esc(w)}</span>`).join(`<b>${star}</b>`);return `WHO INSPIRES ME<b>${star}</b>${one}<b>${star}</b>WHO INSPIRES ME<b>${star}</b>${one}`};
 const LOOK={
-  cover:{mast:ticker('★'),tag:'Hours well spent. Goals in progress.',l1:'tasks crushed',l2:'hours on the record',l3:'still on the list',h:'The Hour-by-Hour <em>your feature story</em>',t:'On the List',d:'Made the Cut',n:'From the Desk',w:'The week’s run',btn:'YC mode'},
-  yc:{mast:ticker('▲'),tag:'What did you ship today?',l1:'tasks shipped',l2:'hours logged',l3:'left in backlog',h:'Hourly log <em>where the time went</em>',t:'Todo',d:'Shipped',n:'Notes',w:'Weekly progress',btn:'Cover mode'}
+  yc:{name:'YC',mast:ticker('▲'),kick:n=>'Daily standup · Day '+n,tag:'What did you ship today?',l1:'tasks shipped',l2:'hours logged',l3:'left in backlog',h:'Hourly log <em>where the time went</em>',t:'Todo',d:'Shipped',n:'Notes',w:'Weekly progress',sc:['Today’s progress','Day progress'],
+    q:(a,b)=>a+b===0?'No tasks yet. What will you ship?':b===0?'All shipped. Great day.':a===0?'Pick the smallest task and ship it.':a>=b?'Past halfway. Keep shipping.':'Momentum is everything.',all:'Everything shipped today. Nice work!',conf:['var(--acc)','#ff8533','#ffb380','#1a1a1a','#828282']},
+  fem:{name:'Feminine',mast:ticker('♡'),kick:n=>'Dear diary · Day '+n,tag:'Soft heart, big dreams, done list.',l1:'little wins',l2:'hours of magic',l3:'still blooming',h:'My hours <em>a gentle timeline</em>',t:'To do, lovely',d:'Done & dusted',n:'Journal',w:'This week’s glow',sc:['Today’s glow','The day’s glow'],
+    q:(a,b)=>a+b===0?'A fresh page, just for you.':b===0?'Everything done. You’re glowing!':a===0?'One small step, then tea.':a>=b?'Over halfway. So proud of you!':'Blooming, one task at a time.',all:'Every task done. You’re glowing today!',conf:['#e75a8c','#f7a8c4','#b07cc6','#ffd6e2','#f4c27a']},
+  doc:{name:'Doctor',mast:ticker('✚'),kick:n=>'Shift report · Day '+n,tag:'Vital signs of a productive day.',l1:'tasks treated',l2:'hours charted',l3:'cases pending',h:'Shift log <em>hour by hour</em>',t:'On rounds',d:'Discharged',n:'Clinical notes',w:'Weekly vitals',sc:['Today’s vitals','The day’s vitals'],
+    q:(a,b)=>a+b===0?'No cases yet. Quiet shift?':b===0?'All cases closed. Stable and thriving.':a===0?'Triage: start with the quickest win.':a>=b?'Past halfway. Vitals looking strong.':'Steady progress. Keep monitoring.',all:'All cases discharged. Excellent shift!',conf:['#0e8a8a','#2f6fde','#7cc8c8','#d64545','#9fb7c4']},
+  eng:{name:'Engineer',mast:ticker('//'),kick:n=>'sprint_day('+n+') · build passing',tag:'$ git commit -m "shipped today"',l1:'tasks merged',l2:'hours logged',l3:'open issues',h:'Commit log <em>hour by hour</em>',t:'Backlog',d:'Merged',n:'dev_notes.md',w:'Weekly throughput',sc:['Today’s build','Build status'],
+    q:(a,b)=>a+b===0?'Empty backlog. Time to plan.':b===0?'All green. Zero open issues.':a===0?'Ship the smallest PR first.':a>=b?'Over 50%. Tests passing.':'Compiling progress…',all:'All tasks merged. Build is green!',conf:['#3fb950','#58a6ff','#d29922','#f778ba','#e6edf3']},
+  goo:{name:'Google',mast:ticker('●'),kick:n=>'Your day · Day '+n,tag:'I’m feeling productive.',l1:'tasks done',l2:'hours logged',l3:'still to do',h:'Hourly log <em>your timeline</em>',t:'Tasks',d:'Completed',n:'Notes',w:'This week',sc:['Today’s progress','Day progress'],
+    q:(a,b)=>a+b===0?'Search your mind: what’s first?':b===0?'All done. Great search result!':a===0?'Start with one quick task.':a>=b?'More than halfway there!':'Loading progress…',all:'All tasks completed. Nicely done!',conf:['#4285F4','#EA4335','#FBBC05','#34A853','#4285F4']}
 };
+const look=()=>LOOK[document.documentElement.dataset.style]||LOOK.yc;
 function applyLook(){
-  const k=document.documentElement.dataset.style==='yc'?'yc':'cover',L=LOOK[k];
+  const L=look();
   $('#mastText').innerHTML=L.mast;$('#mastText').style.animationDuration=Math.round($('#mastText').textContent.length*0.16)+'s';$('#hTitle').innerHTML=L.h;
   $('#tagLine').textContent=L.tag;$('#l1').textContent=L.l1;$('#l2').textContent=L.l2;$('#l3').textContent=L.l3;
-  $('#tTitle').textContent=L.t;$('#dTitle').textContent=L.d;$('#nTitle').textContent=L.n;$('#pWeekT').textContent=L.w;$('#styleBtn').textContent=L.btn;
+  $('#tTitle').textContent=L.t;$('#dTitle').textContent=L.d;$('#nTitle').textContent=L.n;$('#pWeekT').textContent=L.w;
+  $('#lookSel').value=document.documentElement.dataset.style;
 }
-$('#styleBtn').addEventListener('click',()=>{
-  const r=document.documentElement;if(r.dataset.style==='yc')delete r.dataset.style;else r.dataset.style='yc';
-  try{localStorage.setItem('dailylog.style',r.dataset.style||'cover')}catch(e){}
-  applyLook();renderHead();renderStats();
+$('#lookSel').addEventListener('change',e=>{
+  const r=document.documentElement,v=LOOK[e.target.value]?e.target.value:'yc';r.dataset.style=v;
+  try{localStorage.setItem('dailylog.style',v)}catch(x){}
+  applyLook();renderHead();renderStats();if(!$('#diary').hidden)renderDiary();
 });
 applyLook();
 /* keep the "now" line on the right hour */
