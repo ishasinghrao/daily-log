@@ -190,6 +190,7 @@ ul.tasks{list-style:none;margin:0;padding:0}
 #addRule{flex:1 1 auto;min-height:44px;border:2px solid var(--ink);border-radius:10px;background:var(--sheet);padding:0 8px;font-size:15px;font-weight:600;cursor:pointer}
 .rep{display:inline-block;margin-left:6px;padding:0 7px;border-radius:99px;background:var(--tl);color:var(--acc,var(--violet));font-size:12px;font-weight:700;white-space:nowrap;text-decoration:none!important;vertical-align:1px}
 .done .rep{opacity:.7}
+.rep.from{background:var(--tp);color:var(--mute)}
 .ask{flex-wrap:wrap;background:var(--tp)}
 .ask .txt{flex:1 1 100%;padding:6px 8px 0}
 .askb{display:flex;flex-wrap:wrap;gap:6px;padding:0 8px 8px}
@@ -199,7 +200,6 @@ ul.tasks{list-style:none;margin:0;padding:0}
 #recList li{align-items:center}
 #recList button{min-height:36px;font-size:13px;padding:0 10px}
 [data-flat] #addRule{border-width:1px;border-color:var(--line);border-radius:var(--r)}
-#carry{width:100%;margin-bottom:6px;border-style:dashed;background:var(--tl);text-align:left;font-size:15px}
 #notes{width:100%;min-height:120px;border:2px solid var(--ink);font:600 22px/1.35 var(--hand);border-radius:10px;background:transparent;padding:10px 12px;font-size:16px;resize:vertical;margin-top:10px}
 .hint{font:700 18px var(--hand);color:var(--mute);margin:8px 0 0}
 .confetti{position:fixed;width:9px;height:14px;border-radius:2px;pointer-events:none;z-index:50}
@@ -209,7 +209,6 @@ ul.tasks{list-style:none;margin:0;padding:0}
       <h2 id="tTitle">On the List</h2>
       <form class="add" id="addForm"><input id="addInput" placeholder="Add a task…" aria-label="New task" autocomplete="off"><select id="addRule" aria-label="How often"><option value="once">Just today</option><option value="daily">Every day</option><option value="weekdays">Weekdays (Mon–Fri)</option><option value="weekly">Every week</option></select><button>Add</button></form>
       <details id="recBox" hidden><summary>↻ Repeating tasks (<span id="recN">0</span>)</summary><ul class="tasks" id="recList"></ul></details>
-      <button id="carry" hidden></button>
       <ul class="tasks scrolly" id="todo"></ul>
       <p class="hint">Double-click a task to edit it.</p>
     </section>
@@ -561,7 +560,7 @@ try{for(const k of Object.keys(localStorage))if(/^dailylog\.cache\./.test(k))loc
 
 const clean=v=>{
   const o=v&&typeof v==='object'?v:{};
-  const todos=Array.isArray(o.todos)?o.todos.filter(t=>t&&typeof t.t==='string').map(t=>({id:String(t.id||uid()),t:t.t,done:!!t.done,at:typeof t.at==='string'?t.at:'',moved:!!t.moved,...(typeof t.rid==='string'?{rid:t.rid}:{})})):[];
+  const todos=Array.isArray(o.todos)?o.todos.filter(t=>t&&typeof t.t==='string').map(t=>({id:String(t.id||uid()),t:t.t,done:!!t.done,at:typeof t.at==='string'?t.at:'',moved:!!t.moved,...(typeof t.rid==='string'?{rid:t.rid}:{}),...(isDay(t.from)?{from:t.from}:{})})):[];
   const hours={};if(o.hours&&typeof o.hours==='object')for(const[h,x]of Object.entries(o.hours))if(typeof x==='string'&&x.trim())hours[h]=x;
   const skip=Array.isArray(o.skip)?o.skip.filter(x=>typeof x==='string'):[];
   return {todos,hours,notes:typeof o.notes==='string'?o.notes:'',...(skip.length?{skip}:{})};
@@ -632,6 +631,7 @@ async function pull(){
     const a=document.activeElement;
     if(a&&a.closest&&a.closest('#hours textarea,#notes,.txt input,#addInput')){renderStats();renderHead()}else render();
     if(!$('#diary').hidden)renderDiary();
+    runCarry();
     if(queue.size)flush();else if(!busy)status('All changes saved to your account');
   }catch(e){status('Couldn’t reach your account — showing the copy saved on this device')}
   loading=false;
@@ -706,7 +706,7 @@ function ensureRecurring(k){
 }
 function item(x){
   if(x.confirm)return `<li class="ask" data-id="${esc(x.id)}"><span class="txt">Remove “${esc(x.t)}”?</span><span class="askb"><button data-r="one">Just this day</button><button data-r="all">Stop repeating</button><button data-r="no">Cancel</button></span></li>`;
-  const r=x.rid&&tplOf(x.rid),rep=r?` <span class="rep" title="Repeats ${esc(ruleText(r))}">↻ ${esc(ruleText(r))}</span>`:'';
+  const r=x.rid&&tplOf(x.rid),rep=r?` <span class="rep" title="Repeats ${esc(ruleText(r))}">↻ ${esc(ruleText(r))}</span>`:(x.from&&!x.done?` <span class="rep from" title="First added on ${esc(parse(x.from).toDateString())}">carried from ${esc(shortDate(x.from))}</span>`:'');
   return `<li class="${x.done?'done':''} ${x.moved?'moved':''}" data-id="${esc(x.id)}"><label class="chk"><input type="checkbox" ${x.done?'checked':''} ${x.moved?'disabled':''} aria-label="Mark done"></label><span class="txt">${esc(x.t)}${x.moved?' → moved on':''}${rep}</span>${x.done&&x.at?`<span class="at">${esc(x.at)}</span>`:''}<button class="del" aria-label="Delete task">×</button></li>`;
 }
 let asking=null;
@@ -728,14 +728,29 @@ function renderTasks(){
   const show=x=>item(asking&&asking.id===x.id?{...x,confirm:1}:x);
   $('#todo').innerHTML=todo.length?todo.map(show).join(''):'<li class="empty">Big plans start here. Add your first task above.</li>';
   $('#done').innerHTML=done.length?done.map(show).join(''):'<li class="empty">Tick a task and it makes the cut, stamped with the time you finished.</li>';
-  const p=prevOpen(),b=$('#carry');
-  if(p){b.hidden=false;b.textContent=`↓ Bring over ${p.items.length} unfinished from ${parse(p.k).toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'})}`}else b.hidden=true;
 }
-function prevOpen(){
-  const ks=Object.keys(days).filter(k=>k<cur&&hasData(days[k])).sort();
-  const k=ks[ks.length-1];if(!k)return null;
-  const items=days[k].todos.filter(x=>!x.done&&!x.moved&&!x.rid);
-  return items.length?{k,items}:null;
+/* unfinished one-off tasks from earlier days move to today on their own */
+const shortDate=k=>parse(k).toLocaleDateString(undefined,{day:'numeric',month:'short'});
+function autoCarry(){
+  if(!me)return 0;
+  const t=todayKey(),dest=day(t);let n=0;const touched=new Set();
+  for(const k of Object.keys(days).filter(k=>k<t).sort()){
+    for(const x of days[k].todos){
+      if(x.done||x.moved||x.rid)continue;
+      const from=x.from||k;
+      if(!dest.todos.some(y=>!y.rid&&y.t===x.t&&(y.from||t)===from))dest.todos.push({id:uid(),t:x.t,done:false,at:'',moved:false,from});
+      x.moved=true;touched.add(k);n++;
+    }
+  }
+  if(n){for(const k of touched)persist(k);persist(t)}
+  return n;
+}
+let carriedOn=null;
+function runCarry(){
+  const t=todayKey();if(!me)return;
+  const n=autoCarry();
+  if(n){if(cur===t){renderTasks();renderStats()}else renderStats();if(carriedOn!==t)toast(`Moved ${n} unfinished task${n>1?'s':''} from earlier days to today`)}
+  carriedOn=t;
 }
 function renderNotes(){$('#notes').value=day(cur).notes}
 function renderRange(){
@@ -789,12 +804,6 @@ $('#recList').addEventListener('click',e=>{
   const b=e.target.closest('[data-stop]');if(!b)return;const li=b.closest('li');
   if(b.dataset.arm!=='1'){b.dataset.arm='1';b.textContent='Tap again to stop';setTimeout(()=>{if(b.isConnected){b.dataset.arm='';b.textContent='Stop'}},3000);return}
   stopRepeating(li.dataset.rid,todayKey()<cur?todayKey():cur);renderTasks();renderStats();toast('Stopped repeating');
-});
-$('#carry').addEventListener('click',()=>{
-  const p=prevOpen();if(!p)return;
-  const d=day(cur);
-  for(const x of p.items){d.todos.push({id:uid(),t:x.t,done:false,at:'',moved:false});x.moved=true}
-  renderTasks();renderStats();persist(cur);persist(p.k);toast(`Moved ${p.items.length} task${p.items.length>1?'s':''} to this day`);
 });
 function onList(e){
   const li=e.target.closest('li[data-id]');if(!li)return;
@@ -928,6 +937,7 @@ setInterval(()=>{
   const now=new Date(),isToday=cur===todayKey();
   document.querySelectorAll('#hours .hour').forEach(r=>r.classList.toggle('now',isToday&&+r.dataset.h===now.getHours()));
   $('#todayBtn').disabled=cur===todayKey();
+  if(me&&carriedOn&&carriedOn!==todayKey()){const was=carriedOn;runCarry();if(cur===was)go(todayKey())}
 },30000);
 
 render();
@@ -942,6 +952,8 @@ function pageBody(d,k){
   let h=`<p class="pk">${esc(dd.getFullYear())}</p><h3 class="pd">${esc(dd.toLocaleDateString(undefined,{weekday:'long'}))} <em>${esc(dd.toLocaleDateString(undefined,{day:'numeric',month:'long'}))}</em></h3>`;
   if(dn.length)h+=`<h4>Done</h4><ul>${dn.map(x=>`<li>${esc(x.t)}${x.at?` <small>· ${esc(x.at)}</small>`:''}</li>`).join('')}</ul>`;
   if(hs.length)h+=`<h4>Hour by hour</h4>${hs.map(x=>{const[n,s]=h12(x);return `<div class="hl"><b>${n} ${s}</b><span>${esc(d.hours[x])}</span></div>`}).join('')}`;
+  const mv=d.todos.filter(x=>x.moved&&!x.done);
+  if(mv.length)h+=`<h4>Moved to a later day</h4><ul>${mv.map(x=>`<li>${esc(x.t)}</li>`).join('')}</ul>`;
   if(td.length)h+=`<h4>Still on the list</h4><ul>${td.map(x=>`<li>${esc(x.t)}</li>`).join('')}</ul>`;
   if(d.notes.trim())h+=`<h4>Notes</h4><p class="nt">${esc(d.notes)}</p>`;
   if(!hasData(d))h+=`<p class="none" style="margin-top:28px">Nothing written on this day yet.</p>`;
