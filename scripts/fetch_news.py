@@ -16,6 +16,10 @@ QUERIES = {
     "goo": 'Google OR DeepMind OR "Sundar Pichai" OR "Demis Hassabis"',
 }
 PER_MODE = 8
+# keep the banner uplifting: skip very short and grim headlines
+GRIM = re.compile(r"\b(die[sd]?|death|dead|deaths|kill(ed|s|ing)?|murder|suicide|sacked|fired|arrest(ed)?|"
+                  r"jail(ed)?|lawsuit|sued|scandal|fraud|scam|crash(es|ed)?|rape|assault|abuse|layoffs?|"
+                  r"probe|accused|charged|banned)\b", re.I)
 
 def fetch(query):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
@@ -31,7 +35,7 @@ def fetch(query):
         if src and title.endswith(" - " + src):
             title = title[: -len(" - " + src)]
         key = re.sub(r"\W+", "", title.lower())[:60]
-        if not title or not link.startswith("https://") or key in seen:
+        if not title or len(title) < 25 or GRIM.search(title) or not link.startswith("https://") or key in seen:
             continue
         seen.add(key)
         try:
