@@ -62,6 +62,11 @@ Click **Friends** to send a request by email. Once the other person **accepts**,
 
 > **Updating from an earlier version?** Run `setup.sql` again in the Supabase SQL Editor. It's safe to re-run and adds the friends tables.
 
+## Live news in the banner
+
+The scrolling banner shows people who inspire you **and** the latest headlines for the current mode's field (startups, women leaders, medicine, engineering, Google).
+A free GitHub Action (`.github/workflows/news.yml`) fetches them once a day from Google News and saves `news.json`. To refresh straight away, open the **Actions** tab → **Refresh news banner** → **Run workflow**. To change the topics, edit `QUERIES` in `scripts/fetch_news.py`.
+
 ## Good to know
 
 - **Email confirmation:** by default Supabase asks new users to confirm their email. Supabase's built-in email sender only sends a few emails per hour, which is fine for a handful of friends. To let people start straight away, turn off **Confirm email** under **Authentication → Sign In / Providers → Email**. For many users, connect your own email service under **Authentication → Emails → SMTP settings**.
