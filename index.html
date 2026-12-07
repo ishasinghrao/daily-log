@@ -833,7 +833,7 @@ const MSG={sent:'Request sent! They’ll see it next time they open Friends.',ac
 $('#addFriend').addEventListener('submit',async e=>{
   e.preventDefault();const email=$('#fEmail').value.trim();if(!email)return;
   fmsg('Sending…');const r=await sb.rpc('send_friend_request',{target_email:email});
-  if(r.error){fmsg('Couldn’t send the request. If you just updated the site, run the new setup.sql in Supabase.',true);return}
+  if(r.error){console.error(r.error);fmsg('Couldn’t send the request — '+(r.error.message||r.error.code||'unknown error')+(r.error.hint?' ('+r.error.hint+')':''),true);return}
   fmsg(MSG[r.data]||'Done.',!['sent','accepted'].includes(r.data));if(['sent','accepted'].includes(r.data))$('#fEmail').value='';
   loadFriends();
 });
@@ -841,7 +841,7 @@ let rmArm=null;
 $('#friends').addEventListener('click',async e=>{
   const b=e.target.closest('button[data-a]');if(!b)return;
   const li=b.closest('li'),id=li.dataset.id,uid=li.dataset.uid,a=b.dataset.a;
-  if(a==='accept'){const r=await sb.from('friendships').update({status:'accepted'}).eq('id',id);toast(r.error?'Couldn’t accept':'You’re now friends with '+nameOf(uid));loadFriends()}
+  if(a==='accept'){const r=await sb.from('friendships').update({status:'accepted'}).eq('id',id);toast(r.error?'Couldn’t accept — '+r.error.message:'You’re now friends with '+nameOf(uid));loadFriends()}
   else if(a==='remove'){
     if(b.dataset.confirm&&rmArm!==b){rmArm=b;b.textContent='Tap again to remove';setTimeout(()=>{if(rmArm===b){rmArm=null;b.textContent='Remove'}},3000);return}
     rmArm=null;const r=await sb.from('friendships').delete().eq('id',id);toast(r.error?'Couldn’t remove':'Removed');loadFriends();
