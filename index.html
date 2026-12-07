@@ -98,6 +98,7 @@ button:hover{border-color:var(--mute)}
       <button id="copyBtn">Copy day</button>
       <button id="styleBtn" aria-label="Switch look">YC mode</button>
       <button id="diaryBtn">Open diary</button>
+      <button id="friendsBtn">Friends <span id="badge" hidden></span></button>
       <button id="outBtn" title="Sign out">Sign out</button>
     </div>
   </div>
@@ -281,6 +282,80 @@ button[disabled]{opacity:.4;cursor:default}
 </section>
 
 <style>
+#badge{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;margin-left:4px;border-radius:99px;background:var(--pink);color:#fff;font-size:12px}
+#badge[hidden]{display:none}
+.fwrap{max-width:760px;margin:0 auto;padding:clamp(14px,3vw,32px) max(3vw,12px);display:grid;gap:18px}
+.fwrap .bookbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.fwrap h2{font-size:clamp(28px,4vw,40px)}
+.fwrap h3{font:800 22px var(--display);margin:0 0 10px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row input{flex:1 1 220px;min-height:46px;border:2px solid var(--ink);border-radius:10px;padding:0 12px;font-size:16px;background:transparent}
+.people{list-style:none;margin:0;padding:0}
+.people li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.people li:first-child{border-top:0}
+.people .nm{flex:1 1 180px;font-weight:700;overflow-wrap:anywhere}
+.people .nm small{display:block;font-weight:400;color:var(--mute)}
+.people .acts{display:flex;gap:6px;flex-wrap:wrap}
+.people .go{background:var(--sun);color:#111}
+.fmsg{min-height:22px;margin:10px 0 0;font-size:15px}
+.fmsg.err{color:var(--pink)}
+.note{font-size:14px;color:var(--mute);margin:8px 0 0}
+.cmp{max-width:1240px;margin:0 auto;padding:clamp(14px,3vw,32px) max(3vw,12px)}
+.cmp .bookbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+.cmp h2{font-size:clamp(26px,4vw,40px)}
+.cmp h2 em{color:var(--pink);font-style:italic}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+@media(max-width:760px){.vs{grid-template-columns:minmax(0,1fr)}}
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.score div{background:var(--sheet);border:2px solid var(--ink);border-radius:14px;padding:10px 12px}
+.score b{display:block;font:800 26px var(--display)}
+.score small{font-weight:700;font-size:13px;color:var(--mute)}
+.whoT{font:800 22px var(--display);margin:0 0 8px}
+.whoT em{font-style:normal;color:var(--mute);font:600 14px "DM Sans",sans-serif;margin-left:6px}
+.cmp .page{min-height:auto}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;align-items:end;height:70px;margin:0 0 12px}
+.week i{display:block;background:var(--violet);border-radius:4px 4px 2px 2px;min-height:3px}
+.week.them i{background:var(--pink)}
+.wk{font-size:13px;color:var(--mute);margin:0 0 4px;font-weight:700}
+[data-style=yc] :is(.score div,.row input){border-width:1px;border-color:var(--line)}
+[data-style=yc] .people .go{background:#ff6600;color:#fff}
+[data-style=yc] .week i{background:#ff6600}[data-style=yc] .week.them i{background:var(--ink)}
+[data-style=yc] #badge{background:#ff6600}
+</style>
+
+<section class="overlay" id="friends" hidden aria-labelledby="friendsT">
+  <div class="fwrap">
+    <div class="bookbar"><h2 id="friendsT">Friends</h2><button id="fClose">Close</button></div>
+    <div class="card">
+      <h3>Your name</h3>
+      <form class="row" id="nameForm"><input id="myName" maxlength="40" placeholder="How friends see you" aria-label="Your display name"><button>Save</button></form>
+    </div>
+    <div class="card">
+      <h3>Add a friend</h3>
+      <form class="row" id="addFriend"><input type="email" id="fEmail" placeholder="their@email.com" aria-label="Friend’s email" required><button class="go" style="background:var(--violet);color:#fff">Send request</button></form>
+      <p class="fmsg" id="fMsg" role="status"></p>
+      <p class="note">They need an account on this site first. Once they accept, you can both see each other’s logs, read only. Remove a friend any time to stop sharing.</p>
+    </div>
+    <div class="card" id="inCard"><h3>Requests for you</h3><ul class="people" id="inList"></ul></div>
+    <div class="card"><h3>Your friends</h3><ul class="people" id="friendList"></ul></div>
+    <div class="card" id="outCard"><h3>Waiting for them</h3><ul class="people" id="outList"></ul></div>
+  </div>
+</section>
+
+<section class="overlay" id="compare" hidden aria-labelledby="cmpT">
+  <div class="cmp">
+    <div class="bookbar">
+      <h2 id="cmpT">You vs <em id="cmpName">friend</em></h2>
+      <div class="turns"><button id="cPrev" aria-label="Previous day">‹</button><button id="cToday">Today</button><button id="cNext" aria-label="Next day">›</button><button id="cBack">Friends</button><button id="cClose">Close</button></div>
+    </div>
+    <div class="vs">
+      <div><p class="whoT">You</p><div class="score" id="sMe"></div><p class="wk">Tasks done, last 7 days</p><div class="week" id="wMe"></div><div class="stage"><article class="page" id="pMe"></article></div></div>
+      <div><p class="whoT" id="themT">Friend</p><div class="score" id="sThem"></div><p class="wk">Tasks done, last 7 days</p><div class="week them" id="wThem"></div><div class="stage"><article class="page" id="pThem"></article></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;font-weight:700;padding:6px 6px 6px 16px;display:flex;align-items:center;gap:12px;font-size:15px;box-shadow:0 8px 30px #0004;max-width:calc(100vw - 24px)}
 #toast[hidden]{display:none}
 /* hover + click pop */
@@ -437,12 +512,12 @@ async function pull(){
   try{
     const fresh={};
     for(let from=0;;from+=1000){
-      const r=await sb.from('days').select('day,data').order('day').range(from,from+999);
+      const r=await sb.from('days').select('day,data').eq('user_id',me.id).order('day').range(from,from+999);
       if(r.error)throw r.error;
       for(const row of r.data)fresh[row.day]=clean(row.data);
       if(r.data.length<1000)break;
     }
-    const st=await sb.from('settings').select('data').maybeSingle();
+    const st=await sb.from('settings').select('data').eq('user_id',me.id).maybeSingle();
     for(const k of Object.keys(days))if(pending(k))fresh[k]=days[k];
     /* days only on this device (written offline) get uploaded */
     for(const k of Object.keys(days))if(!fresh[k]&&hasData(days[k])){fresh[k]=days[k];queue.add(k)}
@@ -455,7 +530,7 @@ async function pull(){
   }catch(e){status('Couldn’t reach your account — showing the copy saved on this device')}
   loading=false;
 }
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!queue.size&&!busy)pull()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){if(!queue.size&&!busy)pull();loadFriends()}});
 
 /* ---- rendering ---- */
 function renderHead(){
@@ -544,7 +619,7 @@ $('#todayBtn').addEventListener('click',()=>go(todayKey()));
 $('#picker').addEventListener('change',e=>go(e.target.value));
 $('#strip').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
 document.addEventListener('keydown',e=>{
-  if(e.target.closest('input,textarea,select')||!$('#diary').hidden||!$('#auth').hidden)return;
+  if(e.target.closest('input,textarea,select')||!$('#diary').hidden||!$('#auth').hidden||!$('#friends').hidden||!$('#compare').hidden)return;
   if(e.key==='ArrowLeft')go(shift(cur,-1));else if(e.key==='ArrowRight')go(shift(cur,1));
 });
 
@@ -654,8 +729,8 @@ render();
 /* ---- diary ---- */
 const written=()=>Object.keys(days).filter(k=>hasData(days[k])).sort();
 let dk=null;
-function pageHTML(k){
-  const d=day(k),dd=parse(k),list=written(),i=list.indexOf(k);
+function pageBody(d,k){
+  const dd=parse(k);
   const hs=Object.keys(d.hours).map(Number).sort((a,b)=>a-b);
   const dn=d.todos.filter(x=>x.done),td=d.todos.filter(x=>!x.done&&!x.moved);
   let h=`<p class="pk">${esc(dd.getFullYear())}</p><h3 class="pd">${esc(dd.toLocaleDateString(undefined,{weekday:'long'}))} <em>${esc(dd.toLocaleDateString(undefined,{day:'numeric',month:'long'}))}</em></h3>`;
@@ -664,6 +739,10 @@ function pageHTML(k){
   if(td.length)h+=`<h4>Still on the list</h4><ul>${td.map(x=>`<li>${esc(x.t)}</li>`).join('')}</ul>`;
   if(d.notes.trim())h+=`<h4>Notes</h4><p class="nt">${esc(d.notes)}</p>`;
   if(!hasData(d))h+=`<p class="none" style="margin-top:28px">Nothing written on this day yet.</p>`;
+  return h;
+}
+function pageHTML(k){
+  const list=written(),i=list.indexOf(k);let h=pageBody(day(k),k);
   h+=`<div class="foot"><span>${i>=0?`Page ${i+1} of ${list.length}`:'Blank page'}</span><button id="editDay">Edit this day</button></div>`;
   return h;
 }
@@ -712,6 +791,98 @@ let tx=null;
 $('#page').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
 $('#page').addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>50)turn(dx<0?1:-1)});
 
+/* ---- friends ---- */
+let fr={inc:[],out:[],acc:[]},prof={},myProfile=null,cmp=null,cdays={},ck=null;
+const nameOf=id=>{const p=prof[id];return (p&&(p.display_name||p.email))||'Friend'};
+const fmsg=(t,err)=>{const m=$('#fMsg');m.textContent=t;m.className='fmsg'+(err?' err':'')};
+async function ensureProfile(){
+  const r=await sb.from('profiles').select('user_id,email,display_name').eq('user_id',me.id).maybeSingle();
+  myProfile=r.data;
+  if(!myProfile||myProfile.email!==(me.email||'').toLowerCase()){await sb.from('profiles').upsert({user_id:me.id,email:(me.email||'').toLowerCase()});myProfile={...(myProfile||{}),email:(me.email||'').toLowerCase()}}
+  $('#myName').value=(myProfile&&myProfile.display_name)||'';
+}
+async function loadFriends(){
+  if(!me)return;
+  const r=await sb.from('friendships').select('id,requester,addressee,status,created_at');
+  if(r.error)return;
+  fr={inc:[],out:[],acc:[]};const ids=new Set();
+  for(const f of r.data){
+    const other=f.requester===me.id?f.addressee:f.requester;ids.add(other);
+    const x={id:f.id,uid:other};
+    if(f.status==='accepted')fr.acc.push(x);else if(f.addressee===me.id)fr.inc.push(x);else fr.out.push(x);
+  }
+  if(ids.size){const p=await sb.from('profiles').select('user_id,email,display_name').in('user_id',[...ids]);if(!p.error)for(const x of p.data)prof[x.user_id]=x}
+  const n=fr.inc.length;$('#badge').hidden=!n;$('#badge').textContent=n;
+  renderFriends();
+}
+function person(x,acts){const p=prof[x.uid]||{};return `<li data-id="${esc(x.id)}" data-uid="${esc(x.uid)}"><span class="nm">${esc(p.display_name||p.email||'Someone')}${p.display_name&&p.email?`<small>${esc(p.email)}</small>`:''}</span><span class="acts">${acts}</span></li>`}
+function renderFriends(){
+  $('#inCard').hidden=!fr.inc.length;$('#outCard').hidden=!fr.out.length;
+  $('#inList').innerHTML=fr.inc.map(x=>person(x,'<button class="go" data-a="accept">Accept</button><button data-a="remove">Decline</button>')).join('');
+  $('#outList').innerHTML=fr.out.map(x=>person(x,'<button data-a="remove">Cancel</button>')).join('');
+  $('#friendList').innerHTML=fr.acc.length?fr.acc.map(x=>person(x,'<button class="go" data-a="view">Compare &amp; view</button><button data-a="remove" data-confirm="1">Remove</button>')).join(''):'<li class="empty">No friends yet. Send a request above.</li>';
+}
+$('#friendsBtn').addEventListener('click',()=>{$('#friends').hidden=false;fmsg('');loadFriends();$('#fClose').focus()});
+$('#fClose').addEventListener('click',()=>{$('#friends').hidden=true;$('#friendsBtn').focus()});
+$('#nameForm').addEventListener('submit',async e=>{
+  e.preventDefault();const v=$('#myName').value.trim().slice(0,40);
+  const r=await sb.from('profiles').upsert({user_id:me.id,email:(me.email||'').toLowerCase(),display_name:v||null});
+  toast(r.error?'Couldn’t save your name':'Name saved');
+});
+const MSG={sent:'Request sent! They’ll see it next time they open Friends.',accepted:'You were already invited by them, so you’re now friends!',already_sent:'You’ve already sent them a request.',already_friends:'You’re already friends.',not_found:'No account with that email yet. Ask them to sign up on this site first.',self:'That’s your own email.',not_signed_in:'Please sign in again.'};
+$('#addFriend').addEventListener('submit',async e=>{
+  e.preventDefault();const email=$('#fEmail').value.trim();if(!email)return;
+  fmsg('Sending…');const r=await sb.rpc('send_friend_request',{target_email:email});
+  if(r.error){fmsg('Couldn’t send the request. If you just updated the site, run the new setup.sql in Supabase.',true);return}
+  fmsg(MSG[r.data]||'Done.',!['sent','accepted'].includes(r.data));if(['sent','accepted'].includes(r.data))$('#fEmail').value='';
+  loadFriends();
+});
+let rmArm=null;
+$('#friends').addEventListener('click',async e=>{
+  const b=e.target.closest('button[data-a]');if(!b)return;
+  const li=b.closest('li'),id=li.dataset.id,uid=li.dataset.uid,a=b.dataset.a;
+  if(a==='accept'){const r=await sb.from('friendships').update({status:'accepted'}).eq('id',id);toast(r.error?'Couldn’t accept':'You’re now friends with '+nameOf(uid));loadFriends()}
+  else if(a==='remove'){
+    if(b.dataset.confirm&&rmArm!==b){rmArm=b;b.textContent='Tap again to remove';setTimeout(()=>{if(rmArm===b){rmArm=null;b.textContent='Remove'}},3000);return}
+    rmArm=null;const r=await sb.from('friendships').delete().eq('id',id);toast(r.error?'Couldn’t remove':'Removed');loadFriends();
+  }
+  else if(a==='view')openCompare(uid);
+});
+
+async function openCompare(uid){
+  cmp=uid;cdays={};ck=cur;$('#friends').hidden=true;$('#compare').hidden=false;
+  $('#cmpName').textContent=nameOf(uid);$('#themT').textContent=nameOf(uid);
+  $('#pThem').innerHTML='<p class="none">Loading their log…</p>';renderCompare();
+  try{
+    for(let from=0;;from+=1000){
+      const r=await sb.from('days').select('day,data').eq('user_id',uid).order('day').range(from,from+999);
+      if(r.error)throw r.error;for(const row of r.data)cdays[row.day]=clean(row.data);
+      if(r.data.length<1000)break;
+    }
+  }catch(e){$('#pThem').innerHTML='<p class="none">Couldn’t load their log. They may have removed you as a friend.</p>';return}
+  renderCompare();$('#cClose').focus();
+}
+const empty=()=>({todos:[],hours:{},notes:''});
+function scoreHTML(d){const dn=d.todos.filter(x=>x.done).length,pl=d.todos.filter(x=>!x.done&&!x.moved).length;return `<div><b>${dn}</b><small>done</small></div><div><b>${pl}</b><small>planned</small></div><div><b>${Object.keys(d.hours).length}</b><small>hours logged</small></div>`}
+function weekHTML(src){let h='',vals=[];for(let i=6;i>=0;i--){const x=src[shift(ck,-i)];vals.push(x?x.todos.filter(t=>t.done).length:0)}const mx=Math.max(1,...vals);return vals.map((v,i)=>`<i style="height:${Math.max(4,v/mx*100)}%" title="${esc(shift(ck,i-6))}: ${v} done"></i>`).join('')}
+function renderCompare(){
+  if(!cmp)return;
+  const mine=days[ck]||empty(),theirs=cdays[ck]||empty();
+  $('#sMe').innerHTML=scoreHTML(mine);$('#sThem').innerHTML=scoreHTML(theirs);
+  $('#wMe').innerHTML=weekHTML(days);$('#wThem').innerHTML=weekHTML(cdays);
+  $('#pMe').innerHTML=pageBody(mine,ck);$('#pThem').innerHTML=pageBody(theirs,ck);
+  $('#cToday').disabled=ck===todayKey();
+}
+$('#cPrev').addEventListener('click',()=>{ck=shift(ck,-1);renderCompare()});
+$('#cNext').addEventListener('click',()=>{ck=shift(ck,1);renderCompare()});
+$('#cToday').addEventListener('click',()=>{ck=todayKey();renderCompare()});
+$('#cBack').addEventListener('click',()=>{$('#compare').hidden=true;cmp=null;$('#friends').hidden=false;loadFriends()});
+$('#cClose').addEventListener('click',()=>{$('#compare').hidden=true;cmp=null;$('#friendsBtn').focus()});
+document.addEventListener('keydown',e=>{
+  if(!$('#compare').hidden){if(e.key==='Escape')$('#cClose').click();else if(e.key==='ArrowLeft'&&!e.target.closest('input'))$('#cPrev').click();else if(e.key==='ArrowRight'&&!e.target.closest('input'))$('#cNext').click();e.stopPropagation()}
+  else if(!$('#friends').hidden&&e.key==='Escape')$('#fClose').click();
+},true);
+
 /* ---- accounts ---- */
 const cfg=window.DAILYLOG_CONFIG||{};
 const here=location.origin+location.pathname;
@@ -724,9 +895,9 @@ function showAuth(){$('#auth').hidden=false;$('#authCard').hidden=false;$('#recC
 function startUser(u){
   me=u;loadLocal();cur=todayKey();render();
   $('#auth').hidden=true;$('#who').textContent='Signed in as '+(u.email||'you');
-  status('Loading your diary…');pull();
+  status('Loading your diary…');pull();ensureProfile().then(loadFriends).catch(()=>{});
 }
-function endUser(){me=null;days={};queue.clear();render();$('#who').textContent='';showAuth()}
+function endUser(){me=null;days={};queue.clear();fr={inc:[],out:[],acc:[]};prof={};$('#badge').hidden=true;$('#friends').hidden=true;$('#compare').hidden=true;render();$('#who').textContent='';showAuth()}
 
 if(!/^https:\/\/.+/.test(cfg.url||'')||!cfg.anonKey||/PASTE/.test(cfg.anonKey)||!window.supabase){
   showAuth();$('#setupMsg').hidden=false;$('#authForm').querySelector('button').disabled=true;

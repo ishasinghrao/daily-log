@@ -51,6 +51,17 @@ Anyone who opens the link can **Create account** with their email and a password
 
 ---
 
+## Friends: compare logs
+
+Click **Friends** to send a request by email. Once the other person **accepts**, you can both open **Compare & view**: your day and theirs side by side, with done/planned counts, hours logged and a 7-day chart. Use ‹ › to move through dates.
+
+- Sharing only starts after the request is accepted, and it's read-only: friends can never change your log.
+- Either person can **Remove** the friendship at any time, and access stops immediately.
+- Set **Your name** in the Friends panel so friends see your name instead of your email.
+- The database enforces all of this (see the FRIENDS section of `setup.sql`), not just the page.
+
+> **Updating from an earlier version?** Run `setup.sql` again in the Supabase SQL Editor. It's safe to re-run and adds the friends tables.
+
 ## Good to know
 
 - **Email confirmation:** by default Supabase asks new users to confirm their email. Supabase's built-in email sender only sends a few emails per hour, which is fine for a handful of friends. To let people start straight away, turn off **Confirm email** under **Authentication → Sign In / Providers → Email**. For many users, connect your own email service under **Authentication → Emails → SMTP settings**.
