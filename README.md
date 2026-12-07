@@ -1,1 +1,60 @@
-# daily-log
+# The Daily List
+
+A daily log you can open on any device: a to-do list, finished tasks, an hour-by-hour log, notes, progress pie charts and a diary you can page through.
+Anyone you share the link with can create their own account. Every person's diary is private to them.
+
+It's free to run: the page is hosted on **GitHub Pages** and the diaries are stored in **Supabase**.
+
+---
+
+## Step 1: Create the database (Supabase, about 5 minutes)
+
+1. Go to **supabase.com**, sign up (free) and click **New project**. Pick any name and a database password, and choose the region closest to you. Wait a minute while it sets up.
+2. In the left menu open **SQL Editor** → **New query**. Paste everything from `setup.sql` and click **Run**. You should see "Success".
+3. Open **Project Settings → API** (in newer dashboards: **API Keys** and **Data API**). Copy two things:
+   - the **Project URL**, which looks like `https://abcdxyz.supabase.co`
+   - the **anon public** key (newer projects may call it the **publishable** key). Either one works.
+
+   ⚠️ Never use the **service_role** or **secret** key. That one must stay private.
+
+## Step 2: Put your keys in the page
+
+Open `index.html` in any text editor (Notepad or TextEdit is fine). Near the top, replace the two placeholder values:
+
+```js
+window.DAILYLOG_CONFIG={
+  url:'https://abcdxyz.supabase.co',
+  anonKey:'eyJhbGciOi...your-long-key...'
+};
+```
+
+The anon key is meant to be public. The security rules from `setup.sql` make sure people can only reach their own diary.
+
+## Step 3: Put it on GitHub Pages
+
+1. On **github.com** click **New repository**, name it `daily-log`, set it to **Public** and click **Create**.
+2. Click **uploading an existing file**, drag in `index.html` (plus `README.md` and `setup.sql` if you like), and click **Commit changes**.
+3. Open **Settings → Pages**. Under *Branch* choose **main** and **/ (root)**, then click **Save**.
+4. After 1–2 minutes your site is live at `https://YOUR-USERNAME.github.io/daily-log/`.
+
+## Step 4: Tell Supabase your website address
+
+This makes the email links (confirm account, sign-in link, reset password) open your site.
+
+1. In Supabase open **Authentication → URL Configuration**.
+2. Set **Site URL** to `https://YOUR-USERNAME.github.io/daily-log/`
+3. Under **Redirect URLs** click **Add URL** and add the same address.
+
+## Done: share the link
+
+Anyone who opens the link can **Create account** with their email and a password, or use **Email me a sign-in link**. Each person sees only their own days.
+
+---
+
+## Good to know
+
+- **Email confirmation:** by default Supabase asks new users to confirm their email. Supabase's built-in email sender only sends a few emails per hour, which is fine for a handful of friends. To let people start straight away, turn off **Confirm email** under **Authentication → Sign In / Providers → Email**. For many users, connect your own email service under **Authentication → Emails → SMTP settings**.
+- **History is permanent.** Every day is saved to your account. Use **Open diary** to flip through past days like pages, or the arrows, date picker and 14-day strip to jump to any date and edit it.
+- **Offline:** if you lose internet, changes are kept on the device and upload automatically when you're back online.
+- **Free plan pause:** Supabase pauses free projects after about a week with no visitors. Your data is kept. Open the Supabase dashboard and click **Restore** if that happens, or just use it regularly.
+- **Updating the page later:** edit `index.html` and upload it again to the same repository. Nobody's data is affected.
