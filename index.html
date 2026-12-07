@@ -142,7 +142,7 @@ button:hover{border-color:var(--mute)}
       <h2 id="hTitle">The Hour-by-Hour <em>your feature story</em></h2>
       <div class="range">From <select id="rStart" aria-label="First hour"></select> to <select id="rEnd" aria-label="Last hour"></select></div>
     </div>
-    <div id="hours"></div>
+    <div class="scrolly" id="hours"></div>
   </section>
 
 <style>
@@ -176,12 +176,12 @@ ul.tasks{list-style:none;margin:0;padding:0}
       <h2 id="tTitle">On the List</h2>
       <form class="add" id="addForm"><input id="addInput" placeholder="Add a task…" aria-label="New task" autocomplete="off"><button>Add</button></form>
       <button id="carry" hidden></button>
-      <ul class="tasks" id="todo"></ul>
+      <ul class="tasks scrolly" id="todo"></ul>
       <p class="hint">Double-click a task to edit it.</p>
     </section>
     <section class="sheet" aria-labelledby="dTitle">
       <h2 id="dTitle">Made the Cut</h2>
-      <ul class="tasks" id="done"></ul>
+      <ul class="tasks scrolly" id="done"></ul>
     </section>
     <section class="sheet" aria-labelledby="nTitle">
       <h2 id="nTitle">From the Desk</h2>
@@ -276,8 +276,8 @@ button[disabled]{opacity:.4;cursor:default}
 <section class="overlay" id="diary" hidden aria-labelledby="diaryT">
   <div class="book">
     <div class="bookbar"><h2 id="diaryT">My diary</h2><div class="turns"><button id="dPrev" aria-label="Previous page">‹ Earlier</button><button id="dNext" aria-label="Next page">Later ›</button><button id="dClose">Close</button></div></div>
-    <nav class="toc" id="toc" aria-label="Diary contents"></nav>
-    <div class="stage"><article class="page" id="page"></article></div>
+    <nav class="toc scrolly" id="toc" aria-label="Diary contents"></nav>
+    <div class="stage"><article class="page scrolly" id="page"></article></div>
   </div>
 </section>
 
@@ -349,8 +349,8 @@ button[disabled]{opacity:.4;cursor:default}
       <div class="turns"><button id="cPrev" aria-label="Previous day">‹</button><button id="cToday">Today</button><button id="cNext" aria-label="Next day">›</button><button id="cBack">Friends</button><button id="cClose">Close</button></div>
     </div>
     <div class="vs">
-      <div><p class="whoT">You</p><div class="score" id="sMe"></div><p class="wk">Tasks done, last 7 days</p><div class="week" id="wMe"></div><div class="stage"><article class="page" id="pMe"></article></div></div>
-      <div><p class="whoT" id="themT">Friend</p><div class="score" id="sThem"></div><p class="wk">Tasks done, last 7 days</p><div class="week them" id="wThem"></div><div class="stage"><article class="page" id="pThem"></article></div></div>
+      <div><p class="whoT">You</p><div class="score" id="sMe"></div><p class="wk">Tasks done, last 7 days</p><div class="week" id="wMe"></div><div class="stage"><article class="page scrolly" id="pMe"></article></div></div>
+      <div><p class="whoT" id="themT">Friend</p><div class="score" id="sThem"></div><p class="wk">Tasks done, last 7 days</p><div class="week them" id="wThem"></div><div class="stage"><article class="page scrolly" id="pThem"></article></div></div>
     </div>
   </div>
 </section>
@@ -390,6 +390,18 @@ button:not([disabled]):active{transform:translate(3px,3px);box-shadow:0 0 0 var(
 .hour:hover,.hour:focus-within{border-top-color:transparent}
 .add input,#notes,.nav input[type=date],.range select{transition:border-color .2s,box-shadow .2s}
 .add input:focus,#notes:focus{box-shadow:4px 4px 0 var(--violet);outline:none}
+/* ---- scrolling cards ---- */
+.scrolly{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--mute) transparent;scroll-behavior:smooth}
+.scrolly::-webkit-scrollbar{width:8px}.scrolly::-webkit-scrollbar-thumb{background:var(--line);border-radius:8px}.scrolly:hover::-webkit-scrollbar-thumb{background:var(--mute)}
+#hours{max-height:clamp(380px,64vh,660px);padding-right:6px;margin-right:-6px;
+  -webkit-mask-image:linear-gradient(#000 0,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(#000 0,#000 calc(100% - 28px),transparent);padding-bottom:24px}
+#todo,#done{max-height:clamp(180px,30vh,300px);padding-right:4px}
+#notes{height:clamp(140px,22vh,220px);resize:none;overflow-y:auto}
+.page{max-height:78vh;overflow-y:auto;background-attachment:local}
+.cmp .page{max-height:62vh}
+.toc{max-height:72vh}
+.hour.now::after{top:4px}
+@media(max-width:860px){#hours{max-height:70vh}}
 #toast button{background:transparent;box-shadow:none;color:var(--sun);border:0;font-weight:600}
 /* ---- YC look ---- */
 html[data-style=yc]{--bg:light-dark(#f6f6ef,#1b1b17);--ink:light-dark(#1a1a1a,#ececdf);--sheet:light-dark(#fff,#24241f);--line:light-dark(#e2e2d6,#3a3a33);--mute:light-dark(#757569,#a3a395);--pink:#ff6600;--violet:#ff6600;--orange:#ff6600;--teal:#ff6600;--sun:#ff6600;--pinkbg:light-dark(#fff1e6,#3a2512);--tl:light-dark(#fff4eb,#2f2418);--tp:light-dark(#fff4eb,#2f2418);--ts:light-dark(#fff4eb,#2f2418);--display:Verdana,Geneva,Tahoma,sans-serif;--hand:Verdana,Geneva,Tahoma,sans-serif;--shadow:none;--lift:0 8px 22px #ff660026;--pdone:#ff6600;--pplan:light-dark(#dcdcd0,#4a4a42)}
@@ -581,7 +593,10 @@ function renderHours(){
   }
   $('#hours').innerHTML=html;
   document.querySelectorAll('#hours textarea').forEach(grow);
+  if(lastHoursKey!==cur){lastHoursKey=cur;const box=$('#hours'),n=box.querySelector('.hour.now'),f=box.querySelector('.hour.filled');
+    const t=n||f;box.style.scrollBehavior='auto';box.scrollTop=t?Math.max(0,t.offsetTop-box.offsetTop-12):0;box.style.scrollBehavior=''}
 }
+let lastHoursKey=null;
 function grow(t){t.style.height='auto';t.style.height=t.scrollHeight+'px'}
 function item(x){
   return `<li class="${x.done?'done':''} ${x.moved?'moved':''}" data-id="${esc(x.id)}"><label class="chk"><input type="checkbox" ${x.done?'checked':''} ${x.moved?'disabled':''} aria-label="Mark done"></label><span class="txt">${esc(x.t)}${x.moved?' → moved on':''}</span>${x.done&&x.at?`<span class="at">${esc(x.at)}</span>`:''}<button class="del" aria-label="Delete task">×</button></li>`;
@@ -758,7 +773,7 @@ function renderToc(){
   $('#toc').innerHTML=h;
 }
 function renderDiary(){
-  $('#page').innerHTML=pageHTML(dk);renderToc();
+  $('#page').innerHTML=pageHTML(dk);$('#page').scrollTop=0;renderToc();
   const list=written(),i=list.indexOf(dk);
   $('#dPrev').disabled=!(i>0||(i<0&&list.some(k=>k<dk)));
   $('#dNext').disabled=!(i>=0?i<list.length-1:list.some(k=>k>dk));
@@ -870,7 +885,7 @@ function renderCompare(){
   const mine=days[ck]||empty(),theirs=cdays[ck]||empty();
   $('#sMe').innerHTML=scoreHTML(mine);$('#sThem').innerHTML=scoreHTML(theirs);
   $('#wMe').innerHTML=weekHTML(days);$('#wThem').innerHTML=weekHTML(cdays);
-  $('#pMe').innerHTML=pageBody(mine,ck);$('#pThem').innerHTML=pageBody(theirs,ck);
+  $('#pMe').innerHTML=pageBody(mine,ck);$('#pThem').innerHTML=pageBody(theirs,ck);$('#pMe').scrollTop=$('#pThem').scrollTop=0;
   $('#cToday').disabled=ck===todayKey();
 }
 $('#cPrev').addEventListener('click',()=>{ck=shift(ck,-1);renderCompare()});
