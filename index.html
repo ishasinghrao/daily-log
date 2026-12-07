@@ -185,11 +185,22 @@ ul.tasks{list-style:none;margin:0;padding:0}
 .done .txt{color:var(--mute);text-decoration:line-through;text-decoration-color:var(--pink);text-decoration-thickness:2px}
 .moved .txt{color:var(--mute);font-style:italic}
 .empty{color:var(--mute);font-size:15px;padding:8px 0;margin:0}
-.add{flex-wrap:wrap}
-.add input{flex:1 1 100%}
-#addRule{flex:1 1 auto;min-height:44px;border:2px solid var(--ink);border-radius:10px;background:var(--sheet);padding:0 8px;font-size:15px;font-weight:600;cursor:pointer}
+.add{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center}
+.add input{grid-column:1/-1}
+#addRule{min-width:0;min-height:44px;border:2px solid var(--ink);border-radius:10px;background:var(--sheet);padding:0 8px;font-size:15px;font-weight:600;cursor:pointer}
 .rep{display:inline-block;margin-left:6px;padding:0 7px;border-radius:99px;background:var(--tl);color:var(--acc,var(--violet));font-size:12px;font-weight:700;white-space:nowrap;text-decoration:none!important;vertical-align:1px}
 .done .rep{opacity:.7}
+.duein{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--mute)}
+.duein input{min-height:44px;border:2px solid var(--ink);border-radius:10px;background:var(--sheet);padding:0 6px;font-size:15px}
+[data-flat] .duein input{border-width:1px;border-color:var(--line);border-radius:var(--r)}
+.tasks .due{flex:none;align-self:center;min-height:30px;padding:0 9px;border-radius:99px!important;font-size:12px;font-weight:700;border:1px solid var(--line)!important;background:var(--tl);color:var(--ink);white-space:nowrap;box-shadow:none!important}
+.tasks .due.add{background:none;color:var(--mute);opacity:.55}
+.tasks li:hover .due.add,.tasks .due.add:focus-visible{opacity:1}
+.tasks .due.late{background:#d93025;border-color:#d93025!important;color:#fff}
+.duebox{display:flex;align-items:center;gap:4px;align-self:center}
+.duebox input{min-height:34px;border:1px solid var(--line);border-radius:8px;padding:0 6px;background:var(--sheet);font-size:14px}
+.duebox button{min-height:34px;font-size:12px;padding:0 8px}
+@media(max-width:600px){.tasks li{flex-wrap:wrap}.tasks li .txt{flex:1 1 calc(100% - 116px)}.tasks .due,.duebox{order:5;margin:0 0 4px 36px}.tasks .at{order:4}.duein input{width:116px}}
 .rep.from{background:var(--tp);color:var(--mute)}
 .ask{flex-wrap:wrap;background:var(--tp)}
 .ask .txt{flex:1 1 100%;padding:6px 8px 0}
@@ -207,7 +218,7 @@ ul.tasks{list-style:none;margin:0;padding:0}
   <div class="side">
     <section class="sheet" aria-labelledby="tTitle">
       <h2 id="tTitle">On the List</h2>
-      <form class="add" id="addForm"><input id="addInput" placeholder="Add a task…" aria-label="New task" autocomplete="off"><select id="addRule" aria-label="How often"><option value="once">Just today</option><option value="daily">Every day</option><option value="weekdays">Weekdays (Mon–Fri)</option><option value="weekly">Every week</option></select><button>Add</button></form>
+      <form class="add" id="addForm"><input id="addInput" placeholder="Add a task…" aria-label="New task" autocomplete="off"><select id="addRule" aria-label="How often"><option value="once">Just today</option><option value="daily">Every day</option><option value="weekdays">Weekdays (Mon–Fri)</option><option value="weekly">Every week</option></select><label class="duein" title="Optional: should be done by this time">by <input type="time" id="addDue" aria-label="Done by (optional)"></label><button>Add</button></form>
       <details id="recBox" hidden><summary>↻ Repeating tasks (<span id="recN">0</span>)</summary><ul class="tasks" id="recList"></ul></details>
       <ul class="tasks scrolly" id="todo"></ul>
       <p class="hint">Double-click a task to edit it.</p>
@@ -560,7 +571,7 @@ try{for(const k of Object.keys(localStorage))if(/^dailylog\.cache\./.test(k))loc
 
 const clean=v=>{
   const o=v&&typeof v==='object'?v:{};
-  const todos=Array.isArray(o.todos)?o.todos.filter(t=>t&&typeof t.t==='string').map(t=>({id:String(t.id||uid()),t:t.t,done:!!t.done,at:typeof t.at==='string'?t.at:'',moved:!!t.moved,...(typeof t.rid==='string'?{rid:t.rid}:{}),...(isDay(t.from)?{from:t.from}:{})})):[];
+  const todos=Array.isArray(o.todos)?o.todos.filter(t=>t&&typeof t.t==='string').map(t=>({id:String(t.id||uid()),t:t.t,done:!!t.done,at:typeof t.at==='string'?t.at:'',moved:!!t.moved,...(typeof t.rid==='string'?{rid:t.rid}:{}),...(isDay(t.from)?{from:t.from}:{}),...(/^([01]\d|2[0-3]):[0-5]\d$/.test(t.due)?{due:t.due}:{})})):[];
   const hours={};if(o.hours&&typeof o.hours==='object')for(const[h,x]of Object.entries(o.hours))if(typeof x==='string'&&x.trim())hours[h]=x;
   const skip=Array.isArray(o.skip)?o.skip.filter(x=>typeof x==='string'):[];
   return {todos,hours,notes:typeof o.notes==='string'?o.notes:'',...(skip.length?{skip}:{})};
@@ -576,7 +587,7 @@ function loadLocal(){days={};dirty.clear();try{const s=JSON.parse(localStorage.g
   else localStorage.removeItem(LSK())}catch(e){}}
 function saveLocal(){if(!me)return;try{localStorage.setItem(LSK(),JSON.stringify({v:2,uid:me.id,days,settings,dirty:[...dirty]}))}catch(e){}}
 const RULES=['daily','weekdays','weekly'];
-function cleanRec(a){return Array.isArray(a)?a.filter(r=>r&&typeof r.t==='string'&&typeof r.id==='string'&&RULES.includes(r.rule)&&isDay(r.start)).map(r=>({id:r.id,t:r.t.slice(0,200),rule:r.rule,dow:Math.max(0,Math.min(6,+r.dow|0)),start:r.start,end:isDay(r.end)?r.end:null})):[]}
+function cleanRec(a){return Array.isArray(a)?a.filter(r=>r&&typeof r.t==='string'&&typeof r.id==='string'&&RULES.includes(r.rule)&&isDay(r.start)).map(r=>({id:r.id,t:r.t.slice(0,200),rule:r.rule,dow:Math.max(0,Math.min(6,+r.dow|0)),start:r.start,end:isDay(r.end)?r.end:null,...(/^([01]\d|2[0-3]):[0-5]\d$/.test(r.due)?{due:r.due}:{})})):[]}
 const readSettings=x=>({...fixRange(x||{}),recurring:cleanRec(x&&x.recurring)});
 function fixRange(s){let a=Math.max(0,Math.min(23,+s.start|0)),b=Math.max(0,Math.min(23,+s.end|0));if(b<a)[a,b]=[b,a];return{start:a,end:b}}
 
@@ -701,19 +712,29 @@ function ensureRecurring(k){
   if(!me&&typeof sb!=='undefined'&&sb)return;
   const live=settings.recurring.filter(r=>applies(r,k));if(!live.length)return;
   const d=day(k),skip=d.skip||[],add=[];
-  for(const r of live)if(!skip.includes(r.id)&&!d.todos.some(t=>t.rid===r.id))add.push({id:uid(),t:r.t,done:false,at:'',moved:false,rid:r.id});
+  for(const r of live)if(!skip.includes(r.id)&&!d.todos.some(t=>t.rid===r.id))add.push({id:uid(),t:r.t,done:false,at:'',moved:false,rid:r.id,...(r.due?{due:r.due}:{})});
   if(add.length)d.todos.unshift(...add);
 }
 function item(x){
   if(x.confirm)return `<li class="ask" data-id="${esc(x.id)}"><span class="txt">Remove “${esc(x.t)}”?</span><span class="askb"><button data-r="one">Just this day</button><button data-r="all">Stop repeating</button><button data-r="no">Cancel</button></span></li>`;
   const r=x.rid&&tplOf(x.rid),rep=r?` <span class="rep" title="Repeats ${esc(ruleText(r))}">↻ ${esc(ruleText(r))}</span>`:(x.from&&!x.done?` <span class="rep from" title="First added on ${esc(parse(x.from).toDateString())}">carried from ${esc(shortDate(x.from))}</span>`:'');
-  return `<li class="${x.done?'done':''} ${x.moved?'moved':''}" data-id="${esc(x.id)}"><label class="chk"><input type="checkbox" ${x.done?'checked':''} ${x.moved?'disabled':''} aria-label="Mark done"></label><span class="txt">${esc(x.t)}${x.moved?' → moved on':''}${rep}</span>${x.done&&x.at?`<span class="at">${esc(x.at)}</span>`:''}<button class="del" aria-label="Delete task">×</button></li>`;
+  return `<li class="${x.done?'done':''} ${x.moved?'moved':''}" data-id="${esc(x.id)}"><label class="chk"><input type="checkbox" ${x.done?'checked':''} ${x.moved?'disabled':''} aria-label="Mark done"></label><span class="txt">${esc(x.t)}${x.moved?' → moved on':''}${rep}</span>${x.done&&x.at?`<span class="at">${esc(x.at)}</span>`:''}${dueHTML(x)}<button class="del" aria-label="Delete task">×</button></li>`;
 }
-let asking=null;
+let asking=null,editingDue=null;
+const fmtHM=hm=>{const[h,m]=hm.split(':').map(Number);const[n,s]=h12(h);return n+':'+pad(m)+' '+s};
+const nowHM=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())};
+const isLate=x=>x.due&&!x.done&&!x.moved&&(cur<todayKey()||(cur===todayKey()&&x.due<nowHM()));
+const CLOCK='<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+function dueHTML(x){
+  if(x.moved)return '';
+  if(editingDue===x.id)return `<span class="duebox"><input type="time" class="dueIn" value="${esc(x.due||'')}" aria-label="Done by"><button class="dueClear" data-dclear="1">No time</button></span>`;
+  if(x.due)return `<button class="due ${isLate(x)?'late':''}" data-due="1" title="Change the time">${CLOCK} ${isLate(x)?'overdue · ':'by '}${esc(fmtHM(x.due))}</button>`;
+  return x.done?'':`<button class="due add" data-due="1" aria-label="Add a time">${CLOCK} time</button>`;
+}
 function renderRec(){
   const t=todayKey(),list=settings.recurring.filter(r=>!r.end||r.end>=t),box=$('#recBox');
   box.hidden=!list.length;$('#recN').textContent=list.length;
-  $('#recList').innerHTML=list.map(r=>`<li data-rid="${esc(r.id)}"><span class="txt">${esc(r.t)} <span class="rep">↻ ${esc(ruleText(r))}</span></span><button data-stop="1">Stop</button></li>`).join('');
+  $('#recList').innerHTML=list.map(r=>`<li data-rid="${esc(r.id)}"><span class="txt">${esc(r.t)} <span class="rep">↻ ${esc(ruleText(r))}${r.due?' · by '+esc(fmtHM(r.due)):''}</span></span><button data-stop="1">Stop</button></li>`).join('');
   const o=$('#addRule');o.options[0].text=cur===t?'Just today':'Just this day';o.options[3].text='Every '+DOW[parse(cur).getDay()];
 }
 function stopRepeating(rid,k){
@@ -724,9 +745,10 @@ function stopRepeating(rid,k){
 }
 function renderTasks(){
   ensureRecurring(cur);renderRec();
-  const d=day(cur),todo=d.todos.filter(x=>!x.done),done=d.todos.filter(x=>x.done);
+  const d=day(cur),todo=d.todos.filter(x=>!x.done).map((x,i)=>[x,i]).sort((a,b)=>(a[0].due||'99')<(b[0].due||'99')?-1:(a[0].due||'99')>(b[0].due||'99')?1:a[1]-b[1]).map(a=>a[0]),done=d.todos.filter(x=>x.done);
   const show=x=>item(asking&&asking.id===x.id?{...x,confirm:1}:x);
   $('#todo').innerHTML=todo.length?todo.map(show).join(''):'<li class="empty">Big plans start here. Add your first task above.</li>';
+  setTimeout(()=>{const i=document.querySelector('#todo .dueIn,#done .dueIn');if(i&&document.activeElement!==i){i.focus();try{i.showPicker&&i.showPicker()}catch(e){}}},0);
   $('#done').innerHTML=done.length?done.map(show).join(''):'<li class="empty">Tick a task and it makes the cut, stamped with the time you finished.</li>';
 }
 /* unfinished one-off tasks from earlier days move to today on their own */
@@ -738,7 +760,7 @@ function autoCarry(){
     for(const x of days[k].todos){
       if(x.done||x.moved||x.rid)continue;
       const from=x.from||k;
-      if(!dest.todos.some(y=>!y.rid&&y.t===x.t&&(y.from||t)===from))dest.todos.push({id:uid(),t:x.t,done:false,at:'',moved:false,from});
+      if(!dest.todos.some(y=>!y.rid&&y.t===x.t&&(y.from||t)===from))dest.todos.push({id:uid(),t:x.t,done:false,at:'',moved:false,from,...(x.due?{due:x.due}:{})});
       x.moved=true;touched.add(k);n++;
     }
   }
@@ -792,13 +814,15 @@ $('#addForm').addEventListener('submit',e=>{
   e.preventDefault();const v=$('#addInput').value.trim();if(!v)return;
   const rule=$('#addRule').value;
   if(RULES.includes(rule)){
-    const r={id:uid(),t:v,rule,dow:parse(cur).getDay(),start:cur,end:null};
+    const due=$('#addDue').value;
+    const r={id:uid(),t:v,rule,dow:parse(cur).getDay(),start:cur,end:null,...(due?{due}:{})};
     settings.recurring.push(r);persist('settings');
-    $('#addInput').value='';$('#addRule').value='once';renderTasks();renderStats();toast('Added. It repeats '+ruleText(r)+'.');
+    $('#addInput').value='';$('#addRule').value='once';$('#addDue').value='';renderTasks();renderStats();toast('Added. It repeats '+ruleText(r)+'.');
     return;
   }
-  day(cur).todos.push({id:uid(),t:v,done:false,at:'',moved:false});
-  $('#addInput').value='';renderTasks();renderStats();persist(cur);
+  const due=$('#addDue').value;
+  day(cur).todos.push({id:uid(),t:v,done:false,at:'',moved:false,...(due?{due}:{})});
+  $('#addInput').value='';$('#addDue').value='';renderTasks();renderStats();persist(cur);
 });
 $('#recList').addEventListener('click',e=>{
   const b=e.target.closest('[data-stop]');if(!b)return;const li=b.closest('li');
@@ -808,10 +832,15 @@ $('#recList').addEventListener('click',e=>{
 function onList(e){
   const li=e.target.closest('li[data-id]');if(!li)return;
   const d=day(cur),x=d.todos.find(t=>t.id===li.dataset.id);if(!x)return;
+  if(e.target.matches('.dueIn'))return;
   if(e.target.matches('input[type=checkbox]')){
     x.done=e.target.checked;x.at=x.done?clock(new Date()):'';
     if(x.done){const r=e.target.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2);if(!d.todos.some(t=>!t.done&&!t.moved))toast(look().all)}
     renderTasks();renderStats();persist(cur);
+  }else if(e.target.closest('[data-due]')){
+    editingDue=x.id;renderTasks();
+  }else if(e.target.closest('[data-dclear]')){
+    editingDue=null;delete x.due;renderTasks();persist(cur);
   }else if(e.target.closest('[data-r]')){
     const a=e.target.closest('[data-r]').dataset.r,k=cur;asking=null;
     if(a==='one'){d.todos.splice(d.todos.indexOf(x),1);d.skip=[...(d.skip||[]),x.rid];persist(k);toast('Removed from this day only')}
@@ -832,7 +861,11 @@ function onEdit(e){
   inp.addEventListener('keydown',k=>{if(k.key==='Enter')end(true);else if(k.key==='Escape')end(false)});
   inp.addEventListener('blur',()=>end(true));
 }
-for(const id of ['#todo','#done']){$(id).addEventListener('change',onList);$(id).addEventListener('click',e=>{if(e.target.closest('.del,[data-r]'))onList(e)});$(id).addEventListener('dblclick',onEdit)}
+for(const id of ['#todo','#done']){$(id).addEventListener('change',onList);$(id).addEventListener('click',e=>{if(e.target.closest('.del,[data-r],[data-due],[data-dclear]'))onList(e)});
+  $(id).addEventListener('change',e=>{if(!e.target.matches('.dueIn'))return;const li=e.target.closest('li'),x=day(cur).todos.find(t=>t.id===li.dataset.id);if(!x)return;
+    const v=e.target.value;if(/^([01]\d|2[0-3]):[0-5]\d$/.test(v))x.due=v;else delete x.due;editingDue=null;renderTasks();persist(cur)});
+  $(id).addEventListener('focusout',e=>{if(!e.target.matches('.dueIn'))return;setTimeout(()=>{if(editingDue&&!document.activeElement?.closest('.duebox')){editingDue=null;renderTasks()}},150)});
+  $(id).addEventListener('keydown',e=>{if(e.target.matches('.dueIn')&&e.key==='Escape'){editingDue=null;renderTasks()}});$(id).addEventListener('dblclick',onEdit)}
 
 $('#copyBtn').addEventListener('click',async()=>{
   const d=day(cur),L=[parse(cur).toDateString(),''];
@@ -840,7 +873,7 @@ $('#copyBtn').addEventListener('click',async()=>{
   if(hs.length){L.push('HOURS');for(const h of hs){const[n,s]=h12(h);L.push(`${n} ${s} — ${d.hours[h].replace(/\n/g,' ')}`)}L.push('')}
   const dn=d.todos.filter(x=>x.done),td=d.todos.filter(x=>!x.done&&!x.moved);
   if(dn.length){L.push('DONE');dn.forEach(x=>L.push(`[x] ${x.t}${x.at?' ('+x.at+')':''}`));L.push('')}
-  if(td.length){L.push('TO DO');td.forEach(x=>L.push(`[ ] ${x.t}`));L.push('')}
+  if(td.length){L.push('TO DO');td.forEach(x=>L.push(`[ ] ${x.t}${x.due?' (by '+fmtHM(x.due)+')':''}`));L.push('')}
   if(d.notes.trim())L.push('NOTES',d.notes);
   try{await navigator.clipboard.writeText(L.join('\n').trim());toast('Day copied as text')}catch(e){toast('Couldn’t copy — your browser blocked it')}
 });
@@ -937,6 +970,7 @@ setInterval(()=>{
   const now=new Date(),isToday=cur===todayKey();
   document.querySelectorAll('#hours .hour').forEach(r=>r.classList.toggle('now',isToday&&+r.dataset.h===now.getHours()));
   $('#todayBtn').disabled=cur===todayKey();
+  if(cur===todayKey()&&!editingDue&&!document.activeElement?.closest('#todo,#done'))renderTasks();
   if(me&&carriedOn&&carriedOn!==todayKey()){const was=carriedOn;runCarry();if(cur===was)go(todayKey())}
 },30000);
 
@@ -954,7 +988,7 @@ function pageBody(d,k){
   if(hs.length)h+=`<h4>Hour by hour</h4>${hs.map(x=>{const[n,s]=h12(x);return `<div class="hl"><b>${n} ${s}</b><span>${esc(d.hours[x])}</span></div>`}).join('')}`;
   const mv=d.todos.filter(x=>x.moved&&!x.done);
   if(mv.length)h+=`<h4>Moved to a later day</h4><ul>${mv.map(x=>`<li>${esc(x.t)}</li>`).join('')}</ul>`;
-  if(td.length)h+=`<h4>Still on the list</h4><ul>${td.map(x=>`<li>${esc(x.t)}</li>`).join('')}</ul>`;
+  if(td.length)h+=`<h4>Still on the list</h4><ul>${td.map(x=>`<li>${esc(x.t)}${x.due?` <small>· by ${esc(fmtHM(x.due))}</small>`:''}</li>`).join('')}</ul>`;
   if(d.notes.trim())h+=`<h4>Notes</h4><p class="nt">${esc(d.notes)}</p>`;
   if(!hasData(d))h+=`<p class="none" style="margin-top:28px">Nothing written on this day yet.</p>`;
   return h;
