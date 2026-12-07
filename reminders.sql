@@ -7,12 +7,27 @@
 -- =====================================================================
 
 -- STEP 1: your settings -------------------------------------------------
--- Put your values between the quotes. Your Brevo key stays inside your
--- Supabase project's encrypted vault; never paste it anywhere else.
-delete from vault.secrets where name in ('brevo_api_key','reminder_from_email','site_url');
-select vault.create_secret('PASTE_YOUR_BREVO_API_KEY',      'brevo_api_key');        -- starts with xkeysib-
-select vault.create_secret('PASTE_YOUR_VERIFIED_SENDER_EMAIL','reminder_from_email'); -- the sender you verified in Brevo
-select vault.create_secret('https://ishasinghrao.github.io/daily-log/', 'site_url');
+-- Put your values between the quotes on the 3 lines marked <<<.
+-- Your Brevo key is saved inside your Supabase project's encrypted vault.
+do $setup$
+declare
+  brevo_key  text := 'PASTE_YOUR_BREVO_API_KEY';                    -- <<< starts with xkeysib-
+  from_email text := 'PASTE_YOUR_VERIFIED_SENDER_EMAIL';            -- <<< the sender you verified in Brevo
+  site       text := 'https://ishasinghrao.github.io/daily-log/';   -- <<< your website
+  names text[] := array['brevo_api_key','reminder_from_email','site_url'];
+  vals  text[];
+  sid uuid;
+begin
+  vals := array[trim(brevo_key), trim(from_email), trim(site)];
+  for i in 1..3 loop
+    select id into sid from vault.decrypted_secrets where name = names[i] limit 1;
+    if sid is null then
+      perform vault.create_secret(vals[i], names[i]);
+    else
+      perform vault.update_secret(sid, vals[i]);
+    end if;
+  end loop;
+end $setup$;
 
 -- STEP 2: tools for scheduling and sending (built into Supabase) --------
 create extension if not exists pg_cron with schema pg_catalog;
