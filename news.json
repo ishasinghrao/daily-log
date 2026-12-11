@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:21Z",
+ "updated": "2026-12-11T16:21Z",
  "modes": {
   "yc": [
    {
@@ -23,8 +23,14 @@
    {
     "t": "He left a securities law career in Milan to build a startup; after two Y Combinator rejections, his sleep",
     "src": "The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOSVRaa2lHQ2FyZWYzUXFxTThXUFE0Ymlib3FadXZrS3lKUXgxNGc3RVh4ZGlYTGpOcVVDV2FQcnVDbHpYYXRUQ0ZUbDZCTnNmRmxUUy1aNU9RMEFkMzVkdkxIYUdReTF6MGRlRzBkODZDQklrc2RZaEVYbC1UTENOSFFidlNhbmpGUmYtRlA2clRxeTBaeS1iY1VWS2ZaQzVmbDQyRUlDUUoxbXVxeFF4RFBGN3UxQ1RuaFgwbUtXdG1VNm16SkpjdjNnZktWcHZ4SUp6cnZJUU1mQUxZbGQwcUlZMm9fa1J3eUh2S1dtYW9lTENVQnZYd2I2UFJZUlR4VE9qSkxSc3NUZlhxR2x0cURLRUdFRVlZUHN1a1NqVFBtS3QzNU9vQjAwSEJ0U0Z3VG0tRzlFaUJhQ2k0UEh4aHU2Yk1TNmxjbjZta1RCNGRsZzNqMXZCejNBZHpiTWYyeEJzcHRmMHhjb1ZtQ2NpSjFGWG9XazVVcU8wVUpxdmZUV0RwREdrcnQ1cFRmeE9WUzVENHRzTzJnVWRRM01EYWF4ZnVIWDRkRFNoNjdzWEQwV2x3b1llbmo0ZjV4VTdaT19r0gH4AkFVX3lxTFBQeVNsdUxrYTZMREFGbWJtbmpGT214aUhSamhCa0VRWXo2c0xoRmxla1FOWVlZdTRNSmFlb2JVNU92Rzl5a2Q3LVJsaXU0UnNCdjZuVWpZNHQwNXMtdHdRTXEwZkdkWVJlZ2h5ekM3c2k3cEtkbHQ5WHpPeXhQUkwtMDR1eDZGZVdOQTNWZkFndFpVdDRabnYxT0Z4U054YjlhckZQdktpa2M3OW5oODJfdWF4NVFxS0JoNzJXU0dqNW1vbVkzVDI1a2NJUTlCSjE5dXVpbkRmaWJ2LXpDRkVzNk1lWFkzcERVNlQwbkNwMzN6YXJXazN0Y3Z3MV9kV09rWVVJS2dIdy1Lc19HaC1PUjloQU9lOTN0bzdieHdKN28ydC13c0xIYzBfR0IzVnZwdlNmckdyam9kV2diUFQ4WllPVENTTEozYmpYYVVEYmtiV1NTU05Kc1NtX1RnODRwVVBlM3FCWWd3N3dHaElrTU45ajJ3bXQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQbDdWTVNEU24zNE9DUXVaekpKNGFmLWlYQnlnVGE1aFdWcUpDZWhwOVlUSzVPMFlxMkVhNmdzSGM4bVpOelh1RmJmVmthNTlDeUJfOGJNMmtaOWp2djNhYU4yQUw2QXp2ekVpX2N3R1NqRDRTM0lQUUsyOEdCMlJBWGJhcU1CNmJJMjFOQ3ljWmU3cGI2dnViYUx2aEZQamtORVRoRXBtSzV3NUdNODVma0JoRjU5U29yZ25TaDBlbmtKMWRHVVBrbXpiMmtsaUVTVzhSN2lKZmY1THQyYm5UMFpUY0FyTzlKYWhaLXROOHQ1UG5mRmdJUlJGNWl1bVM2anJVT1UxRnpKdXFLTlk5ZTh2YVpINTlNdzh6M3pPUlktWDBoLUtBQUNVYTJ5dU1oYTdZSHZkR3QtTzFjS3o4U2ttX2FfWFZtWWR3cllyY1ZpQmUzOUVBTTZsdkRCUFh4MjIwMUZmc3FWZmVWWmR3RC1Oc9IB-AJBVV95cUxQUHlTbHVMa2E2TERBRm1ibW5qRk9teGlIUmpoQmtFUVl6NnNMaEZsZWtRTllZWXU0TUphZW9iVTVPdkc5eWtkNy1SbGl1NFJzQnY2blVqWTR0MDVzLXR3UU1xMGZHZFlSZWdoeXpDN3NpN3BLZGx0OVh6T3l4UFJMLTA0dXg2RmVXTkEzVmZBZ3RaVXQ0Wm52MU9GeFNOeGI5YXJGUHZLaWtjNzluaDgyX3VheDVRcUtCaDcyV1NHajVtb21ZM1QyNWtjSVE5QkoxOXV1aW5EZmlidi16Q0ZFczZNZVhZM3BEVTZUMG5DcDMzemFyV2szdGN2dzFfZFdPa1lVSUtnSHctS3NfR2gtT1I5aEFPZTkzdG83Ynh3SjdvMnQtd3NMSGMwX0dCM1Z2cHZTZnJHcmpvZFdnYlBUOFpZT1RDU0xKM2JqWGFVRGJrYldTU1NOSnNTbV9UZzg0cFVQZTNxQllndzd3R2hJa01OOWoyd210?oc=5",
     "date": "2026-12-10"
+   },
+   {
+    "t": "Koyal AI Founders Honoured In Forbes 30 Under-30 For AI Filmmaking",
+    "src": "Rediff.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnpGRmh0X21LU1dzcW5JelRDb3ROdk5wbWwyZXZHVEpiV2dmanh1SHQwUF9rQS1venFHeElXeUc3TTFGOTI5UVdOWEFuT2l5OGJRV2huUlZRc3dqa3ppQkQxaWdwY0E0akYzXy00MGdaM0NJSXBhZ2tiekEtWDhVb0J0QlhFYWtRdDI4S3l1LVp0Um9NaFFaTWZSOFgxamtLX0R6aS1WS0xWVVp3ZjZSOGh1Y3VjeFJNeEHSAbwBQVVfeXFMUFJWbF9HbXNyWEZzVFhNUlNjSUljTFkwbUFCb1FTcTdIbWdrdEtZdDJLbmY1WUx5RnZuX0tOTzRpdzZmdTBLN3RLS3UtZmdMUXBtRTlNdjAya3pnd3JlNTBDRkZNR3ZoaHZPY09JWktSWXhkT2NKa0ZmS28tdHZFaXI0XzEtODNaVnc2UlhaVUZwaFZWMWxfUlp0eDdEaGx5N2l6OUtRLWxMOFhPenF2N1NBcVEyX2dhSldEckw?oc=5",
+    "date": "2026-12-11"
    },
    {
     "t": "Madhuri Dixit’s son Ryan Nene’s AI startup gets Y Combinator backing | Trending",
@@ -33,42 +39,24 @@
     "date": "2026-12-05"
    },
    {
-    "t": "Trace Finance CEO Bernardo Brites Joins Forbes 30 Under 30 List Following $15B Volume Milestone",
-    "src": "FF News",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaV9lSzZZZ2VGck9MX1Q4ZDZrU212Z0N5RkdyUk02U1I1cXRqRTZtQ2YtaUNnRTRQOWZ5X3V3d0J6ZkVCdTJWQ2dkdnRmYUo4SXdCaEFjU3RsYTh2ZnpiLTRUcm96R3VmNUtWRVZOb0o2aHFmN1JOZmUxSkNzWDZTbVdZa04?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "t": "Madhuri Dixit’s 21-year-old son trades Bollywood for Silicon Valley with major AI breakthrough",
-    "src": "IndulgExpress",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQXRqYW42SGg2UUQ0UnNLaHpDbFk3T05kWkFsMXF0SGJwUjhLb1NQQzMxSWZrSWNCWjEyV2tQRTVEU3lmTENFa1NzT3ZJZXlmRTVFTzVMa1hqUWFEaWQ0UUFWSEhNS2dURUFHTHExYl81OElFVXVXTUZYRm5rSHhuaTl4NWRiNUwtTF94NkRweXRFYXJGX1dORGFaRXBrb0xWWUdQWld5azc4c1FtSHVmR1NIaUVSZU1aRUJ3al9UemVObnF5aU43UWozcTZBRjM1UUdWWkRtV1NPZDRVZzVBeFFHN2RmOTVVclFWMNIB-gFBVV95cUxQTlhhQl9kVy10WU5kSldLbVFzVWF1OEVmM3ZfWVVqdWhVS0VNMHNhYlFHdW9HRWdBak5Wdngtd1dwVmZxMG9FWW5TX0w4VlNIbl9yMnNpSTdlN0hQM0VCWW1yajRkYW1GSllBZXZSeWFya3dTMGx0aDhpQW1TdzM3bXpWaXlheGJ4WGlaakZ1Rm92b3ZYaXh3RS1paDlqbkdPbnYzckMwZ09pOWt4RS1lUThGWnBPMHA2NFhEcnk2NVVmMjI5UjhYaFVSckFlMU9pLWNnQllOOXQ3Z0lHZzY3bFNqRGZVcmR6T0ZneEllR05yNlFld0lZbTF3?oc=5",
+    "t": "Madhuri Dixit's Younger Son Ryan Nene Co-founds Y Combinator-Backed AI Startup Interlatent",
+    "src": "OfficeChai",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOME5ra0xJX1M5QW96QndzMFc3SWRCQmZ6N3owMW56dXBOTXJ3ZEpZVWFTMHBPVTAzRk84WEw4U3E0bnVxX1BiWklmVzAzSkU0X3czMndTNzVaZ0pzdVZ4TkJUVDdmTjFyVjg1MjVmSVZFVzlWaWlLTmo4SmZXZ3NJYzNaaHhJMFpXV2lLaWxubC0tMUF3RjFzaHNVVE1FMVhVbGNSaGNHdnJlZU9yNlk2NUpyNzk1YmdRSVhVcEZ0aw?oc=5",
     "date": "2026-12-05"
    },
    {
-    "t": "Madhuri Dixit's 21-year-old son wins Y Combinator backing for maiden AI startup",
-    "src": "India Today",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0NZVl82ZGw3MDBHQkpiSFZLdTlDRVJEQ0pCaF8yN3h3RGtFT2hkRE9hOXUyOFpmekozeVA0dkVqVmV5VG41bXZWLWF0OGJ3ajJyaHdRM2RSMjA2X1RxMUZ3RzRpdVh1TE5oaGttTU80eDRfbk80al9DLTl0eWpiekNScnphQ3paWUplVUN6RC1WMXQweTZnVzlLOU9yel9VWGpkVWpsTy14RGhoT21xRGlrUVNJX1VzbTNCU2p0LVFNdVg2N0pEWVRES1lRb0tDZGFwdXFxR2pFYVl2LUHSAeMBQVVfeXFMUGF3NEN1MWRyMm5id3ZGdzh5UHJSUUw3Y2dnT2FDTTc0QUJuRGhpWFh0UjJFXzhVWktkc3ZicUFPczJSbGs1UFF0LXNxbXRQQzZraUlNczFVYzNPWGlOb2RTYS1SY3hxZlZGdkdkdm0zRHJLeG9pNGFPY2tPWmpKWW4wRmpTRG1GREEwa1c0SlgyaFhHSDVOT2pDRWwwbHQzamZaTkphbTBLLU4tSkx0cUMydEg3cVVlNTlERTRoLVBoam9sN2x3TnQ0VHhUb0FGMFZQTF9pSjV0RDJKVWZHOERXb2c?oc=5",
-    "date": "2026-12-04"
+    "t": "From Shark Tank India rejection at 19 to Forbes 30 Under 30 at 21: How Himanshu Rajpurohit built...",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNem5sS0w4Um1NZ0ZlclRCMzkyYjRPYUxsME5COGtDVVN6T3hDNUt5UzR1X2hQT291dFBrZExVQ3dsM2xPSEJpbTh1RU01bFh3dXdib3RCUHNjM2tVZC02Z3g2ZnlORURlMHlJRVVkU3lwRm1TMllFV2t1VWw5dDgyeF9SZ19PTGd3YVU3b3NVLXZYYXVMZ3N3REdPZWhhb3BmNUxYbDIyS3IzRE5iUmY5RVBhMTRTNl9qUkFkS09xUzhQQ05XVnBRd2lhLXV3YXNqbF9lT3JkVGdsVngyTzdzd2tUODhhSWtRWVVhSTRuNmtRTlV4bzU1ejRsQ2xHQlXSAYQCQVVfeXFMTnFHa1JscDdZcFY1QUF0NzRIM1ozU0VaMTZsTl9XWGVlWS1rMFJyQlhrNHUxYkVtQUo1dmJ1a1pPS3Y2ZUlsZ0Y0TG5kQk0xVDBvTGkwWUZKNkJaWFN2VGl1TVBCdGpYa0VjcjM5NE00cFVvaFJMeVhqdV81RFY1akVsYXlOV1RsQlpGMGlQeDVnTnVLUmE5VVc3NDB3MHk1d1FWa0FDRmZEbW9XZ1Nqc2xJeVlsbXpraU53QmN3SVZleWh5UHg4blVnb1RxVl9hOURQQTBDb3hfU0FjYmJ4UGxPTzNOYjNBN1pjVHJqZW1mblU0U3FPZzZEUXRYUXVYUzZaemQ?oc=5",
+    "date": "2026-12-11"
    }
   ],
   "fem": [
-   {
-    "t": "L’Oréal Paris launches campaign with Alia Bhatt for women entrepreneurs",
-    "src": "afaqs!",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDJaWC15bVpET1RkZ2pVSng0UHk4MnhKS2tzelRSZEhxSHdNRU1MOFB1UTNPM1dSOHJSWm5ic20zNm9ybzdvVkQ1LUJrci03QW9DdnN2MFRRNjBTZHkwOFhDVWRha0dfdVFvUzlEM24tUVE5cUxJOXVxemw0SnFyNXJsZi1RX3B6a2twaDhHSUtPcU5YY25lYzI5SHd1V2c3djIxUU1Pbk1RdFI3aE9sVjhsZ09GVDQ?oc=5",
-    "date": "2026-12-10"
-   },
    {
     "t": "These women founders are making digital spaces safer for women",
     "src": "YourStory.com",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnhzak15cmN4ZEh4QXliZnJ0UzgyTnVBTHpIRU1IcHJlYS1lVjlvYjR4eWZzNGNpbGZmbmFDcmFGVlBESUN1NFhEdW1ka08wMS03X3JaaWp4YUlwZTd1Tnd3cUpjaTFnV3E0enZfOEVuQzRTUVpjMVZENElwSjluMWVfQ2FiUmFyQ0NwN1FYbEtabzc1Q1E?oc=5",
     "date": "2026-12-07"
-   },
-   {
-    "t": "Our roots are local, but vision is global: Seethakka on empowering women entrepreneurs in Telangana",
-    "src": "The Hindu",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZWQ4SnVvbEFzQ2pYVmFfbTBaOFIwVldNWDk1eUpVekJ4Mnh4NFhjal9jeEliN0pKZzNBM04zR2VLQ293eE92SUtVVWo4TU1FeHoydXBudE5GWjBPb1FmaWw1MGptVHI3OVEwT0Q1UkNGODdPSkN2aUFjNThPNWw2VmY0UElNWVNGS05WRXVfSzBmWUlBQXF3dTVHTHM5ZERWbUJnZnBueEstbjV0Q0xtN1BJQWF1cl8xY2RRUXNmNGQ5cEROMjZ0ckpaNW1aTGlhNnlDS1RYVTNOTF9aN2x3WGdZbDlHRTRrNmNWd0lpTmdSQ2h6eTRhSm1n0gGAAkFVX3lxTE5XWFpIdTVOLWZEVV9qV0hGOUlhakRwLUZDVDgyR0x6U19XR3ZITV9nMmVJWEQ2cU9MZjRWTExzbWRWZTdDdmRsUUNIYllIZzFTLW1sdGl1MElMR0VXaGxVUnJzOGk3RzRXN2I1N0RtZU1LQ25JSkNEVUpsVlRiLTNHelplbldZVmx0MWQ1NWt2M09WUVpESE4tbjZNZVFuSmVDWEItY1hxRmxoUmFUVktaRjQtcWgzWDNWbUVEMlphb2hnV1U1NGd4WktERE5NY3RzdVBGWkFrWG1EdW9XS2RnVHBQdDJQRFBGUnhFUDloRUVJbl9QYktucHhuSE51QXA?oc=5",
-    "date": "2026-12-09"
    },
    {
     "t": "SARAS Shakti Food Festival 2026 Concludes at Sunder Nursery, New Delhi, Celebrating Rural Women's Entrepreneurship and India's Rich Culinary Heritage",
@@ -77,31 +65,49 @@
     "date": "2026-12-08"
    },
    {
-    "t": "'We Want To Encourage More Women Entrepreneurs': Miranda House Principal",
-    "src": "BW Education",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXdKVHRRYWgzdkEzN0JGbVgwenhaaERyTWV3bHRFNW8tSFg2ZENfRDVpOGNyY29hMXFUeFR3OFFpdkEzbHdYSzQ1UXRfbG1PUTh5TlVrUTR4a19INDhhSENUNjlyTDNiTzV3ZnpNOUx3NzFRN1JnanlGczdpYnJ5U2IyT05pLVBBeEo2YnVkZlBCdW5sbmIzQS12T0I4VGtQU0RkTDNVTWZCVmV2YjctalpB?oc=5",
-    "date": "2026-12-04"
+    "t": "L’Oréal Paris launches campaign with Alia Bhatt for women entrepreneurs",
+    "src": "afaqs!",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDJaWC15bVpET1RkZ2pVSng0UHk4MnhKS2tzelRSZEhxSHdNRU1MOFB1UTNPM1dSOHJSWm5ic20zNm9ybzdvVkQ1LUJrci03QW9DdnN2MFRRNjBTZHkwOFhDVWRha0dfdVFvUzlEM24tUVE5cUxJOXVxemw0SnFyNXJsZi1RX3B6a2twaDhHSUtPcU5YY25lYzI5SHd1V2c3djIxUU1Pbk1RdFI3aE9sVjhsZ09GVDQ?oc=5",
+    "date": "2026-12-10"
    },
    {
-    "t": "Women Entrepreneurs to Get Global Platform at Invest Telangana Summit",
-    "src": "Deccan Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFNNMmtjMVh5S1BUYUt4NnAzcVZlLS11R3ZNRlpXS3pYRkZQSXVmRWtBS3V2bWJnX2N0SEo2RTMyZDdBd1FkSTZOU3ZxNGRDV1A2czZJR2hBVnRsdW12NmUtQWxaWmZYVUV4NzIxLThmdWI3MlRNbVFlWTZwUXgwYkRfeHphYWszbmZHaEpxa3FVeUtJLW1DYmpvbnZod2NwSnZEYnpFbUozMVhEc1oyZWhmTnR2MEZ3M0NJNm9rTlA1YkRxSk1qcC0xUGZrLWR00gHWAUFVX3lxTE5BNWNlcFF0UGNCdE8yZnFGdkJmcFFTZUk3MVlCMGtiSFZKbU02NmpjT3BULVRmWFJXUEllVU9sQll1dm5aRktpd2dDN2hsZ1hvR1lPb0pudUVqRWNPdnJqanJETmV1cmxVS2I5SGhWcUNVRVdkeVNsalZSSm43VlkxZlM2clN6ODRSM1V5dF9MaURqQmdKdkU3T1Vvakw0MFdQQUlPYjJlYm5BVDRUOUM4WEdGTThHVTZVNElhZlBKLW9lWlV3Z19faG1tbU1CSHRwQ251cEE?oc=5",
-    "date": "2026-12-03"
+    "t": "Neha Bansal of Lenskart tops women founders with ₹1.2 lakh cr biz valuation",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb1hXUjRVZ3UzVjlEclh0S2tVMF9HR0ZKc0J3VWNVcEV4N2ZSQVNvZVU3Q190Y0FZZy1UZURZdVBURFFEeVFMdUhhbDJvSnN4MTNjODR2VlRfT0Z2LVRyeDFtMTJPTE1kUktRa3RFZkhoYWU0WUphU05KMk52bTdiV2E4WFl3bEttYWlIR2ZfckhUNEtiUmlWamYwNWRBZkVjYXJMbXlhdzhmaWFKdGZSUkFKcVNRaGZNdEFqbUc0b2xybjluN2V2LWZEUmZtX1ZKNUFNUXR4R25ITVl6NDR6dGpyTHYycTc00gHuAUFVX3lxTE5FZElBOHhJTTNXSVJZVUoyWG9sb3VkNVloT2ZxbkZMNXUwczdGbUg2MWxFOWh3SEdIVDZITVVvdVh2cnUtYkEyS0d5cVhvWUdUdDA1Tk1ZWG16TDdQeGpiam85RV9iY2d3TXpmbko0Tkg3U1RGRGpFNzJPcURjc2dUa3JmZTJXYjE5VnJQa3VSd2o3YXM0eFBhOUFkNWVmZmIyNkdTaU9wSlBTMDVLS1FLaWJ3UmU0T1lpWmd2LVhaZnlQcVpOQzlsWkNSSnJMYlpJa2ozWlBWcVYyZXRIa2UzeXdCNklWNnNPMWM4cGc?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "Platforms help women entrepreneurs in Tiruchi navigate the world of business",
+    "src": "The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUllwT0JqRGFlaFpyS3JIaGNSVWo1cjNWSThLeW9mM0NKXy01dVExcXZnaW9uemgtcWNWbGk5UmgweVJhbW5zWXNxMUM4V3ViQXZQbFN5WVRVUkxnZ29YNDRxTUFLU3lQSzY2LW45RjJqNzF2VkhtMkphVG9ZSzdtZTA0cTkwX3VRemdNWTEtMlM3Wm5RZXJ4eEQ4YzE4aVZWWGdSSW9XbWtRaVkwcHk3MUMwdjBJM3hyaXF1MFJJaS1pTnlpT2FpeWg2OFRWVzlha2pzTXhZVmE5QmtMRTU4VzVB0gHoAUFVX3lxTFAxWXBSTVU1WGJUNllnSUoxWGVURDA2S1A2VFNkSGkwWExnZTNCZG1WUXpjMlV3bTJ6ZzhHejJMTnk0MERaUTVlNUlESXR1OGx1Ujg3NGR4UENqdEZNVkJFblc4TmhrWWVMRVNEbG1zU3lJODJadzAyX1dlTEpmSGhBYjVfZXl6TXpZT0hwZ2V3RU5OVFB5eV9YLURiM01SaE5DRzNVU0ZPdHF6TXJ2MEpkTV9zeXRqeWxtSWdrWnoxalljdERKeDB1RHl4NkJxNGpQYUY5Z1lpOS1vZlppN1VHcGhKdEMtOVo?oc=5",
+    "date": "2026-12-10"
    },
    {
     "t": "Bulandshahr: Smriti Irani encourages women entrepreneurs through lessons on funding, skill development, mentorship",
     "src": "ANI News",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdkQyX0VvWTVGRXdHckV4QmE4VW5wdjM2OUFCcmtfMEdFbHdDUHBsdXlxSlVzblZXdGJwX2REU3N3UkdSY3ZSOUV6ZEp4RzRDeFpOelNIT3JVaUhIVDRxVy1ETzhVRDJMZTFmNVhicXZSMzhGcWwydUtWZTl5QlpBbXRWYlJNcmdFZHZ3ZEY2ekZGUkxBd2g5YXV1WWx2YlU1OWxzejh0SWdjVGducHJqRUM2ZU9kTmNzd3poYVBsN05RVXFOTW1hcFFqNnF5NHp5cEd3a1JWd0hOdFVLcmdPcFE1NU52RkFmOXZoVnBRTTJXQ3lzZ0NTR20wWUxhaEFjc1M3aUlwRdIBjgJBVV95cUxNRUttcWp2bE84NHdILU1XMUxuOXNmaTd3dWZHQjVOWE9YTTJ0TXF5STBEZFNSbGY2TkQ0bERWUDIzTFE2ZDB3T05IM0dPdWZVVXZfOUxITm9KN1prNFZfTURwTFZta0pxM0FjQkpNZzRxd2w2VW53Qm5DRDF0UnBfYVlJc1RiNmthWlRTdmdGc2pmSFRnRF9IUDBxTW8xbXg3QWJsUnl3Q2lUUGtJM24yalotbTFNZjBEN0Q0THhmek1KZ0tvemdlaXg3cWZjUE5SNnV3VWZ5bS10WXg1U1BjX2Q3TjF2RGloME1MclFvbE90NXhLRzVoaXJhekE3WEdnR0JiRXVKS3RwN3NqMVE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdkQyX0VvWTVGRXdHckV4QmE4VW5wdjM2OUFCcmtfMEdFbHdDUHBsdXlxSlVzblZXdGJwX2REU3N3UkdSY3ZSOUV6ZEp4RzRDeFpOelNIT3JVaUhIVDRxVy1ETzhVRDJMZTFmNVhicXZSMzhGcWwydUtWZTl5QlpBbXRWYlJNcmdFZHZ3ZEY2ekZGUkxBd2g5YXV1WWx2YlU1OWxzejh0SWdjVGducHJqRUM2ZU9kTmNzd3poYVBsN05RVXFOTW1hcFFqNnF5NHp5cEd3a1JWd0hOdFVLcmdPcFE1NU52RkFmOXZoVnBRTTJXQ3lzZ0NTR20wWUxhaEFjc1M3aUlwRQ?oc=5",
     "date": "2026-12-05"
    },
    {
-    "t": "BRS women leaders celebrate passage of Women’s Reservation, Delimitation Bills",
-    "src": "Telangana Today",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeThZMXo5ajFMZG1vbWV6ZTdLZ3B3cUp1cm5lYURFVzNxYm5FT1JWUFZhTkVJTnVJZWFrSFRXTi1BcGRvYTNpZkQxWDhLSzlfUF96dHc2S3llOFFSQjRJajJ3eFd0M1BkSVprSGRsd3FUTE9mb295X1hPSnpOakhQa3lDOWFlV3FsNlBJaG1sTnUwdF9RLTJ2cGEwZ25OUFphaFhMX1NR?oc=5",
-    "date": "2026-12-03"
+    "t": "Watch Truhina Says More Capital Must Reach Women Founders",
+    "src": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcV9TOF9pZGk4a0x5enV2N01WeTRKMXlLaVRnYm82cnV4bjJPdGdyY3ZmTXU5a3ktYmdhN0dyeWd5M2pqU0tLQ2E3RlNySTFMaHlXNU1pWHRpYjBqWXZULS1GMkpCRUVSbHI5LTNDSjFWUzVuY2d4NC0zQzZYTVRITUdoWDdDNU5aS1pQbzdOYmRUUXZ4UC1ZdTBBbDd2Uy01M05tc3dzMDV0QQ?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "Neha Bansal, Falguni Nayar to Ruchi Kalra: Women entrepreneurs in Hurun India 2026 list",
+    "src": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUozUHlCNGdYVU11ZGZDTmlEa3doUGdiV0NtOXpKOEtPTnVLY09INTg2MnFOeGdxdFpKSmxaSjNqX0VvSldwTmRwdWdiWk9GZTgwU3lzUGZibG0tRGh5NThja1MyamVEbndBZV9EWkFoM29sMEN0Y1FXUV9jOE1BYnVUZ05TNHlDQld2QVVNWUNEZDZZRFZDN0hScmxYQnNGR3l5N3pTY2JqT0NOeHB6eGZQVmRDMDlyaXBpb0wzbEZNeDdqWXhvUdIBzgFBVV95cUxOdUVVbmtaTEstNFVjam9WMWVYNng3a3EwTUI3enlBeTk1djdEVkYyeDQ5OVh3VzNZSndPOEl3dUIzTnl5SGVKeXNwS1cyUGlqV1NTZ2FfdW1zbHFFMzZGU3gtamI4UDIwX1RtZzVfS2dlN2tVRlFqSkZSYm9ZcFI2ck5CMWFPMVZfajhxV1lKRjRRY2o3WHVieUFudkI5RGZ0RFRTaF9GTW1Gc09oaDNhMUhBT2RYQm5QM0dpWDkyUVpzQ1gzbnYxNXEwUXFXdw?oc=5",
+    "date": "2026-12-09"
    }
   ],
   "doc": [
+   {
+    "t": "Resident Doctors Standing Still on Combatting Physical Inactivity: A Cross-Sectional Comparison With Smoking and Alcohol Counselling",
+    "src": "Cureus",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM0xNSTFmM2ZtZ21jRzVhR1dhSUNSLTJ0MHV5U01JVTgwZ1U5RDg0ZzFqc1E3UWdJb1dvZzh5MzIyTUEtWVBqNzNKQ2tfeEFpT3c3eVplSFN3YzVnSWtjSldDZHJSaEFqbHJCOFlfeTAwbTdlM0Zibm9nMU0tT0JVYlhvcG5jcG1GeHEwaTBaaDVUblZTNXQxTElJbDJaMjJ1MnA0aVVOSEllZDJ6anRMY0xQT2lVd1hJMjJrUjdCM2oyV05xS2NwSE9rRXBRSnBWZFdnOC1HeTVCTTA1Ykp0WFZEQXoxcVN0VVYyRzBzNDRocVh4bkZRX3VxUDhZOEE?oc=5",
+    "date": "2026-12-11"
+   },
    {
     "t": "Doctors increasingly order simple blood tests to detect Alzheimer's disease",
     "src": "News-Medical",
@@ -115,16 +121,16 @@
     "date": "2026-12-10"
    },
    {
-    "t": "Topical siRNAs Could Provide New Treatment for Skin Cancers",
-    "src": "Inside Precision Medicine",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHgzTmk3aXVLcmw0VkhkZFNNdVhydG55bkNfVV9fTndsUWFTa1RTNnlSeFc1eFdWN0dRclZkeDhvU2hrcFJwTnhIc3ZVOUR5bFJqTWNTN0hzeXpnRjBmVG53VWRQbFBtOGlvRjhuMjhqZEVBTHliaklaV0ZmUG5LUXk3X25OUGxWNkxsbkFhbEx5WUxxZzRpUDkxVy0xV1JPeVJDdUh5LU9oZXgwRWNqTjY1TDJhTG8?oc=5",
-    "date": "2026-12-09"
-   },
-   {
     "t": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
     "src": "The New York Times",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlRZRVNBa09yaU9oNDhHVFdyeG9yZWxsYmZqcUowUEhndGR0R3BtanRUYjBWUEFiM2s2TmhZTGhHZDNwMEVDeFB2OE50YUNjM05PUGhwZlZ3UGlKR0N0VUVxQVU1anJFMW12a0lZcHJRNzlWeC1wcUVGV1JVR0J4S25R?oc=5",
     "date": "2026-12-09"
+   },
+   {
+    "t": "All agree primary-care doctors are important. So why is it so hard to get one?",
+    "src": "Harvard Gazette",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmlONmdXTnM1X3RtSWF1NWE2dlN3MGVhWnB0SjZVNFVBNnRhZHhLRkZlSmJvVlVMNjRBUkdnYUNWMG1KOTJMVXQxbnhWMmRFeFVjVjZMV0dOWXFhcFYwdHF3akk1WXYtUUZPaFVqSXhMRHZ3Tk00aHpzVDY5cjVueDdLYUlIbERGUEQ3aFBvTFpERXJEc25kRHBrQlBRMEpmc1FROGdQemhnUGJLOG5PYkpoVDRxQ0xfSENCMDdvX0JyUQ?oc=5",
+    "date": "2026-12-08"
    },
    {
     "t": "Body representing Indian doctors in UK launches legal proceedings against UK govt over speciality trainin",
@@ -143,15 +149,107 @@
     "src": "O'Reilly Media",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjhCRmU2QlFtdHJ6X1RuWmhGYV8tN0NmSTFwWVc3OGVKTFdOQnpCYVBNMFB0Zks0a1BGYUJyR2l3TUJSU040dlJhT1NKR2RtTzFDWVlXWUlZNHVuQzJEVExVQ0s3aFE5NTRobnVWaDJOZi1Vc1FaenpXNDFyY21TNk5VakszQUhNbmZZUkZjZUJVNW5ZMmY4SDJPX0U2SDBjY0FvSVJ6N3FzTVphTTlZaTJQUF9CMWlTam8za1ZaQTBNVTQ1eTJzMTRB?oc=5",
     "date": "2026-12-09"
-   },
-   {
-    "t": "Rajnath Singh lauds ophthalmic surgeon Joshi’s lifelong service to society",
-    "src": "The Hindu",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYVBJbFZQVmNHY0FVUlpRZzFNRnVhbGpXckpteDRsd1d4SFNPeHZLbUZyYTd0aWd6SmVua3Bic0tjbnlqM3pLY2RwZW5sMEx4ZXgtQkxfaWYyR1JGMWVrYUpGWXcxTzA3RGluSlkyejN1OGRSd3FydjBYUnV6NXRGVFdFQW9wNXA1V3A2bDJvbTJHV3JVcGtYWnJjYm9uMHZsSzhsNllKMVk3MUJIWk9CbW5lMlJxZTgwME5fYk1nWHlvNU9aS2I3LWI4Vi05X1VyMzZvQUJSWmljZ9IB4AFBVV95cUxPLTdkM3ZIUFZjNmh0czRQSkNOYUtvb1BKTTBXR0ZRXzl2b0NlX25NRHUxSTF6YzJDdlVxN3ZJWVh5X0I0VEIxQlhkYk1ScGNpa0tsN2tkNmNGc1lqMEhRamx5RzE2X1VwRTByMHI4WW9NMUtZOHZDY2lIT1B0Vk5YVG5vMnB0Y1BOamYyVkhualNrZjRVTHhFd2dkNFA3T2FwNWJiT2kzY3I0S2lDR2sxTG93aFVteXFHRjFsc0dpS21jQ1ZqUnBFQjMyZTFjelVuRkFjM1UzYm5aTjdZUE5lZQ?oc=5",
-    "date": "2026-12-05"
    }
   ],
-  "eng": [],
-  "goo": []
+  "eng": [
+   {
+    "t": "Collaborate, code, build: GSoC 2027 is here!",
+    "src": "Google Open Source Blog",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3FaRmtteEJmX1VfaGtfUHJxZmYxVGtqSE1VTXRjYTAxWUtvdWVxXzkzRFhsRU9jUmxsUXBwOVl2QlFYYXZLT29wbk9pR2tlLVo5aVozcHFEOHZqaXNtZkV2eVIwR0IxMVFuUUlpcVVHODRWbGtSN25McTNLaVBDVVRnU2h1XzFTamQzMnQ5elBkZw?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "Linux Foundation Launches Space Grade Linux Foundation to Advance Open Source Software for Space Systems",
+    "src": "Linux Foundation",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGZCZVV1TDR4aFk5UHNUYW9yVVNhdkVOd054X2dxWGhUVk94T2RfQXJEWTg2UkRsQkNBQk1Hb3JacUZaWjF1OG9hY183RUtmRG9yc09BWUlFZ21mWUdvelFrT1hrdlFXdWc5U25xeVBSVEV3U1NXU0R3Nmh5R1VHUUY2ZG1lOXBkeHVlMDJUSHM0bVY1SkRUaXRvaC1CeFZja0VPdmNyLXNFQU5DUGdqUWNPYjlDRTVGMmdYZTFIcTBPa3BfRkNCU09qdGl2Y0xkMGxwRXhYVDJPZ9IB6gFBVV95cUxQM1BBRy1VV1F1Q2ZCNHlfTk5CSVdZODhyLWpoQ3BhVWx1OXJjSFRGV3JHcUt6c1RJNS14bHpkRTdUd0QyWDhVX05yWEozWldGWWhGWE1jWmpqT1VDUjFzQmJrVDRvWXd2alUzQjNyamd3bHprcVVIZjlOc213ZmZULU5fa3ZQaE1Zd3A0WDF4elBVT1dYZ3hoUG9fV19jRDk3b242WWRodEtoMHBBRVU1ZjVUUDg3M2M2dkFOOXpKbVhTNk5qRmVqVjRlcnM3UFhVWnUyczd1dkl5R0NFWnRGb000cjMzdC1PNHc?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "NIST updates 5G/6G open-source testbed automation tools",
+    "src": "NIST (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDlNRS1BRUZ0aHRRZTZydGlXa3ZDd1VKSklDR21tUEIxTzZhbVNMaEc3QVJXZE5BTnMzc0MwNjYzcUJMVkdKQWJ2NDIyTTNwSDlTNE1ldlItU3pUUDhRRTU5MklIdDlSSms1X2RGX2hIMnhyN2hJaVR1TDNyWWx6d3RNR3Rxb0ttS1ltOHRLQll0XzJuc3lKWHUtT05RQTJ2QVE?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "t": "How secure is the open-source code powering India’s digital systems? | Explained",
+    "src": "The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaDJSN1RnX1dWRWVqSDhzbXRQeGVtTlI1b3g2T1doSWJMMGlKY3BvOC12ZTFnTnRsajRka21Dbk41LWkzRElaZ2FiZnlSOW1xQkNQMlEyNGFENmlYMm9OQ0dwVGlvLXdPWW1TeFpWOGZRcVFaamhWUlBGU2Y1d3hsUTA1bEVYMDFIMjNTY2ZHbVo5UEYzcEZqUzJaenctV1h0MkZ3YVU2UFhMRE4ydTJfc0NmOG1mZVBILWNJUFBBeFh1cUtVbkZWd3p3S3JCYWh30gHXAUFVX3lxTFBwSGlQTk5lZ2tqY0tDT0FSaXh1SllmQXQxY0hQVjhXMmhIckdmdjVDOWVZWUh1a0lUazZFcGVuaFk4WkxDWTVTMmlnbEQyU2hxSXdNNEhtRXVNMHpWZTlfMEdJYzYyeXltMEFTYjBlR2IzRkR4a3BXLWFXZTRFYkVVX0tta2hRejZaN0pGQTdkVTg0SWpFeWJ6blBBNklCQ3hCTVM0TFNDdTZudzRuT0VrUkd6ZFIxb0J1SGZSTTRsbXdHOERlR3RpenE1WkpnSVV3clhlbjNj?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "t": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+    "src": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnItV1lkZTN3QWlOcVNjLV9KWGtCM2ZRdm0tbjl6azBScUhqajRHWlZCbGtRaDdQQTZkelFub3c4a05zX3duQUVLLVNUd0NfWjk3MVJSRjVSYzRpOFpzU3V1NmdtdlJFQVdLLThaMWVFUENoUVNEYjNHV3RMSzRYRW4xZ3o4MEpEUGVtc2VQdnBZNEHSAZgBQVVfeXFMT3N1U0xFeGNWT1R3Rm1aMnpERmxyT0tjUnctd19RLURWZm1pcjJPNVlSbVBybS1DQ3lmclBIWVMzRmN6VDVwWDBIcHN3LWxMTXlNSGRCWG00UldtNVk4RlNkMUEzUHdPQ3lKZ01aOU1TbTQ1RGoyZGhVaElIUU10QnVXTDlaSm5qdlVHa0ZOREQyUnB2c2Vab1g?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "AI agents will run more TCAD simulations than engineers by 2030",
+    "src": "R&D World",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SVVVxaWFiakU4cUFPZEhhZUdFcU5ZXzloZ0N0VTdHM0FCdjI0Yndudk1VR0VhQnBoc24zMHhEaDFrWHdvd2ZLRXZQcGl5Q1doUXBlZUlPcXFIeTRGVHltMDg1TTU4ZGRBSWlZcG9fVXpsUktNUzJkaVFTeWQ?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "t": "Scale Partners with Google Cloud to Bring AI Engineers and Enterprise Evaluations to Gemini for Business Customers",
+    "src": "Scale AI",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EWF9fWlFEemdFUnpPNEM1bjA4ZlhMUDBWbndZU3VIdm5SbGhCN2xxQlZZY08zQS1abWowdlJ3dDltN3ByeTVGeFJjeEtrM0pJeGZSZUpMUGd2LVVvNmJNa3RibVd2NjRNQzUwN1dR?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "t": "Tech Mahindra launches FDE unit; plans to deploy over 2k AI engineers",
+    "src": "Deccan Herald",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjRMWW50WDdFeEQzLWdtenktUEx1NUN4NERoaFJGQ0dSMk1QLThuUDltRDQtQWloVGs2VFl3QV9LMFIxNW5QV0Vra1VWMjAwNFppX3hxRW9sNG51WjA4TGV1T3ZnaFoxZFlxU1NEeTVSUHJnUXZYeTdLYzJjUEpDVXFTeW9aREIzZDNYMlZsRUtHMlJYMmx4UnpaSEh6RFhZMHotVVp2dnAzMVBCY2xKazU1d3VUcDllSldhNFZMQ2hhUQ?oc=5",
+    "date": "2026-12-07"
+   }
+  ],
+  "goo": [
+   {
+    "t": "Whats new with the Gemini agent",
+    "src": "Google Cloud",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDA4cXkzajMyekJXaXJtaDF3VkZSYUtYVkVoMG5SZWk1VWpjVk91UERfLUVLY1ZCdmNBZktDSnNfcWFzc0R0OTd6RGp4NEhfc0lVYVBkZ1Z4YXBIMmRBdlBjdTJ4cEw4eUtVM1IxTUQ1dTV0Q2E5bUtGLXlmYllpR25nT05Db2M1?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "src": "Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVlKYklHVU9HX1Jkb1dKRFFLMjJrNlZtcjI5X01HYWFjOW5UMTFDQjdwMDRBNWhTaEJjOXVNbG1jaUZ2bUhzX0kxeWNzOTJidktTVWIyMFMxZU9tSEtQUnhxOEhibmZNLUVYUy1md2l3Z2JzZE1wTnVZVG0tOTQxVjdVaUNWamZxZzZORTdGRQ?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "t": "Demis Hassabis stepped down as Google DeepMind CEO in August; Sebastian Mallaby, author of his biography,",
+    "src": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOZHZIU1JZMGtnQkhsTHJDVHdVNm1vTml6c0EyTFk0TUlZMXg4d0ozZVppbVF1bExGUFE5YTdIbnJCSWxLS0tDckxMUjYtakVYZjRqcVBpUDhTbTdCTUw1SG1MdVJzcU5TZzhkWXNKQmZvc3FuNVcwTlJ0ZzdYSVAtVFFsRVZuNktkbFkyYTZpUEoxSVdLQTFhY2pyMm1fbE9iRHVxRUYyV0NLNGhYeGRCUk9acU9UaU5fRjFHb2FwUGQ2V2RaekJramFKc0ZwSjBrMkdpcEk3MTNRUTF6OHVmY3plQjVXNXkyYVpqeWtrOGQ5WFNBWkd1MUtJWG1SdTk3SXNpUXRDVEZoWFNFMmFTc0VDc1M1eVFyNkkxY3NIRFN4UXl0eFlyb3ZpaUVHOUY2Uk9JaGNuVncxV1JJdGxyeDJ5SDVLdzZwMGxXNmVnSGF3b0s2RFMxUU1vbV9MNXQ3R0VYNHFleUtNemJfUWRzeHp0MzQ4LVFjRlJuanVUYXVoZG5DYWhWTnl4Y3FTdmpRYWdrNmQ3TVprVkljeS1LRlF6Vjlud9IBqwNBVV95cUxPdExQaFNQSGJNZnZzVnlUVDU2MDRhM1RYdnFJYzZVN1R3M2FCdHIxSkdJcGVaNzUzSjBTT2dIUTI5MmRfRFNmdi1BRTl5LVhFNkhtMzlXcnJRN2twVnRobFcyWTRCbklFSXdNdUV5NmNWZ2xOUk9PeDFaWm9sbXRvQ1dVWUNGd3EyeWFNbmhZUTdMbTlWZUNWQkdNcEp3MW5WcndzdW9reWRSb3M0RjE1eWo3MU53SFF2QjE2LVB1MTIyM25hZ3NaejZ1QmdGVGJpcWVIeE52d01hWENsVDJZVEFjWklaS1BqdXM3dzh4SEVzTHdkOV9Vd1lJekZfaExYTkRlRVZkNzRHNzhlcUhDeWl5WTRUV2JtWjVqdGZwai15TV9FakhrRk1mR2RlaDVJbWR2azJwbTV6MVJyemE0TUw1MTJJS1NrNXk1ajhELUJWVXl4TG5WSnBXQzVwSlBLNXlCenY3WGd2YVhod3lwWDVwQVJQeTVmYmhrR2g2UFFwNndNcERiTzh2dzB2ajQtWTB0b1c4bFRWcWtDZTJhV1dJZVJrZkE2eWlr?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "t": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+    "src": "MIT News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1k4OWdPcnZLNXFZNjVPNjgtRHdxdEJsMVFIbVpwOGZ0LUNlOUJ2NTZEcWJHT3NhcjdScmp3ZVlxQ1EySklaeU9oV21qZ3pkbFZ3SEp6YmlDSGMzTW53WDFkR2ZMcXN2ZS02VTd6ZUVzYWhKODNOckVKVEctRnZoM3RfeUk5YktmUTFqcDVnVk5PZzNiblh4bm9n?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "Google DeepMind Releases AI-Generated Lean Formalizations Of Nearly 28,000 Math And Computer Science Papers",
+    "src": "OfficeChai",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVRqTmhwakhFdktIX1h5X2NkYllYR0ZiOE1hbXJZMndnUHhpLVRfWS02d2dXaERUNFlkVThVcnhOZTA2Ry1HMTdIVXlLWlBTdnVzZlpOU0ZqVGlpd01hSm9DYnhQTEFuNFNfNnpySFBQbmUxX3RYSHUza2hzaFYyaWl2a2RXV2czb3lXdXpKQ2lWcE1JN21ySk5INlFPY1FWdnRfNnk0VVhlTkp4TGI4RFBERGlhU0NqTVpDS19FZnZ5Unc4WGhYbTZ2cjY5UQ?oc=5",
+    "date": "2026-12-05"
+   },
+   {
+    "t": "Google Announces December 2026 Spam Update",
+    "src": "Search Engine Journal",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWEJFazNsWlJmMVpRaVJNMURsMnJPdm04dWZqRFFFLXBMZlVNeTFjdjEydmpTNFd3MGliT3NCNGF3d1hseHNVT291ckFwdlNvQW94ZDRiY1E5Um82VThsQTJGZzE0T2IzUVlpUmRmSlY2Snp3WklTX09PU0U5cVNWR3pHZ2hESnV1TGl2UExOVQ?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "Collaborate, code, build: GSoC 2027 is here!",
+    "src": "Google Open Source Blog",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3FaRmtteEJmX1VfaGtfUHJxZmYxVGtqSE1VTXRjYTAxWUtvdWVxXzkzRFhsRU9jUmxsUXBwOVl2QlFYYXZLT29wbk9pR2tlLVo5aVozcHFEOHZqaXNtZkV2eVIwR0IxMVFuUUlpcVVHODRWbGtSN25McTNLaVBDVVRnU2h1XzFTamQzMnQ5elBkZw?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "t": "Nano Banana 3 brings precise creative control to your images",
+    "src": "blog.google",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5",
+    "date": "2026-12-08"
+   }
+  ]
  }
 }
