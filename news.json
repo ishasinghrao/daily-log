@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:38Z",
+ "updated": "2026-12-26T07:13Z",
  "modes": {
   "yc": [
    {
@@ -15,15 +15,15 @@
     "date": "2026-12-24"
    },
    {
+    "t": "Indiana Soccer Academy Founder Ethan Hunt Named to Forbes 30 Under 30",
+    "src": "Building Indiana Business",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEkyMFNKN0RHSUxlS2tLZk45NlplSHNwOXkzWlhJZko4azZPbVFTcWNsSmJWTUNNSVpDN3JnaXczaHBYUFJRMUxrWFYyWkVHUGMwYjB6R0RIdHMzdy1pWE1YaTBicGEwYmxHTl9OenJuZ3hjZm53emR2UVJaZUw1UnpUcDF4MXI2MTRyR1Qxc2UtMHFQSnR0S1pVSWEtbGFWZHlFVWZfb2R4dDFwOEYwaDBn?oc=5",
+    "date": "2026-12-19"
+   },
+   {
     "t": "Ireland can produce Y Combinator founders, can we keep them?",
     "src": "Silicon Republic",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2lpa1RObnJ2aDVMaThtX2NhM0NVaVk2bzNrZk94REdic21HMmdIbVlIcHpDdHNOeU41RTFWZGdYdEFPRVE1VVJIdjRBU1BuRGI1R1daOG9qc1V3RTlJeUJrZkd3bXhLdHI1bGg5SV9TcHU4ano0R3FfMHF3dXlXQ0ZyWUg2YkRNUVY4cGlwTkRQb0UzdWVYbEtmR05LSGVHYVE?oc=5",
-    "date": "2026-12-24"
-   },
-   {
-    "t": "Three pivots, five Y Combinator rejections, a ₹57 crore seed round, over 25 crore AI-powered calls in 2026 alone - and a founder who has never coded! On Young T",
-    "src": "LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT2NTYm9BVlRVWEo5bDEwRXMteU40Y1RVM0ZITF9fSUNxYS1qS2pHQkQwY0RGamRxSU91T2xvNXFkWUpMTzBBZV9fN09BSjZDbjdDS0cwLUlGYnlMMC1NbGhJR1FMX1NvMjNMV0NXUWtvVEhwblVXUWgxVXRQNzNfQkhEOEQxaUlOaGMwNVp2RUdFSTJkVVFDMnFhcVdHYTRycUxxbXV2SGUwVFhzdHBJNTJlNWhfaGs?oc=5",
     "date": "2026-12-24"
    },
    {
@@ -53,22 +53,10 @@
   ],
   "fem": [
    {
-    "t": "Rani Durgavati Mahila Sammelan celebrates Tribal Women Entrepreneurship at India Women Trade Fair 2026, Bharat Mandapam, New Delhi",
-    "src": "Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZWJ1ci0yeXdUNll5V3R5Q2ozQ2FHWm9FUVVtRm9RZ0k1T2ZTYzB1MExWeDNoeDFHWjBOWDFabWJDZ1RHUTRDNVB3Z1NoVzBNYWtFd3ZST3BVRGFwMG9CcjAwTkJSRGFjbkl6ajlZZEVpS0F0enRQZ3FB?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "t": "Women’s entrepreneurs can benefit entire communities: VP Radhakrishnan",
-    "src": "News On AIR",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFRHeVc0dmVGQWJ0Tk9aVUZPcVpBUUN0R0t6TjVfbzBuNDVnRFZTaHROWDloZ053Y2JMVUNjYkNxVkFOOTIzcEdNN3JxWmttd0hKS2RuY2tSb1NVUjFZZEttMUt5MlBpanF2OXpabnFMeHdIVVBZdE8yY1JuSklZMFhjYWtGQ0haOTMwaExXQ3hZZUdfdXJCWmNB?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "t": "IMFA Sakhi Seed Selects 22 Women Entrepreneurs Across 11 States for Grants and Mentorship",
-    "src": "The CSR Universe",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNazFIN1NHLUQ5QzRYNFk1ZnBMVVY3TjNsSlhteGNxYUp0a2lRWnF4MU1MSmc4VHJKNWJPNEJxQkZ6Z1JHaDh5WEROQi0xWktLQi1KRWdQY2R0eUFnOTg3VGF3Rlg3ZUtuSHlIVERBX21JUGJZTDdiczhGMkxxNTVSWWJlU3RkT1Q5X2pSWWJ6OGJnZzVDeEtWc3JhT2g0Vl9hYmEwTmRKVXNhSzM5aFJ6U2xNcXNrNDN3RTIxUTFkRl9rNXc?oc=5",
-    "date": "2026-12-24"
+    "t": "These women entrepreneurs are building businesses that empower rural women",
+    "src": "YourStory.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXNIZHRDTHdIQWUyVmoyYTd0YUV6Ui1xQzhDVHZkVURPbmpPTEViUS1veHRjcUhNaFNFOUptZWJXUjByd2hPb09YWmpIclZNOVlUTnlrcTRTNEMyNTVOQ2h4WFhBNXZTTG15SW1RSGRXaGlqTWd5dEtyNkhoZnd4X2xLcVVtV0Jzdms4ZFotdHJOamJOWGdIWnR3SGdoUjRRS0R1ZzRZcXRVRUZ6QzlTcHQ2dw?oc=5",
+    "date": "2026-12-23"
    },
    {
     "t": "Women Founders Are Competing On Outcomes, But Access To Capital Remains Uneven",
@@ -77,16 +65,10 @@
     "date": "2026-12-22"
    },
    {
-    "t": "BRS women leaders rally behind KT Rama Rao",
-    "src": "The New Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNENJUTlsMXR5RkE1QWNHSTdkUkdSaHNhc0ZqQUQxWjJrT1BRQ1VnZXlaZE83Sl9sdi0zQlQ2dmZUNURhRncwbnQyT1dRZWZWV0ZWMHNYdThSMzEyWkdydkRDUlNRSXNkejVCSmw0SzIxLVdjYjJXTllLekpSWTcwU2NCX2tHMTM3alNEQTZNSVFPNkVmbm5uWXdmRDFuRTBHNDgtdHFad9IBtAFBVV95cUxQX0dvVF9OVDFJdjBCTVZZS2tqWHQtYXlJMXJOdmdBbTd6ZzhoNkpINEJmRU1BUWV5TVI0cDlQbE1rbkFaZkg0M0lPZWdWeTV3aVBYaHdDa3FKUVRxWkotTkRzdE5RZ2Q3Y01ndGdWUTFPay0zUjdaTXl1U2VFV01lYUF1M0ZoLWp5RzhkTGdTUHVnbkJ3aXVtVEFVVVJnUFhUTU96UURieExoM0FiUDJGcGNCZXg?oc=5",
-    "date": "2026-12-19"
-   },
-   {
-    "t": "These women entrepreneurs are building businesses that empower rural women",
-    "src": "YourStory.com",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXNIZHRDTHdIQWUyVmoyYTd0YUV6Ui1xQzhDVHZkVURPbmpPTEViUS1veHRjcUhNaFNFOUptZWJXUjByd2hPb09YWmpIclZNOVlUTnlrcTRTNEMyNTVOQ2h4WFhBNXZTTG15SW1RSGRXaGlqTWd5dEtyNkhoZnd4X2xLcVVtV0Jzdms4ZFotdHJOamJOWGdIWnR3SGdoUjRRS0R1ZzRZcXRVRUZ6QzlTcHQ2dw?oc=5",
-    "date": "2026-12-23"
+    "t": "IMFA Sakhi Seed Selects 22 Women Entrepreneurs Across 11 States for Grants and Mentorship",
+    "src": "The CSR Universe",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNazFIN1NHLUQ5QzRYNFk1ZnBMVVY3TjNsSlhteGNxYUp0a2lRWnF4MU1MSmc4VHJKNWJPNEJxQkZ6Z1JHaDh5WEROQi0xWktLQi1KRWdQY2R0eUFnOTg3VGF3Rlg3ZUtuSHlIVERBX21JUGJZTDdiczhGMkxxNTVSWWJlU3RkT1Q5X2pSWWJ6OGJnZzVDeEtWc3JhT2g0Vl9hYmEwTmRKVXNhSzM5aFJ6U2xNcXNrNDN3RTIxUTFkRl9rNXc?oc=5",
+    "date": "2026-12-24"
    },
    {
     "t": "‘Udyami Kaushalya’ fair showcases products of 50 women entrepreneurs",
@@ -95,18 +77,36 @@
     "date": "2026-12-19"
    },
    {
-    "t": "Vice President calls for greater market access for tribal women entrepreneurs",
+    "t": "Womaniya on GeM: Expanding Market Access for Women Entrepreneurs",
+    "src": "DD News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQjVUV1pNbEltcE8yQ1RHV3ROdVZkWVAxaFFEYVhnY0E2UTJraG5VWVh4MzhKTzZaRldZUjlsSVBQaDVnYUV2WE9FcUhlc1BBTVRyWTRaTTlWYUkyY2FnVERDaEJFYXVaN3RUMHVlendkU3hKb2NPWk1Xb0pDWWVWdTdtVmFWajRHMjlfc1ZZOXhsSGc?oc=5",
+    "date": "2026-12-25"
+   },
+   {
+    "t": "Delhi’s ‘SARAS Shakti Collection’ Pavilion showcases works of rural women entrepreneurs",
+    "src": "The Statesman",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbVloenJOTFptd09VOElhSGwtN3BJZ2duUXRwM19ZeDBiODRPZktkLTZxcFZNVzhQaE9EX0FlY01qNjlXaElZWEh3Q19Va0xWMlB5ekF6Yy1jOGJHN01JLVY0OXpYN1RfMVp1NENPLVdLQ3V1a3lfWlVrLTE3OTMxUDhHUm5TSHJCTFBrUkpqTkhGUmFhR09NTE5NWEx6Z3kxa09EbEREUUVLTVI3X3h5djJhb05tM1prNGF2ZTNSRXhRanlmU1BsV3hMcHN2V3JyRjVaQzJJUFdHUdIB3wFBVV95cUxPT2tpR25WaVE0N1JIZzlNNFVIM2ViY2c0aEF1UTNGZjY5aWVZMWZWUmhMSnAxOGxTdnBZMDVQYW12emFXRHg2a2xRRWVhSzlsY2JNR3JiR1ZJN2ZXSmdMWFRxMThvTE5TOGlTaFhOYWE3U1A0cWh0SDRfU1I1VkNvendidUZZX25KaVFIaDhCN2lDTE9tX1FtZ1FURWxydExQdnhwQU0xZjV4bGRPel9wY3FNYkg5bDgybzNpOExjRjBHYWI4cWV3aUNqeUc2TklNaUVSYnNzNkxESVpPWlFZ?oc=5",
+    "date": "2026-12-19"
+   },
+   {
+    "t": "Cong women leaders protest against ‘oocyte racket’, seeks debate in assembly",
     "src": "ThePrint",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb0xNb1gwS05fS2NkUHNwenV4MUwtUl9lOV9pdmlWQ0RQSHNNSHM5MU5HNHAyLU9lbWZuQW1KdHMxaFBiMHBUMWJBZmQwZVFyV2FaSU9tRkU2VkYzQk45M0xLOEdvOXFCd0t0ZXVBeDVMUVFVY2pPTVhiRzRsTGhHejVmOVN5aGMyZVVVTkNSRGxTYlRGeHIwNnNpU2FBX3BnbHpQSy11S2VjNU5qaXlLQy1n0gG3AUFVX3lxTE5oQWVxNUEzLTJTd2VDQkVYbTVvb1Nqbjk4WHNCR2gwMk5vSDA4TlpibzBWMGFETnIwZFVFMnpIMDB0S0x3RnhmWm5sUTZMenZWLTdveEJkWW5UbUJXdGJWa014OVY0dGpwOW85enEzNnpKUktYcEY2WDQ2MS1kWW9pUU9ueDFSWjlacGpBcFRtRU03d1Fjc2pXblMtY2RsNU5SWGh4UnBHdDhMemZIWUM3WW45aHE0MA?oc=5",
-    "date": "2026-12-18"
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXhBNGR1U0xuSHJiQkplei10YVUwQ0RrYkFwQWVVX0ZsN0NZZXlYU0JXZ0pkMmVaTVFlcVprdjVOZmtqNmFpRGlXUWdxblh5SXI5V0h3VlRZR29CT3RYa19BYk5JbXVFcEo0bmZRdWxRWERBTXl1NGlJQWdxRU90b2JkbUxlcE55QTNZSjJhUy1qTjlTMlh6Uk0tWHpOYTZPcHFqX3FybWVmbm5P0gGyAUFVX3lxTE9ESGdmbVBkSFVWZUVuNzExZHZTNEtzRGMwbFVrVnNVQmR2SEJEaldPT2JOZ1ZXOEpqVTdwTVpMVG5Jd0R1YXY0aVZvRE90amdjOVdlQTd6My1fcWxLX2pieWJpYlhxVm0tSkFZSW1SeWRLU0E0RTNWVU16OWkxNWc1LWJKOHYyejZ5ZDhacXdhVTk5MThYMjNSWURrbWhEUTk3X01YcUFIeU9KSE5qVHdIdlE?oc=5",
+    "date": "2026-12-21"
+   },
+   {
+    "t": "10 Indian women founders who made big moves in 2026",
+    "src": "Indian Startup News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMkh1SmRmdEo0dmFpeWNDREVRT3FvUUhSWEp3Z1E4LVFLVE52SVMxdHBFZ1o0c09hLXFtakVaVTFINTluTXpEdmctazJDd0kwa3BSdE1KVmo3WGhibEs2cFdRSWxQc2hqdmxRTEt5TDZzeDYtZXNGMkxDSXYtNkxDVm9HMWstMUtXZ255Nk9raXhlT1htblkzczY1ZnhHR3JkT1NZ0gGjAUFVX3lxTFAySHVKZGZ0SjR2YWl5Y0NERVFPcW9RSFJYSndnUTgtUUtUTnZJUzF0cEVnWjRzT2EtcW1qRVpVMUg1OW5NekR2Zy1rMkN3STBrcFJ0TUpWajdYaGJsSzZwV1FJbFBzaGp2bFFMS3lMNnN4Ni1lc0YyTENJdi02TENWb0cxay0xS1dnbnk2T2tpeGVPWG1uWTNzNjVmeEdHcmRPU1k?oc=5",
+    "date": "2026-12-21"
    }
   ],
   "doc": [
    {
-    "t": "Doctors fear AI could hurt patients, but they’re still training it",
+    "t": "Fear among doctors after AI found to abandon medical advice as patients push back",
     "src": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5",
-    "date": "2026-12-18"
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
+    "date": "2026-12-24"
    },
    {
     "t": "23.12.2026: Commandant of the AFMC Pune Surgeon Vice Admiral Manish Honwad meets Governor",
@@ -119,6 +119,12 @@
     "src": "The Times of India",
     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTURJWE5tbXZZSWEydzVEWkd4RmZPT1hob2VRckM0Z0xmY2FraWhYdF9ibkdrLVktY1hzWnk2T21QMHdOVnVKTGQwLTRTdGdOWmJTUDJqUjZkU1YyNzNaN012ZTdYSklHMU1PMkp6UGxsQjIzTjJaczR2QmlUUGVlbC1wN29HeEFidFc5VEh3REV6MFhwNlMwYUFGQkJ6RDFpSjNfQVNRWldOcDZPTTFxRXV0RVZvR1hacVNfMGpObHVUT29mQXFiTlZ4U0FhNnEzSTZNVV9yR0sySDVuMjZSQWtUUi1TV0tKdlhqNXFsWlRLOVdSSlJmcFVEV0JQODE5S2ZOeGNDcVk1TExzcnlJ0gGUAkFVX3lxTE1TQmtLRHFHTVcwTVFuSUZzdWkyb2VjRm1CNmpESG8tc2JYZTNGem92Rjc0M0E4NWlUWWhaRWQxeUxSMXVERDhEUG9ZYktYemNfVTRxemlQZ3hpcVNwSHBqamhmUFV1RTRwT05NVXc1X01WdG42SU1XN2w3c3BLeW1CY1B3ZWotTFlGMVFsV2hEUXdxM0lYRlpHdmNJUnU4Tlg3VWJtX0xUalNkZjgxOVFpMTRNUDVwRWw1YnVSZjZfZE1KZVpTUExYUjY3alJLMXVfMVVlZDk3enFEMWtGUE5Od0dPaTF6SllpaENHVlduekZNSGJLX3lieUUyd2pHbFFBRzk3eWVIMU9kTnE2RVZuRFRkOQ?oc=5",
     "date": "2026-12-19"
+   },
+   {
+    "t": "Supercharging leukemia cells could offer a new treatment strategy",
+    "src": "News-Medical",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGdXUWNSenVkODlyY0ptVVZIS01SeGVVT0h6dHRPY05DMFdhc2RVZm9aWTNqSDRDT0pEUERpYXhHeC1mSktwTmNzanlWNkZYN2xSQ081YzhIWnVBS1d5ZC1ra3VicUNMdGpXbkVLU0FDLWZlX1VodWhfR0YteFRST0JRRl9jOW5iakxiX2FFaWc5b3U2Y3FaZXJ5WkNjQmh3TDBQSGVwR2d0Rkk0V21wV1dEcw?oc=5",
+    "date": "2026-12-24"
    },
    {
     "t": "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
@@ -139,12 +145,6 @@
     "date": "2026-12-24"
    },
    {
-    "t": "Non-service resident doctors in Tamil Nadu demand higher stipends",
-    "src": "The Hindu",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUwzejdIcTA0ZlB1aEJnX0ZVeUtLVnNjU0dQTG9udDRQcU5iNUVmS3JUUGlOZnJPX19OcEktSUR1OERIUmxOV3RGa0wtZ2tIVWdjWGFIWV9yNFVYb1JvSFlXeUZLTVRhaUsxZUtrUlBwZElqRE1jTWFDY0RnR2pGYXYzRjBOdmJ3cHE4YjAwUXVMUGJfNnBXTjlQSnZwbVU0X0VFeS1IVlhnLXdhSWEyczNSOUtKTWdqSVJWeG1YUEJzTktfOS1sNEV5aE1jdjZs0gHXAUFVX3lxTFByLVhzSlJ5bHNSMUhVSjdWODZacDUwTGNPQmZPV0NxZmFWMl9mTVN0MDFRZDMxNDJRc2NTVmQ5RUExVndPd1JwdF96VzhfblFFU2JKbWdPNUpQLVhhbnJPa3hZaFFDZGRBX3RNQVFXa3FudGo3TVBqLUNfeWZnODM1RlVHZHQ2ZzhkeHZmSzNmY3VwNFFMNkNGQTFJLXZqZzVrVS1fa0xqbHRqSEJldXd6R2ZVOXFpMEJSM1AzcGFMOHB6NjNFZWV3aUpEd21RSFFfYS1xZEVZ?oc=5",
-    "date": "2026-12-19"
-   },
-   {
     "t": "With measles raging, doctors should prepare to diagnose long-term complications, experts say",
     "src": "CIDRAP",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaXZNNGFBbzNRaHhFbTVDZUFUOEFsTkZVU1pHZzBXZ2s2NklidDhpOElHb0VwMGFSSTBWRnB6YU43SWtMTGp0a0FQQk40ajItcXFHcE5hc0gyeC02bUVHZF92VXJNU2M1emZRUmtod240a3RpSDFKQVI3RTBlRDVnNXFlcVZJR1VXaThGU0hCZVpFanRKOEd2Nm44Y293OGl3Q2pZTWZPQ1FjN0VBM1hRSDFqaXlrU2ct?oc=5",
@@ -156,6 +156,12 @@
     "t": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
     "src": "MIT News",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVN5Y29ycG84cWlkcnRjWkRMVzc0dGlxZUN1WXE0bF9zaDduNXJYdFBteUh0Q3gxN1J4c1lrd01VRVhaZjYwMmwtejl2WjFnZmFPZjdMNXlvUlg4NHNXVUNxZEx2bm1mZVZ0elNNT1NjWVNDbmI4bVRXc3JZZGhwcWxIakxNV0tiX1hXTjN6NXJRMmFSTEY3dkJxaDFGN00?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "t": "Day 2: Understanding AI and LLMs: A Practical Start for Network Engineers",
+    "src": "Cisco Blogs",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTS1o5dUpIZEU4WGJZSmx4N2VqYjluUmdlMWZnRVVINTRqeDhZX0FMaTQ2OTh5THlWN01YVXZWSlNTQnpHN0Q2N1RRTVNVT1dVTlp2ZXpOdjdROXBZNDVwT2ttQllHODBtVTN1cFNrZ1Y?oc=5",
     "date": "2026-12-22"
    },
    {
@@ -171,16 +177,10 @@
     "date": "2026-12-22"
    },
    {
-    "t": "Day 2: Understanding AI and LLMs: A Practical Start for Network Engineers",
-    "src": "Cisco Blogs",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTS1o5dUpIZEU4WGJZSmx4N2VqYjluUmdlMWZnRVVINTRqeDhZX0FMaTQ2OTh5THlWN01YVXZWSlNTQnpHN0Q2N1RRTVNVT1dVTlp2ZXpOdjdROXBZNDVwT2ttQllHODBtVTN1cFNrZ1Y?oc=5",
-    "date": "2026-12-22"
-   },
-   {
-    "t": "Engineers create revolutionary new sound technology that could transform music",
-    "src": "Science Daily",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5McVVmTzd1MDRzei11TWFjOVJDT0JsSlFQWU5NeXI1YkhNVTNlMXpabERmQU1TQkRoMmtKQ24wV29fdG5rUmRycFJWLUMyRG5VTkZFYm1saC1fX0VnejF6UUozNDIwWG9xVXpTSlE5TQ?oc=5",
-    "date": "2026-12-18"
+    "t": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+    "src": "infoq.com",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NU29MMDllTjNVTTlrYlBoWmoxUjVqTEhjcXY3dFJwNm82aHdWaEFKNDNPdnltN2RlMFpNdG5CMS1meEVzaGlLUmtERnBseU1Sd19oM0xTTnhqa0hqUEJDeFJCQ2Q5ck11LUh3NkR2NA?oc=5",
+    "date": "2026-12-21"
    },
    {
     "t": "Open source local AI for text, speech, and LLMs with memory on macOS",
@@ -189,25 +189,19 @@
     "date": "2026-12-21"
    },
    {
-    "t": "Cut AI coding agent token costs with code graphs on Spanner",
-    "src": "Google Cloud",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5",
-    "date": "2026-12-18"
+    "t": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+    "src": "KDnuggets",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBZVdSelJJc0c3LVV2TGdydWtqNEIwa0FnZkdYVEdGNXFrZDI1ZmV1SGVfdjJoY0M1TzRobU9JYy1pS2V0QllIRWpkd1R2RGwwUXdfVVZDMXh3VEZ5eW5hbXlWUDFUa3U3eDRERkhxZFM1M0xrM2dUdXJuTzJBTjU1U202T3laYUJ4dkJHa3NJaW9YSk9PWEhfQ0pZdWVOaGVHb0VNODQ?oc=5",
+    "date": "2026-12-23"
    },
    {
-    "t": "RedAmon: Open-source AI penetration testing",
-    "src": "Help Net Security",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEE3RXB2NjA0RFJiMGN0VlJHRHFfSG83WGptcURaNXhFbjI0N0x0WlpXOWNuazZkMHI1UllsdVY0TV9QZmhBaExZWnBjOWNzQW1fbEd5QUw1clZFN3Y2S3ZGVkczblZVTy1HNU1CdmhoWWUxYUx2TWtXOFBJdnRFTWpCRnpiRVRjRVRvbDloaw?oc=5",
-    "date": "2026-12-21"
+    "t": "Stock ideas: Engineers India, NAM-India top bets by Anand James of Geojit",
+    "src": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHJQeVVJZkM0enA4S1ZVNEY4ZEgtNWV1M3JDbU5xWWRBcnVHNHE2QWwzdmhlbFUzM0xFUFkwY19UV016a3BQWW9ZT0NsV3JmaWxwWWZad1NMTXFFZEJ4UDdZQ3Y1QkhoY1F3eWtrdFBIRC1VdHJ4X0hhdG9VdUtPMExYbXYyTG91dEtadW9hVk9zTHRYcWZxYzE0SWZEb0UtUnZzaGw4NmZkZ2FLb3k2dFRqYUJJV1lTYk5YeEkweFI4VDRPb2JPZy1xMGZ5UHdwSEY2Zjl4THE3NE0y0gHiAUFVX3lxTFBSMXluX3RhNkNmdDZqQlByZmdZV1lfM3lCMEtCLThfcndXd1k4WVBxWENpbDJwelloZFE2Y3p1VFVqNE1OTVQ5Y0NoZ3FpQ0V4RHNVUVBVSFN3NjdNWUw3QV9MYnhKcjBVa3FpVmJ1LWU3M3JIUGdobGpBaHpwbkt2MzRmbkJZa1d5ZDhORklFYzhFZ3FLbUFIaWxVWHFvT0l4YkFUbmozQkUwMW1LWlhDSkxCZXNVV2RHVEdwa1dWejl6ODVNc1M2MVFuQndkNjdlMGQxYjQtbnljVHAzWlJ5eFE?oc=5",
+    "date": "2026-12-22"
    }
   ],
   "goo": [
-   {
-    "t": "Cut AI coding agent token costs with code graphs on Spanner",
-    "src": "Google Cloud",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5",
-    "date": "2026-12-18"
-   },
    {
     "t": "Bringing real-time security oversight to AI agents",
     "src": "Google DeepMind",
@@ -218,13 +212,19 @@
     "t": "Transforming raw NMR spectra into precise molecular structures",
     "src": "Google Research",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFJxSWthb183WEpmVk1wWlE5N19VeDdJbTVPSDhlUVN3MnhqNGt3OEFNOF9helFoTnB1VWZVN0NadDVBbGlaYkVaZ3QzUHJzT3RxLWlaS1E5RzlsQXI3Z1BmS01ieTVkaE5tendDZGMyYUFCODFtTGV3Q244REd2SDd2TmhjRUI5bVJBdzRQV1d4MlRYeGhV?oc=5",
+    "date": "2026-12-23"
+   },
+   {
+    "t": "What’s new in AI infrastructure and orchestration in December",
+    "src": "Google Cloud",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
     "date": "2026-12-22"
    },
    {
-    "t": "Google hikes Pixel 11 smartphone prices by up to Rs 15,000 from January 1",
-    "src": "Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNm0ydnBDenE3Vl9xV0pVXzVhU0JMaHp0SEJETC1zeHhzc0ZGbjFYaXJweTBrdmNJOHQ4d2QzdzdvRDZjNkNfdUdLc0RtVU9KUXpkb19mRnJPWVBRbkFFc1B6RDZwSW9QSzJ0MllMaWY5Yld4WmI3UE9OemdyWlB1eXBJMlk2ZXJ1V1FUbWdLQjNQNUdHY2JPNXpFdDVRZWZ4dlBjQVp0MjM0SDg2T0h5QVZQQnFDRmktMW92LXk5SGRpLVMzdVJucllnX21Za2tpMEJENzlrX0hjQdIB3wFBVV95cUxQWE9aS3djamFnRXBabmcwc2RxVU4yYkw3MGJScVA1cmlWWGtVR0NMUTktc241QXQ4cUJYX2M2V0dkRzF5MjRpMTJvUXpHMElDX24zckx6THQzNm85LTAzeUhTNG04TTBYX0Z5OWc2UGp6Q1hIV29UTnVaZ2stRy11OWpGOVY2Z2hMODA4dnU4aXFGTUVkMDFUNl9GZzctTEJ2NnJKZ2N6VnhZWVYwclNrY1ZwUDRzR3Q3enNCdjc0dXZVbXNfM3JvTGsydlI5NVhxU2tCRWtIWjQxdEpiSkhF?oc=5",
-    "date": "2026-12-22"
+    "t": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+    "src": "MarkTechPost",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg?oc=5",
+    "date": "2026-12-24"
    },
    {
     "t": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’",
@@ -233,21 +233,21 @@
     "date": "2026-12-20"
    },
    {
-    "t": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-    "src": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
-    "date": "2026-12-18"
+    "t": "Google hikes Pixel 11 smartphone prices by up to Rs 15,000 from January 1",
+    "src": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNm0ydnBDenE3Vl9xV0pVXzVhU0JMaHp0SEJETC1zeHhzc0ZGbjFYaXJweTBrdmNJOHQ4d2QzdzdvRDZjNkNfdUdLc0RtVU9KUXpkb19mRnJPWVBRbkFFc1B6RDZwSW9QSzJ0MllMaWY5Yld4WmI3UE9OemdyWlB1eXBJMlk2ZXJ1V1FUbWdLQjNQNUdHY2JPNXpFdDVRZWZ4dlBjQVp0MjM0SDg2T0h5QVZQQnFDRmktMW92LXk5SGRpLVMzdVJucllnX21Za2tpMEJENzlrX0hjQdIB3wFBVV95cUxQWE9aS3djamFnRXBabmcwc2RxVU4yYkw3MGJScVA1cmlWWGtVR0NMUTktc241QXQ4cUJYX2M2V0dkRzF5MjRpMTJvUXpHMElDX24zckx6THQzNm85LTAzeUhTNG04TTBYX0Z5OWc2UGp6Q1hIV29UTnVaZ2stRy11OWpGOVY2Z2hMODA4dnU4aXFGTUVkMDFUNl9GZzctTEJ2NnJKZ2N6VnhZWVYwclNrY1ZwUDRzR3Q3enNCdjc0dXZVbXNfM3JvTGsydlI5NVhxU2tCRWtIWjQxdEpiSkhF?oc=5",
+    "date": "2026-12-22"
    },
    {
-    "t": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-    "src": "Google for Developers Blog",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
-    "date": "2026-12-18"
+    "t": "‘AI Chernobyl’: Google DeepMind researcher Neel Nanda quits, says ‘industry doing something very risky’",
+    "src": "ThePrint",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUEhDSGpsT0NsdS1xTHhrdUVMNmRPRl9FSWY4eGRHNzN5NEJEU0VGU1lLNDZOc2NYSHhpWk1fREVEcmJDWFJuNGtMT3B2cFFVQkpCR2pFbXJSbFExQThtVF9BejhXYnBYanh0RExZR2tZREwtdXVkZVZ4cGxYVjNiems5Z0JMaDE0dlBEV2FkTDVnYm4wZllzSDFFdnJobXRKX2wtMlVhY0tZUnFycW5VSWM5MEpnNWlYTHJ1UHVmRmJra1lVNG9fUWs1a9IB0AFBVV95cUxPZldmaXA4ZHRDUUNpVC1KanZQd1pMcHRkSFM3T2VydzYzVEVjYUxOY25FQmNiNlF2SWZCUzFsaHlFMkdTZ2g4SWMtQ3V3eUZ3WFlmR2ZDUWF0MlRxUDJzTTdVbFJFQS1kYmRsV01UZ09RSk5oTmJVbllLU2VUdDJ2S0plRkprN1FZNHl4SjZzZUdvZnFOTG1rUWlZMG1NQ3RxR1dVaGdWMTlCajNHZVhJajFjemVObC1xSm5IVzVOVGpHSG9HWFM3X2JPbENpbm4z?oc=5",
+    "date": "2026-12-19"
    },
    {
     "t": "‘AI is going too fast’: Google researcher quits, warns safety research is falling behind",
     "src": "The Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTDRrc3hQaW55VzFUT2FDOHU1TGZjSEJSTFc2UzJGMm9SbWYyd2V6bExucVZmQWc5aHlobmZmcHQ5ZXc1d3NIUG5PZDczMFd3b3Q4Z3J5YlRSZWVfZVZsenlxVnhrQXpCLUtlTlpXRzBzRDFmRnBKc0hhNWpUc0NveXctN2lHZEs3RV9lMEh0QmFpdjU0SkJBZ3VJWkptczVha0VLaXVoUFFMTktKZkNJYVJMSlI2R1huQWpGYjgyb3hLeVR2VENYa25QOUxjZ01BeEVqNkw3WG50TVlYVmpkYXNLWm9wcWE0T1dCS0tZTkZLWnZNVkE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTDRrc3hQaW55VzFUT2FDOHU1TGZjSEJSTFc2UzJGMm9SbWYyd2V6bExucVZmQWc5aHlobmZmcHQ5ZXc1d3NIUG5PZDczMFd3b3Q4Z3J5YlRSZWVfZVZsenlxVnhrQXpCLUtlTlpXRzBzRDFmRnBKc0hhNWpUc0NveXctN2lHZEs3RV9lMEh0QmFpdjU0SkJBZ3VJWkptczVha0VLaXVoUFFMTktKZkNJYVJMSlI2R1huQWpGYjgyb3hLeVR2VENYa25QOUxjZ01BeEVqNkw3WG50TVlYVmpkYXNLWm9wcWE0T1dCS0tZTkZLWnZNVkHSAfwBQVVfeXFMTUdYNDJMSlMwT2M0T2dLS21UR2diZnJXMzZKZUNZakV0djc2bWhpM2JkSWFyU2pyeHA1R1pzMkV2NHh5Rlh4aW1FcmhRMTR1UHZrcXZpWjlvSEQ0QTNROUo0R2dHbkZiZm5mMVQyR09hc3pPakFrVlZmcTh1NTdQdDFBN3NWb2xVYW1QOGdCdlV2VVczRUYzendsT1dYelRrZktfc1BwWVNGZGZsU09PZEhBOXhJcWJUcTlBWko1dDB6VjNlcHBWTFR2cEdELXRvSjB6SWVlR2g5d1dpSzlWUmNzSGNZelFmUFkwaDVMSDZWZXJPZ25XbnhfWVZ5?oc=5",
     "date": "2026-12-21"
    }
   ]
